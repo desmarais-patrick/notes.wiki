@@ -1,9 +1,9 @@
 Outline:
 
  * [Context](#context)
- * [Research and Inspiration](#research-and-inspiration)
- * [Proposed Solution](#proposed-solution)
- * [Use cases](#use-cases)
+ * [Research and inspiration](#research-and-inspiration)
+ * [Proposed solution](#proposed-solution)
+ * [User stories](#user-stories)
  * [Non-functional requirements](#non-functional-requirements)
 
 
@@ -29,7 +29,7 @@ This Notes project is also an opportunity to experiment with programming and des
 
 
 
-## Research and Inspiration
+## Research and inspiration
 
 Existing solutions for note-taking are numerous. The following three applications caught my attention:
 
@@ -91,7 +91,7 @@ While the approach is fresh and different, I prefer the compact-list approach. W
 
 
 
-## Proposed Solution
+## Proposed solution
 
 ### Features
 
@@ -129,8 +129,72 @@ Figure 2: Notes app architecture
 
 
 
-## Use Cases
+## User stories
+
+### Documentation and setup
+
+As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
+
+As a manager, I want to **estimate** and track time to complete tasks in order to improve estimation skills and adjust plan to meet schedule objectives.
+
+--
+
+As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
+
+As a developer, I want changes to be **tested automatically** when pushed before production in order to develop a quality solution.
+
+As a developer, I want to be able to **test performance** of the API in production in order to fine-tune the implementation for better performance.
+
+As a developer, I want to **create releases** for stage or production using automated tools in order to develop efficiently, with minimal errors.
+
+As a developer, I want to **test in production** in order to uncover issues when a new release is published.
+
+--
+
+As a designer, I want to draw **mockups**, including animation and keyboard-shortcut specifics, in order to give a direction for the experience using this app.
+
+As a designer, I want to build one **user flow** for note-taking, another for organizing, in order to give an idea of the navigation and interaction within the app.
+
+As a designer, I want to create a **mood board** in order to capture fonts, texts, colors, layouts that will inspire the look-and-feel for the app.
+
+As a designer, I want to build a simple **design system** in order to provide consistent components to use in the design before development.
+
+As a designer, I want to design the interface **layouts** with specifications for both desktop and mobile in order to communicate details to develop the app.
+
+### Product Features
+
+As a user, I want to **create** a note and enter its content in order to take notes.
+
+As a user, I want to see my **list** of notes in order to see what I've entered.
+
+As a user, I want to **read** a note in order to review its content.
+
+As a user, I want to **edit** and **delete** notes in order to correct typos, add more details or clean notes.
+
+As a user, I want to **search** notes using keywords in order to filter list of all notes.
+
+As a user, I want to see a **list** of groups in order to browse notes by group.
+
+As a user, I want to **group** notes together in order to organize them within one or more group.
+
+As a user, I want to **login** and **logout** in order to access my notes and keep them private.
+
+As a user, I want to view, edit and create notes **offline** in order to consult them on-the-go.
+
+As a user, I want to **synchronize** notes when going online in order to continue taking notes when Internet connection is available.
+
+As a user, I want to **undo** deleting a note in order to revert this action made by mistake.
+
+--
+
+Note that no user stories have been created for creating or editing **groups**, nor **signing up**. While these features are vital for customizing the app for each user, they require more development time. They should be investigated in the next phase for this project.
 
 
 ## Non-Functional Requirements
+
+No critical bug should be found, causing the app to be unusable or the server inoperable.
+
+For security reasons, the number of characters per note should be limited to 100 000. Let's see if 100KB is too low limit.
+
+For performance, pages should load on average in less than 1 second. API calls should return values on average in less than 100ms.
 
