@@ -14,12 +14,11 @@ Outline:
 
 ## Analysis
 
- * Context
- * Vision
- * Research and inspiration
- * Solutions
- * Use cases
- * Non-functional requirements
+Provides a brief description of the project's context, research and inspirations.
+
+Describes high-level solution, and includes use cases, as well as non-functional requirements to be met for the release of the app.
+
+Go to [Analysis](../analysis) page.
 
 ## Design
 
