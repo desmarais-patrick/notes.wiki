@@ -1,6 +1,6 @@
 The initial roadmap for the Notes to deliver a Web application in around 10 weeks.
 
-# Epics
+## Epics
 
 Project is separated into initial steps, implementation and deployment. A buffer of 25% is planned to account for uncertainties and additional research.
 
@@ -13,7 +13,7 @@ Project is separated into initial steps, implementation and deployment. A buffer
 | E  | Deploy        | Release, production            |
 | F  | Buffer        | 25% buffer                     |
 
-# Schedule
+## Schedule
 
 The schedule spans over 2.5 months.
 
