@@ -1,4 +1,8 @@
+The initial roadmap for the Notes to deliver a Web application in around 10 weeks.
+
 # Epics
+
+Project is separated into initial steps, implementation and deployment. A buffer of 25% is planned to account for uncertainties and additional research.
 
 | Id | Title         | Description                    |
 |----|---------------|--------------------------------|
@@ -10,6 +14,8 @@
 | F  | Buffer        | 25% buffer                     |
 
 # Schedule
+
+The schedule spans over 2.5 months.
 
 | Month | Week            | Topic     |
 |-------|-----------------|-----------|
