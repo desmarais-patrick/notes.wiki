@@ -26,8 +26,9 @@ Go to [Analysis](analysis) page.
 
 ## Roadmap
 
- * Epics
- * Schedule
+Provides an overview of the general big elements (epics) of this project, with a 12-week schedule.
+
+Go to [Roadmap](roadmap) page.
 
 ## Design
 
