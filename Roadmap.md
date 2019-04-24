@@ -1,0 +1,28 @@
+# Epics
+
+| Id | Title         | Description                    |
+|----|---------------|--------------------------------|
+| A  | Documentation | Analysis, design, architecture |
+| B  | Setup         | Tools, build, infrastructure   |
+| C  | Server        | API, database, gateway, authentication |
+| D  | Client        | Web app                        |
+| E  | Deploy        | Release, production            |
+| F  | Buffer        | 25% buffer                     |
+
+# Schedule
+
+| Month | Week            | Topic     |
+|-------|-----------------|-----------|
+| April |                 |           |
+|       | 22 Apr - 26 Apr | A. Docs   |
+| May   | 29 Apr - 3 May  | B. Setup  |
+|       |  6 May - 10 May | C. Server |
+|       | 13 May - 17 May |           |
+|       | 20 May - 24 May |           |
+|       | 27 May - 31 May | D. Client |
+| June  |  3 Jun - 7  Jun |           |
+|       | 10 Jun - 14 Jun |           |
+|       | 17 Jun - 21 Jun | E. Deploy |
+|       | 24 Jun - 28 Jun | F. Buffer |
+| July  |  1 Jul - 5  Jul |           |
+|       |  8 Jul - 12 Jul |           |
