@@ -24,21 +24,22 @@ Describes high-level solution, and includes use cases, as well as non-functional
 
 Go to [Analysis](analysis) page.
 
+
 ## Roadmap
 
 Provides an overview of the general big elements (epics) of this project, with a 12-week schedule.
 
 Go to [Roadmap](roadmap) page.
 
+
 ## Design
 
- * User experience
-   * Mockups
-   * Animations
- * User interface
-   * Moodboards
-   * Design system
-   * Layouts (web, mobile)
+Provides an overview of the user experience and user interface for the application.
+
+Goal is to give a direction to guide implementation. Design details will be worked on during development iterations.
+
+Go to [Design](design) page.
+
 
 ## Architecture
 
