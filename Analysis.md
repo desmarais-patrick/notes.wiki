@@ -1,4 +1,4 @@
-Outline:
+## Outline
 
  * [Context](#context)
  * [Research and inspiration](#research-and-inspiration)
@@ -6,7 +6,7 @@ Outline:
  * [User stories](#user-stories)
  * [Non-functional requirements](#non-functional-requirements)
 
-
+⌐
 
 ## Context
 
@@ -27,7 +27,7 @@ Hence, I use notes as a first repository, a bit like a "brainstorming center" to
 
 This Notes project is also an opportunity to experiment with programming and design. 🤓
 
-
+⌐
 
 ## Research and inspiration
 
@@ -89,30 +89,30 @@ Collaboration is done using Google Drive, and an interesting drawing feature is 
 
 While the approach is fresh and different, I prefer the compact-list approach. While organizing seems the most advanced compared to *Notes* and *Evernote*, I had difficulty to keep things clean and in order with both labels and colors. Like the other apps, the flat structure of labels (one, top level list) is limiting if we seek to organize further how labels relate to each other. For example, dimensions of time (short-, medium- and long-term) could be grouped together to qualify a note with an action and easily switch between groups of time. The same for a place or a type. But then is that still a note, or now a project, a recurrence, an objective, a list?
 
-
+⌐
 
 ## Proposed solution
 
 ### Features
 
-Following this research, based on my note-taking habits, here is an outline of the features for the proposed solution:
+Following this research, here are some inspiration for the proposed solution:
 
  * Focus on **writing first**, bringing a **simple and clean** experience as in *Notes*.
  * Use a **snippet (semi-compact) list view** such as in *Evernote* to see more notes on screen, in an ordered way, with smart date and tags.
  * Use **labels** to organize notes such as *Evernote* and *Google Keep*, and to facilitate choosing more than one label at a time by browsing or typing them.
 
-To further organize notes, the proposed solution can go deeper with a **two-level labelling structure**, including colors.
+To further organize notes, I should experiment with a **two-level labelling structure**, including colors.
 
-Other features, that may appear as basic compared to other note-taking apps, include:
+As *Notes* and *Evernote* and *Google Keep* outline, and as my experience using these tools outline, basic features for a note-taking include:
 
- * Create, read, list, edit, delete
- * Offline mode
- * Undo mechanisms, such as a *Recently Deleted* section
+ * Create, read, list, edit, delete textual notes.
+ * Support for offline mode.
+ * Undo mechanisms, such as a *Recently Deleted* section and return to previous label states.
 
 
 ### Design
 
-Drawing from features, here is one mockup of the main user interface for the proposed solution:
+Drawing from features, here is a mockup of the main user interface for the proposed solution:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/notes-app-mockup-1.png" width="400" />
 
@@ -127,68 +127,69 @@ Here is a simple diagram of the architecture used for building the proposed solu
 
 Figure 2: Notes app architecture
 
-
+⌐
 
 ## User stories
 
-### Documentation and setup
+### Project-oriented
 
-As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
+ * As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
 
-As a manager, I want to **estimate** and track time to complete tasks in order to improve estimation skills and adjust plan to meet schedule objectives.
-
---
-
-As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
-
-As a developer, I want changes to be **tested automatically** when pushed before production in order to develop a quality solution.
-
-As a developer, I want to be able to **test performance** of the API in production in order to fine-tune the implementation for better performance.
-
-As a developer, I want to **create releases** for stage or production using automated tools in order to develop efficiently, with minimal errors.
-
-As a developer, I want to **test in production** in order to uncover issues when a new release is published.
+ * As a manager, I want to **estimate** and track time to complete tasks in order to improve estimation skills and adjust plan to meet schedule objectives.
 
 --
 
-As a designer, I want to draw **mockups**, including animation and keyboard-shortcut specifics, in order to give a direction for the experience using this app.
+ * As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
 
-As a designer, I want to build one **user flow** for note-taking, another for organizing, in order to give an idea of the navigation and interaction within the app.
+ * As a developer, I want changes to be **tested automatically** when pushed before production in order to develop a quality solution.
 
-As a designer, I want to create a **mood board** in order to capture fonts, texts, colors, layouts that will inspire the look-and-feel for the app.
+ * As a developer, I want to be able to **test performance** of the API in production in order to fine-tune the implementation for better performance.
 
-As a designer, I want to build a simple **design system** in order to provide consistent components to use in the design before development.
+ * As a developer, I want to **create releases** for stage or production using automated tools in order to develop efficiently, with minimal errors.
 
-As a designer, I want to design the interface **layouts** with specifications for both desktop and mobile in order to communicate details to develop the app.
-
-### Product Features
-
-As a user, I want to **create** a note and enter its content in order to take notes.
-
-As a user, I want to see my **list** of notes in order to see what I've entered.
-
-As a user, I want to **read** a note in order to review its content.
-
-As a user, I want to **edit** and **delete** notes in order to correct typos, add more details or clean notes.
-
-As a user, I want to **search** notes using keywords in order to filter list of all notes.
-
-As a user, I want to see a **list** of groups in order to browse notes by group.
-
-As a user, I want to **group** notes together in order to organize them within one or more group.
-
-As a user, I want to **login** and **logout** in order to access my notes and keep them private.
-
-As a user, I want to view, edit and create notes **offline** in order to consult them on-the-go.
-
-As a user, I want to **synchronize** notes when going online in order to continue taking notes when Internet connection is available.
-
-As a user, I want to **undo** deleting a note in order to revert this action made by mistake.
+ * As a developer, I want to **test in production** in order to uncover issues when a new release is published.
 
 --
 
-Note that no user stories have been created for creating or editing **groups**, nor **signing up**. While these features are vital for customizing the app for each user, they require more development time. They should be investigated in the next phase for this project.
+ * As a designer, I want to draw **mockups**, including animation and keyboard-shortcut specifics, in order to give a direction for the experience using this app.
 
+ * As a designer, I want to build one **user flow** for note-taking, another for organizing, in order to give an idea of the navigation and interaction within the app.
+
+ * As a designer, I want to create a **mood board** in order to capture fonts, texts, colors, layouts that will inspire the look-and-feel for the app.
+
+ * As a designer, I want to build a simple **design system** in order to provide consistent components to use in the design before development.
+
+ * As a designer, I want to design the interface **layouts** with specifications for both desktop and mobile in order to communicate details to develop the app.
+
+### Feature-oriented
+
+ * As a user, I want to **create** a note and enter its content in order to take notes.
+
+ * As a user, I want to see my **list** of notes in order to see what I've entered.
+
+ * As a user, I want to **read** a note in order to review its content.
+
+ * As a user, I want to **edit** and **delete** notes in order to correct typos, add more details or clean notes.
+
+ * As a user, I want to **search** notes using keywords in order to filter list of all notes.
+
+ * As a user, I want to see a **list** of groups in order to browse notes by group.
+
+ * As a user, I want to **group** notes together in order to organize them within one or more group.
+
+ * As a user, I want to **login** and **logout** in order to access my notes and keep them private.
+
+ * As a user, I want to view, edit and create notes **offline** in order to consult them on-the-go.
+
+ * As a user, I want to **synchronize** notes when going online in order to continue taking notes when Internet connection is available.
+
+ * As a user, I want to **undo** deleting a note in order to revert this action made by mistake.
+
+--
+
+Note that no user stories have been created for creating or editing **groups**, nor **signing up**. These features are important for customizing the app based on user preferences. The additional complexity in designing and developing such features require more time and effort, and they should be considered in the next phases for this project.
+
+⌐
 
 ## Non-Functional Requirements
 
