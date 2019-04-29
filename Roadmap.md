@@ -15,6 +15,8 @@ Project is separated into initial steps, implementation and deployment. A buffer
 
 ## Schedule
 
+### Original
+
 The schedule spans over 2.5 months.
 
 | Month | Week            | Topic     |
@@ -31,4 +33,22 @@ The schedule spans over 2.5 months.
 |       | 17 Jun - 21 Jun | E. Deploy |
 |       | 24 Jun - 28 Jun | F. Buffer |
 | July  |  1 Jul - 5  Jul |           |
+|       |  8 Jul - 12 Jul |           |
+
+### Running
+
+| Month | Week            | Topic     |
+|-------|-----------------|-----------|
+| April |                 |           |
+|       | 22 Apr - 26 Apr | A. Docs   |
+| May   | 29 Apr - 3 May  |           |
+|       |  6 May - 10 May | B. Setup  |
+|       | 13 May - 17 May | C. Server |
+|       | 20 May - 24 May |           |
+|       | 27 May - 31 May |           |
+| June  |  3 Jun - 7  Jun | D. Client |
+|       | 10 Jun - 14 Jun |           |
+|       | 17 Jun - 21 Jun |           |
+|       | 24 Jun - 28 Jun | E. Deploy |
+| July  |  1 Jul - 5  Jul | F. Buffer |
 |       |  8 Jul - 12 Jul |           |
