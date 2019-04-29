@@ -55,7 +55,7 @@ Features include:
  * Auto-syncing
  * Tracking recently deleted notes
  * Locking a note
- * Rich formatting including tables and checklists
+ * Rich formatting, tables and checklists
  * Collaboration
  * Export note to another app
 
@@ -76,18 +76,18 @@ This app has similar features to *Notes*, and it adds with:
  * Shortcuts to order list of notes
  * Browser extension
 
-While this app includes many interesting features, it requires to open every note to tag them. Tags are secondary to note-taking or organizing by notebooks. Moreover, offline and more storage are premium features requiring to pay 6-10$ CAD per month.
+This app includes many interesting features. Tagging is possible for organizing notes one by one. Tags are secondary to note-taking or organizing by notebooks. To go offline or get more storage than 60MB per month, we need to go premium, which requires to pay 6-10$ CAD per month.
 
 
 ### *Google Keep*
 
-Google Keep prefers a card-view approach, as well as labels and colors instead of folders.
+Google Keep prefers a card-view interface, instead of a list. Labels and colors instead of folders.
 
 <!-- TODO Add a drawing of the app's interface on desktop. -->
 
-Collaboration is done through Google Drive, and an interesting drawing feature is included to write notes by hand using a tablet.
+Collaboration is done using Google Drive, and an interesting drawing feature is included to write notes by hand using a tablet, similar to the feature in *Notes* and *Evernote*.
 
-While the approach is fresh and different, I prefer the compact-list approach. While the organization seems most advanced compared to *Notes* and *Evernote*, he labelling helps in the organization of notes; however, I had difficulty to work with a parallel system of labels and colors. The flat structure of labels is limiting when thinking in terms of super labels such as time, place or type.
+While the approach is fresh and different, I prefer the compact-list approach. While organizing seems the most advanced compared to *Notes* and *Evernote*, I had difficulty to keep things clean and in order with both labels and colors. Like the other apps, the flat structure of labels (one, top level list) is limiting if we seek to organize further how labels relate to each other. For example, dimensions of time (short-, medium- and long-term) could be grouped together to qualify a note with an action and easily switch between groups of time. The same for a place or a type. But then is that still a note, or now a project, a recurrence, an objective, a list?
 
 
 
@@ -95,10 +95,10 @@ While the approach is fresh and different, I prefer the compact-list approach. W
 
 ### Features
 
-Following this research, comparing with my note-taking habits, here is an outline of the features that the proposed solution aims to fulfill:
+Following this research, based on my note-taking habits, here is an outline of the features for the proposed solution:
 
  * Focus on **writing first**, bringing a **simple and clean** experience as in *Notes*.
- * Use a **snippet (semi-compact) list view** such as in *Evernote* to see more notes on screen, in an ordered way, with date and tags.
+ * Use a **snippet (semi-compact) list view** such as in *Evernote* to see more notes on screen, in an ordered way, with smart date and tags.
  * Use **labels** to organize notes such as *Evernote* and *Google Keep*, and to facilitate choosing more than one label at a time by browsing or typing them.
 
 To further organize notes, the proposed solution can go deeper with a **two-level labelling structure**, including colors.
