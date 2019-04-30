@@ -1,4 +1,8 @@
-This is the page describing steps toward achieving the *Notes* app.
+## Outline
+
+ * [Schedule](#Schedule)
+ * [Epics](#Epics)
+ * [Original Schedule](#Original-Schedule)
 
 ⌐
 
