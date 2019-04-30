@@ -131,38 +131,6 @@ Figure 2: Notes app architecture
 
 ## User stories
 
-### Project-oriented
-
- * As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
-
- * As a manager, I want to **estimate** and track time to complete tasks in order to improve estimation skills and adjust plan to meet schedule objectives.
-
---
-
- * As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
-
- * As a developer, I want changes to be **tested automatically** when pushed before production in order to develop a quality solution.
-
- * As a developer, I want to be able to **test performance** of the API in production in order to fine-tune the implementation for better performance.
-
- * As a developer, I want to **create releases** for stage or production using automated tools in order to develop efficiently, with minimal errors.
-
- * As a developer, I want to **test in production** in order to uncover issues when a new release is published.
-
---
-
- * As a designer, I want to draw **mockups**, including animation and keyboard-shortcut specifics, in order to give a direction for the experience using this app.
-
- * As a designer, I want to build one **user flow** for note-taking, another for organizing, in order to give an idea of the navigation and interaction within the app.
-
- * As a designer, I want to create a **mood board** in order to capture fonts, texts, colors, layouts that will inspire the look-and-feel for the app.
-
- * As a designer, I want to build a simple **design system** in order to provide consistent components to use in the design before development.
-
- * As a designer, I want to design the interface **layouts** with specifications for both desktop and mobile in order to communicate details to develop the app.
-
-### Feature-oriented
-
  * As a user, I want to **create** a note and enter its content in order to take notes.
 
  * As a user, I want to see my **list** of notes in order to see what I've entered.
@@ -184,8 +152,6 @@ Figure 2: Notes app architecture
  * As a user, I want to **synchronize** notes when going online in order to continue taking notes when Internet connection is available.
 
  * As a user, I want to **undo** deleting a note in order to revert this action made by mistake.
-
---
 
 Note that no user stories have been created for creating or editing **groups**, nor **signing up**. These features are important for customizing the app based on user preferences. The additional complexity in designing and developing such features require more time and effort, and they should be considered in the next phases for this project.
 
