@@ -28,11 +28,17 @@ For the **main screen**, sketches have evolved to include 5 main elements:
  * Notes
  * Groups
 
+Here is a preview of a few sketches:
+
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/sketches.jpg" title="Initial sketches for Notes app" width="270">
 
 Figures 1: Initial sketches for Notes app
 
-*Notes*
+These initial drafts explore various interface options but only keep focus on a few design elements and states, hence supporting the goal of this first design:
+
+> Give a direction before starting the implementation.
+
+Here are a few notes based on these designs:
 
  * On mobile, the **main screen** is slightly different, and gives birth to additional screens to account for reduced screen estate.
 
@@ -42,7 +48,7 @@ Figures 1: Initial sketches for Notes app
 
  * Finally, additional notes were taken for **help** and shortcut sections to improve the experience.
 
-These initial drafts present only a few elements, hence supporting the goal of this first design: give a direction before starting the implementation.
+---
 
 The initial list of elements was much larger, log of April 24th:
 
@@ -50,7 +56,7 @@ The initial list of elements was much larger, log of April 24th:
 
 Figure 2: Initial list of design elements.
 
-The previous sketches drew their inspiration from many contemporary apps that I used in 2019. Some of these apps are part of the research in the following section.
+The above sketches take inspiration from many contemporary apps used in 2019. The following research section explores some of those apps.
 
 [Back to top ↑](#)
 
