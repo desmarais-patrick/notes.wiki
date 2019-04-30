@@ -114,7 +114,7 @@ As *Notes* and *Evernote* and *Google Keep* outline, and as my experience using 
 
 Drawing from features, here is a mockup of the main user interface for the proposed solution:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/notes-app-mockup-1.png" width="400" />
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/notes-app-mockup-1.png" width="400" />
 
 Figure 1: Notes app mockup
 
@@ -123,7 +123,7 @@ Figure 1: Notes app mockup
 
 Here is a simple diagram of the architecture used for building the proposed solution as a Web application:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/notes-app-architecture.png" width="400" />
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/notes-app-architecture.png" width="400" />
 
 Figure 2: Notes app architecture
 
