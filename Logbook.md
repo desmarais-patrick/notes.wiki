@@ -11,7 +11,7 @@ Log structure:
  * Questions left at the end of the day (0-3)
  * Future considerations, ideas (0-2)
 
-Ratings are meant to observe work spirit throughout project. Maybe I can identify which parts were most motivating and reflect on what are my productivity patterns. Hence, ratings should be accompanied with quick notes as complement. *Productivity* is based on the amount of tasks completed and time within weekdays between 9am and 5pm. *Motivation* is based on the overall satisfaction at beginning, during and the end of the day.
+Ratings are meant to observe work spirit throughout project. Maybe I can identify which parts were most motivating and reflect on what are my productivity and motivation patterns. Hence, ratings should be accompanied with quick notes as complement. *Productivity* is based on the amount of tasks completed and time within weekdays between 9am and 5pm. *Motivation* is based on the overall satisfaction at beginning, during and the end of the day.
 
 Questions arising during design and development are first recorded here for context, then filtered for resolution in the [Questions](questions) page.
 
@@ -27,7 +27,7 @@ Future considerations are ideas emanating during development. They are also  rec
 | -        |       |     |       |      |
 | 2        |       | 29  | ...   |      |
 |          |       | 30  | ...   |      |
-|          | May   | 1   | ...   |      |
+|          | May   | 1   | Prepare paper prototype | [Link](#may-first) |
 |          |       | 2   | ...   |      |
 |          |       | 3   | ...   |      |
 | -        |       |     |       |      |
@@ -95,4 +95,37 @@ Future considerations:
 
  * Build app with less features. Ex. No group edits, but personally-themed groups designed by myself. ==> Bring down complexity, upgrade quality.
 
---
+⌜
+
+## May First
+
+🗒 **May 1st, 2019** Prepare paper prototype.
+
+While I had planned to draw paper prototype components today, I mostly refined lists to know what to draw in priority:
+
+ * User stories
+ * Screens
+ * (User Interface) Components
+ * Sample data (notes, groups, parent groups)
+ * Strings (text to use in the apps)
+
+I sketched with Write-Browse-Organize mockups (see [sketches.jpg](https://github.com/desmarais-patrick/notes/blob/15ba72ef94f9d606fde5dd93e51365dc0d84d014/assets/exports/sketches.jpg)). Reading back the analysis, I moved writing as the first action.
+
+I reflected upon iterations to build the app, dividing backlog into epics (see [backlog.pdf](https://github.com/desmarais-patrick/notes/blob/7e90408f56768d85659d0516c19aabf4fb48257f/assets/exports/backlog.pdf)).
+
+While design was initially planned to be done in the first week, along with the architecture, I've been struggling to keep motivation and calm. I have a level of quality in mind, but also a schedule I wish to follow. Hence, I've been reviewing the list of features to find the right balance.
+
+Productivity (2/5) - More refining, less hands-on. 40% of initial tasks completed, 50% task added during the day, 50% slower than estimated. Total: 6h.
+
+Motivation (4/5) - More calm after backlog review, more conscious of expected changes.
+
+Questions:
+
+ * Which basic HTML components could help satisfy components, now the list is clearer? Speed up development?
+ * Could first iteration (basic note-taking) be a satisfying first version of the app? Should it be deployed to practice full iteration?
+
+Future considerations:
+
+ * Review overall process for this project to learn about inter-dependency between backlog, design and development.
+
+[Back to top ↑](#)
