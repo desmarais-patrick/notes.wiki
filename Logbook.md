@@ -111,7 +111,11 @@ While I had planned to draw paper prototype components today, I mostly refined l
 
 I sketched with Write-Browse-Organize mockups (see [sketches.jpg](https://github.com/desmarais-patrick/notes/blob/15ba72ef94f9d606fde5dd93e51365dc0d84d014/assets/exports/sketches.jpg)). Reading back the analysis, I moved writing as the first action.
 
-I reflected upon iterations to build the app, dividing backlog into epics (see [backlog.pdf](https://github.com/desmarais-patrick/notes/blob/7e90408f56768d85659d0516c19aabf4fb48257f/assets/exports/backlog.pdf)).
+I reflected upon iterations to build the app, dividing backlog into epics:
+
+<img src="https://github.com/desmarais-patrick/notes/blob/7e90408f56768d85659d0516c19aabf4fb48257f/assets/exports/backlog.jpg" title="Backlog on May 1st, 2019" width="270">
+
+See [backlog.pdf](https://github.com/desmarais-patrick/notes/blob/7e90408f56768d85659d0516c19aabf4fb48257f/assets/exports/backlog.pdf).
 
 While design was initially planned to be done in the first week, along with the architecture, I've been struggling to keep motivation and calm. I have a level of quality in mind, but also a schedule I wish to follow. Hence, I've been reviewing the list of features to find the right balance.
 
