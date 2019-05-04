@@ -29,7 +29,7 @@ Future considerations are ideas emanating during development. They are also  rec
 |          |       | 30  | ...   |      |
 |          | May   | 1   | Prepare paper prototype | [Link](#may-first) |
 |          |       | 2   | ...   |      |
-|          |       | 3   | ...   |      |
+|          |       | 3   | Desktop paper prototype | [Link](#may-third) |
 | -        |       |     |       |      |
 | 3        |       | 6   | ...   |      |
 |          |       | 7   | ...   |      |
@@ -133,3 +133,35 @@ Future considerations:
  * Review overall process for this project to learn about inter-dependency between backlog, design and development.
 
 [Back to top ↑](#)
+
+⌜
+
+## May Third
+
+🗒 **May 3rd, 2019** Desktop paper prototype.
+
+I finished drawing many components for paper prototype. 😀 I only realized I was missing the mobile prototype at the end of the day. 😅 Drawing and cutting pieces, I already started taking notes on how animation could reveal the components, how much padding for easy-or-difficult clicks.
+
+<!-- TODO: Add image for paper prototype on desktop.
+<img src="https://github.com/desmarais-patrick/notes/blob/.../assets/exports/paper-prototype.jpg" title="Paper prototype components (desktop)" width="270"> -->
+
+I am undecided how to document running user stories through this paper prototype. Photo album, Youtube/Vimeo video... 🤔
+
+Much foundations about feature iterations with the backlog, as well as how many components will be part of the app have been done this week. I'm really curious about the next steps. Being so much in sync with the project parts...how fluid will it be to develop this app? 🚀
+
+Next week: two more days for paper prototype on mobile, then we jump into digital mockups using Sketch. (P.S. We should review Roadmap to see if we should add two more weeks for design or find other solutions. 😉)
+
+Productivity (4/5) - 4 hours straight work, with small breaks. 110% tasks completed, 25% task added during the day, 20% faster than estimated. Total: 5h 30m.
+
+Motivation (5/5) - Touching paper prototype 😃.
+
+Questions:
+
+ * See notes in paper prototype.
+
+Future considerations:
+
+ * See notes in paper prototype.
+
+[Back to top ↑](#)
+
