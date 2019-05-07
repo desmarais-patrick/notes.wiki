@@ -4,9 +4,6 @@
    * [Sketch](#sketch)
    * [Research](#research)
    * [Paper prototype](#paper-prototype)
-   * Digital wireframes
-   * User flows (with wireframes)
-   * Animation notes (functional)
  * User Interface
    * Mood board
    * Design system
@@ -32,7 +29,7 @@ Here is a preview of a few sketches:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/sketches.jpg" title="Initial sketches for Notes app" width="270">
 
-Figures 1: Initial sketches for Notes app
+Figure 1: Initial sketches for Notes app
 
 These initial drafts explore various interface options but only keep focus on a few design elements and states, hence supporting the goal of this first design:
 
@@ -179,6 +176,10 @@ Drag-and-drop feature to help re-order and review the hierarchy of projects or t
 
 ---
 
+[Back to top ↑](#)
+
+⌐
+
 ### Paper prototype
 
 *Preparing a first paper prototype*
@@ -204,10 +205,6 @@ Running the prototype by hand, with myself, I considered all the user stories up
 Figure: Paper prototype as user flow for iteration 1.
 
 <!-- TODO Insert documentation image from Sketch with all the notes taken during the run for the user stories. Mobile. -->
-
-### Wireframes no. 3
-### User flows
-### Animation notes
 
 [Back to top ↑](#)
 
