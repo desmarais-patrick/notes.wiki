@@ -199,7 +199,11 @@ Running the prototype by hand, with myself, I considered all the user stories up
  * Organize
  * Long note-taking
 
-<!-- TODO Insert documentation image from Sketch with all the notes taken during the run for the user stories. Desktop + Mobile. -->
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-desktop-iteration-1.jpg" alt="Paper prototype on desktop - Iteration 1" width="270">
+
+Figure: Paper prototype as user flow for iteration 1.
+
+<!-- TODO Insert documentation image from Sketch with all the notes taken during the run for the user stories. Mobile. -->
 
 ### Wireframes no. 3
 ### User flows
