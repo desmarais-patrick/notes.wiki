@@ -3,7 +3,7 @@
  * [User Experience](#user-experience)
    * [Sketch](#sketch)
    * [Research](#research)
-   * Paper prototype
+   * [Paper prototype](#paper-prototype)
    * Digital wireframes
    * User flows (with wireframes)
    * Animation notes (functional)
@@ -179,8 +179,28 @@ Drag-and-drop feature to help re-order and review the hierarchy of projects or t
 
 ---
 
-### Wireframes no. 2
 ### Paper prototype
+
+*Preparing a first paper prototype*
+
+I detailed the user stories outlined during [Analysis](Analysis#user-stories) in order to divide them into groups of related stories I called *epics*. I imagined these group of user stories as iterations for releasing the app incrementally during development. Consequently, I started to realize the amount of work to just do basic editing, relative to all the features, will be considerable foundational work.
+
+Hence, I prepared the terrain for paper prototypes by decomposing the backlog items further into screens and components following the iteration for the project. The drawing of elements were planned for desktop at first, then mobile.
+
+After a few additional sketches, I started drawing each element for screens Write, List and Organize. I finally cut them and was quite proud of the result: [Notes App - Paper Prototype for Desktop](https://vimeo.com/334541709) on [Vimeo](https://vimeo.com).
+
+*Running paper prototype*
+
+Running the prototype by hand, with myself, I considered all the user stories up to, and excluding, *Search*. Hence, it involved iterations for:
+
+ * Basic editing
+ * Recently deleted
+ * Login
+ * Organize
+ * Long note-taking
+
+<!-- TODO Insert documentation image from Sketch with all the notes taken during the run for the user stories. Desktop + Mobile. -->
+
 ### Wireframes no. 3
 ### User flows
 ### Animation notes
