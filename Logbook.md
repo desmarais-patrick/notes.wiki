@@ -31,7 +31,7 @@ Future considerations are ideas emanating during development. They are also  rec
 |          |       | 2   | ...   |      |
 |          |       | 3   | Desktop paper prototype | [Link](#may-third) |
 | -        |       |     |       |      |
-| 3        |       | 6   | ...   |      |
+| 3        |       | 6   | Paper prototypes | [Link](#may-sixth) |
 |          |       | 7   | ...   |      |
 |          |       | 8   | ...   |      |
 |          |       | 9   | ...   |      |
@@ -162,6 +162,45 @@ Questions:
 Future considerations:
 
  * See notes in paper prototype.
+
+[Back to top ↑](#)
+
+⌜
+
+## May Sixth
+
+🗒 **Monday, May 6th, 2019** Paper prototypes.
+
+I ran the user stories for the desktop prototype. It was really cool to take notes of a few animation for transitions from one view to the next. 😀 However, once I reached the epic on *Organize* 😬, I realized many confusing aspects between filtering and organizing a single note using the groups. 😕 I guess it's the beauty of working on such prototype to catch these things early.
+
+I added a question in regard to different ways to organize notes, and I divided a few iterations for moving along better organization in the app:
+
+ 1. Organize in the Write view only, filter in the List view.
+ 2. Organize from the List view, as well as from filtered list. **
+ 3. Organize starting from a group.
+ 4. Create temporary piles of notes, assigning names.
+ 5. Group parents become editable perspectives for groups or piles.
+
+At step 2, it seems tricky to make it clear when user is filtering versus organizing notes. I started to wonder if this difficulty was why Evernote didn't allow for changing tags from the List view items. 🤔
+
+I updated the Wiki for the paper prototype section: [Paper Prototype](Design#paper-prototype).
+
+I started outlining the mobile components to draw for the mobile prototype: 43 elements! 😮 It will be a cool day of drawing tomorrow!
+
+Roadmap still needs to be reviewed to account for design extension. 😅
+
+Productivity (3/5) - 2 hours recording and taking notes during user story run on desktop prototype, following by 1 hour of mobile prototype preparation, and 1 hour of documentation. 60% tasks completed. Total: 4h.
+
+Motivation (4/5) - Working with desktop paper prototype 😃. Concerns regarding time allowed for project today.
+
+Questions:
+
+ * Added one about the ways to organize notes. Research to be continued...
+ * When filtering, should we intersect or add selected groups? Without going to a query system when filtering, I had the idea to create a sectioned list: full-match first (intersection of all selected groups) and then partial match (one of selected group). Hence, the resulting list would have all the results. But then, would the original order bring confusion? More tests during implementation will be needed!
+
+Future considerations:
+
+ * See the iterations listed above for the Organize view.
 
 [Back to top ↑](#)
 
