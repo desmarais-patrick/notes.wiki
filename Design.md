@@ -182,29 +182,52 @@ Drag-and-drop feature to help re-order and review the hierarchy of projects or t
 
 ### Paper prototype
 
-*Preparing a first paper prototype*
+*Preparation*
 
-I detailed the user stories outlined during [Analysis](Analysis#user-stories) in order to divide them into groups of related stories I called *epics*. I imagined these group of user stories as iterations for releasing the app incrementally during development. Consequently, I started to realize the amount of work to just do basic editing, relative to all the features, will be considerable foundational work.
+While drawing mockups, I had a better idea of the application with all its features. However, I started to realize that a careful and motivating approach to development would involve iterations. Before building all the features, I would go through a few steps. 🚀
+ 
+From the [Analysis](Analysis#user-stories), I further detailed the user stories in order to group them into *epics*. This grouping can be found in [backlog.pdf](https://github.com/desmarais-patrick/notes/blob/master/assets/exports/backlog.pdf). These *epics* act as iterations for releasing the app incrementally during development. The first iteration is about basic editing, i.e. create, edit, delete and list notes. 😉
 
-Hence, I prepared the terrain for paper prototypes by decomposing the backlog items further into screens and components following the iteration for the project. The drawing of elements were planned for desktop at first, then mobile.
+Building the backlog and its iterations, I started to realize that there is reasonable amount of work to just do basic editing. 😅 This exercise was really helpful, and I finally listed a few screens and components that will be first designed and developed. 😀
 
-After a few additional sketches, I started drawing each element for screens Write, List and Organize. I finally cut them and was quite proud of the result: [Notes App - Paper Prototype for Desktop](https://vimeo.com/334541709) on [Vimeo](https://vimeo.com).
+*Drawing*
 
-*Running paper prototype*
+Paper prototyping requires some planning and decisions.
 
-Running the prototype by hand, with myself, I considered all the user stories up to, and excluding, *Search*. Hence, it involved iterations for:
+I chose two prototypes:
+
+ * Desktop
+ * Mobile
+
+I chose five iterations:
 
  * Basic editing
  * Recently deleted
  * Login
  * Organize
- * Long note-taking
+ * Long note-taking (desktop only)
+
+I marked my window size for desktop, and I sketched the different components. Once sketches were completed, I took pictures, cut pieces of paper and prepared to run every user story.
+
+[Notes App - Paper Prototype for Desktop](https://vimeo.com/334541709) on [Vimeo](https://vimeo.com)
+
+Running such user stories was encouraging aobut design choices, but it also revealed very interesting questions. For example, the *Organize* iteration exposed confusion between filtering and adding groups to notes. Opening this concept, I divided a few more iterations just for those two features: filtering and adding to groups. This is not the only revelation, as buttons and labels were added while sketching and running the prototypes while analyzing every action in the app.
+
+I later did the same for mobile.
+
+*Documentation*
+
+Notes taken during the prototype runs were documented as user flows for desktop and mobile:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-desktop-iteration-1.jpg" alt="Paper prototype on desktop - Iteration 1" width="270">
 
-Figure: Paper prototype as user flow for iteration 1.
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-mobile-iteration-1.jpg" apt="Paper prototype on mobile - Iteration 1" width="270">
 
-<!-- TODO Insert documentation image from Sketch with all the notes taken during the run for the user stories. Mobile. -->
+Figure 4 & 5: Paper prototypes as user flow for iteration 1.
+
+*Conclusion*
+
+Paper prototypes add confidence as to the foundation for this design. The first iterations are now clearer and the ground is set for building the user interface, later starting development.
 
 [Back to top ↑](#)
 
