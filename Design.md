@@ -1,23 +1,22 @@
-## Outline
+The design page has been divided into:
 
  * [User Experience](#user-experience)
    * [Sketch](#sketch)
    * [Research](#research)
    * [Paper prototype](#paper-prototype)
- * User Interface
-   * Mood board
-   * Design system
-   * Layouts (Web desktop & mobile)
-   * User flows (with layouts)
-   * Animation notes (look & feel)
+ * [User Interface](#user-interface)
+   * [Mood board](#mood-board)
+   * [Design system](#design-system)
+   * [Layout](#layout)
+ * [Further Design'ing](#further-designing)
 
-⌐
+The page will be improved as the project progresses.
 
 ## User Experience
 
 ### Sketch
 
-For the **main screen**, sketches have evolved to include 5 main elements:
+The **main screen** evolved to include 5 main elements:
 
  * Sidebar for context
  * Search bar
@@ -25,17 +24,17 @@ For the **main screen**, sketches have evolved to include 5 main elements:
  * Notes
  * Groups
 
-Here is a preview of a few sketches:
+Preview of the evolution:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/sketches.jpg" title="Initial sketches for Notes app" width="270">
 
-Figure 1: Initial sketches for Notes app
+`Figure 1` Sketching for Notes app
 
 These initial drafts explore various interface options but only keep focus on a few design elements and states, hence supporting the goal of this first design:
 
 > Give a direction before starting the implementation.
 
-Here are a few notes based on these designs:
+*Notes*:
 
  * On mobile, the **main screen** is slightly different, and gives birth to additional screens to account for reduced screen estate.
 
@@ -45,42 +44,34 @@ Here are a few notes based on these designs:
 
  * Finally, additional notes were taken for **help** and shortcut sections to improve the experience.
 
----
-
 The initial list of elements was much larger, log of April 24th:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-24.png" title="Mockup dynamic input (02)" width="270">
 
-Figure 2: Initial list of design elements.
+`Figure 2` Initial list of design elements.
 
-The above sketches take inspiration from many contemporary apps used in 2019. The following research section explores some of those apps.
+The above sketches take inspiration from many contemporary apps used in 2017-19. The following research section explores some of those inspirations.
 
 [Back to top ↑](#)
 
-⌐
-
 ### Research
 
-Before moving forward with a version 2 of the design, I analyzed a few applications with regards to their user experience. A few notes have been taken for the following apps:
+Before refining the previous sketch, popular apps used for note-taking or task management have been analyzed with regards to their user experience and user interface.
+
+*Apps analyzed*:
 
  * *Notes* (iOS, macOS, Web)
  * *Evernote* (iOS, macOS, Web)
  * *Google Keep* (iOS, Web)
  * *Todoist* (iOS, macOS ~ Web)
 
-They are popular tools used for note-taking or task management.
-
----
-
-✪ **Attachments**
+*Notes*:
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/analysis.jpg" title="Analysis notes" width="270">
 
-Figure 3: Analysis notes divided by apps.
+`Figure 3` Analysis notes divided by apps.
 
----
-
-✪ **General Notes**
+#### Summary
 
 *Impressive quality!* 👌
 
@@ -128,11 +119,9 @@ While the information hierarchy is conserved as compared to desktop versions of 
 
 🤔 Creating a good information hierarchy, thinking of both desktop and mobile aspects, is key to building a responsive design.
 
----
+#### App-Specific Lessons
 
-✪ **App-Specific Lessons**
-
-*Notes's consistency*
+*Notes' consistency*
 
 Desktop and mobile apps are my favorite for writing notes. Organizing notes is simple, using folders; hence, bringing more organization flavour makes sense for my use cases of note-taking. The experience between desktop and mobile seemed like one (I'm only so used to it I guess). Web experience proved interestingly different, as one with less of the rich secondary features, leaner.
 
@@ -174,15 +163,13 @@ Drag-and-drop feature to help re-order and review the hierarchy of projects or t
 
 > I am ambivalent if such effort investment for drag-and-drop is worth it for a first version. Will I want to compile a new version every time the organization of groups changes? Ordering flexibility...
 
----
-
 [Back to top ↑](#)
-
-⌐
 
 ### Paper prototype
 
-*Preparation*
+> Create and test user interfaces quickly and cheaply!
+
+#### Preparation
 
 While drawing mockups, I had a better idea of the application with all its features. However, I started to realize that a careful and motivating approach to development would involve iterations. Before building all the features, I would go through a few steps. 🚀
  
@@ -190,16 +177,16 @@ From the [Analysis](Analysis#user-stories), I further detailed the user stories 
 
 Building the backlog and its iterations, I started to realize that there is reasonable amount of work to just do basic editing. 😅 This exercise was really helpful, and I finally listed a few screens and components that will be first designed and developed. 😀
 
-*Drawing*
+#### Drawing
 
 Paper prototyping requires some planning and decisions.
 
-I chose two prototypes:
+*Two prototypes*:
 
  * Desktop
  * Mobile
 
-I chose five iterations:
+*Five iterations*:
 
  * Basic editing
  * Recently deleted
@@ -215,7 +202,7 @@ Running such user stories was encouraging aobut design choices, but it also reve
 
 I later did the same for mobile.
 
-*Documentation*
+#### Documentation
 
 Notes taken during the prototype runs were documented as user flows for desktop and mobile:
 
@@ -223,20 +210,43 @@ Notes taken during the prototype runs were documented as user flows for desktop 
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-mobile-iteration-1.jpg" apt="Paper prototype on mobile - Iteration 1" width="270">
 
-Figure 4 & 5: Paper prototypes as user flow for iteration 1.
+`Figure 4 & 5`: Paper prototypes as user flow for iteration 1.
 
-*Conclusion*
+#### Tests completed
 
-Paper prototypes add confidence as to the foundation for this design. The first iterations are now clearer and the ground is set for building the user interface, later starting development.
+Paper prototypes added confidence as to the foundation for this design. The first iterations are now clearer and the ground is set for building the user interface, later starting development.
 
 [Back to top ↑](#)
 
-⌐
-
 ## User Interface
 
+[Back to top ↑](#)
+
 ### Mood board
+
+
+[Back to top ↑](#)
+
 ### Design system
-### Layouts
-### User Flows
-### Animation notes
+
+
+[Back to top ↑](#)
+
+### Layout
+
+[Back to top ↑](#)
+
+## Further Design'ing
+
+In later steps of this project, more design methods will be explored:
+
+ * Revised mood board..to explore a colourful, personal touch.
+ * Complete design system and layouts..to plan more consistency and alignments.
+ * User flow with layouts..to explore user steps towards achieving goals in the app.
+ * Animation notes..to explore transitions with tools such as Framer and Flinto.
+
+The design documentation should be a constant progress, a terrain for practice and experimentation. Design is for artists that present themselves to work everyday, though there comes time for materialization. Let's go to coding.
+
+⎘ Next page: [Architecture](Architecture)
+
+[Back to top ↑](#)
