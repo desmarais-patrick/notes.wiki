@@ -5,7 +5,7 @@ Ordered, contextual links to pages of this Wiki.
  * [Analysis](Analysis) (project context, high-level solution)
  * [Roadmap](Roadmap) (epics, schedule)
  * [Design](Design) (user experience, user interface)
- * [Architecture](#) (client, server)
+ * [Architecture](Architecture) (systems overview, API model)
 
 **Working**
 
