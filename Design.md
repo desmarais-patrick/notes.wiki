@@ -10,7 +10,7 @@ The design page has been divided into:
    * [Layout](#layout)
  * [Further Design'ing](#further-designing)
 
-The page will be improved as the project progresses.
+The page will be improved as the project progresses through its different phases.
 
 ## User Experience
 
