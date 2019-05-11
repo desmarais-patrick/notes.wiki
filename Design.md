@@ -220,10 +220,29 @@ Paper prototypes added confidence as to the foundation for this design. The firs
 
 ## User Interface
 
+While many iterations have been explored during the initial sketching, the user interface is concentrated into the first phase of development.
+
 [Back to top ↑](#)
 
 ### Mood board
 
+*Disclaimer*: I don't own, nor did I ask for permission 😊, to use any of the pictures in the following mood board. I wish to respect the rights and ownership of these images, as found on Pinterest or Google Images, so please contact me in case of inappropriate use. My intention is to present my inspirations for creating a personal, homely user interface for the Notes app. Sorry if I offend anyone, I don't mean to steal or damage reputation of anyone.
+
+<img src="https://raw.githubusercontent.com/desmarais-patrick/notes/master/assets/exports/mood-board.jpg" alt="Mood board" width="270"/>
+
+`Figure 6`: Mood board
+
+*Notes for this mood board*:
+
+> In Frank Chimero’s approach to his old website, he looks for a homely feeling, with many things to discover. I wish to reproduce such feeling with the Notes app and bring a personal twist. A new product name might help, some artistic colours and shapes too.
+
+> In one of Frank Chimero’s article, Web Grain, he explains his inspiration from art to apply responsiveness to Web's natural grain. Adding more content when scaling up, naturally completing a bigger picture, vertical scrolling. In further UX iterations, I wish to see how this app could be made more vertical.
+
+> The fonts I plan to use should be inviting to write and read. I aim for popular, well established fonts at first, such as Helvetica. I should plan further experiments with native fonts, well supported by the platforms, and easy to the eye when working long hours on such platforms.
+
+> The colours of a notebook: blue lines, red margin line, yellow-white background with dark-grey pencil. Even a touch of ink, a drop of ink on the background might bring a cool effect. The graphic could be pencil-drawn too to express the basic aspect of the first iteration.
+
+> As the product will evolve, I wish to explore crafting my own font and incorporating more colours. Movie inspirations from Pixar (*Up* and *Moana*), movie/game inspirations (*Transistor* and *Spiderman into the Spider-Verse*), nature patterns and colours…I have many cool exercises in mind!
 
 [Back to top ↑](#)
 
