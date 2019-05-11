@@ -35,7 +35,7 @@ Future considerations are ideas emanating during development. They are also  rec
 |          |       | 7   | ...   |      |
 |          |       | 8   | ...   |      |
 |          |       | 9   | ...   |      |
-|          |       | 10  | ...   |      |
+|          |       | 10  | User interface design | [Link](#may-tenth) |
 | -        |       |     |       |      |
 
 ⌜
@@ -81,6 +81,8 @@ The effectiveness is encouraging. Estimates vary close to 25%. I'm motivated to 
 🗒 **April 26th, 2019** Design research & first logbook entry.
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-26.jpg" title="Log sheet for 2019-04-26" width="270">
+
+`Figure` Log sheet for today.
 
 Productivity (4/5) - Revised planning, more conservative, more motivating. 100% task completed 10% faster than expected (5h instead of 5h 45m).
 
@@ -143,7 +145,7 @@ Future considerations:
 I finished drawing many components for paper prototype. 😀 I only realized I was missing the mobile prototype at the end of the day. 😅 Drawing and cutting pieces, I already started taking notes on how animation could reveal the components, how much padding for easy-or-difficult clicks.
 
 <!-- TODO: Add image for paper prototype on desktop.
-<img src="https://github.com/desmarais-patrick/notes/blob/.../assets/exports/paper-prototype.jpg" title="Paper prototype components (desktop)" width="270"> -->
+<img src="https://github.com/desmarais-patrick/notes/blob/.../assets/exports/paper-prototype.jpg" alt="Paper prototype components (desktop)" width="270"> -->
 
 I am undecided how to document running user stories through this paper prototype. Photo album, Youtube/Vimeo video... 🤔
 
@@ -203,4 +205,40 @@ Future considerations:
  * See the iterations listed above for the Organize view.
 
 [Back to top ↑](#)
+
+⌜
+
+## May Tenth
+
+🗒 **Monday, May 10th, 2019** User interface design.
+
+It has been a hard week to finish the paper prototype. I expected to finish last Friday, but I wasn't productive enough. I knew I had to review the roadmap (which I didn't update yet in the Wiki), and I have been avoiding this. Hard to face reality about not meeting expectations... 😊 New lessons here.
+
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-write-screen.png" alt="User interface design for iteration 1" width="270"/>
+
+`Figure` User interface design for iteration 1.
+
+Design has been completed 😃, for the first iteration anyway 😅. I will start on the architecture Monday morning, and being setting up the tools for coding and releasing the app. 🚀
+
+Productivity (3/5) - Good design this morning and documentation this afternoon. 40% tasks completed. Total: 5h.
+
+Motivation (3/5) - New decisions about the end project, revised date. Lessons are not always easy.
+
+Lessons:
+
+ * While taking time to establish design and architecture is good to prepare project, clear objectives about dates, quality and features to develop help achieve success and review if a step is taking too long.
+ * Reviewing plan for a simpler one is bittersweet, but it really helps keep the motivation to finish and work out every small victory, even in a day.
+
+Questions:
+
+ * Can development be done based more on UX mockups, without UI designs all completed?
+
+> I took much time on the UX, and didn't leave enough time polishing the UI. The resulting appearance might not be as I expected. It will be interesting to see if some polishing can be done during development, with some experimentation.
+
+Future considerations:
+
+ * Many elements have been outlined at the end of the [Design](Design) page for later iterations of the project: crafting our own font, homely feeling with colours, animations with tools such as Framer and Flinto.
+
+[Back to top ↑](#)
+
 
