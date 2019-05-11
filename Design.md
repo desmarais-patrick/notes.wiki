@@ -210,7 +210,7 @@ Notes taken during the prototype runs were documented as user flows for desktop 
 
 <img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-mobile-iteration-1.jpg" apt="Paper prototype on mobile - Iteration 1" width="270">
 
-`Figure 4 & 5`: Paper prototypes as user flow for iteration 1.
+`Figure 4 & 5` Paper prototypes as user flow for iteration 1.
 
 #### Tests completed
 
@@ -230,7 +230,7 @@ While many iterations have been explored during the initial sketching, the user 
 
 <img src="https://raw.githubusercontent.com/desmarais-patrick/notes/master/assets/exports/mood-board.jpg" alt="Mood board" width="270"/>
 
-`Figure 6`: Mood board
+`Figure 6` Mood board
 
 *Notes for this mood board*:
 
@@ -248,10 +248,30 @@ While many iterations have been explored during the initial sketching, the user 
 
 ### Design system
 
+I started working on a design system to assemble colours, fonts and components. It's basic for now, but it should grow over the next phases, along with the complexity of the project.
+
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-design-system.jpg" alt="Design system" width="270"/>
+
+`Figure 7` Design system
 
 [Back to top ↑](#)
 
 ### Layout
+
+This is just the first layout for desktop, but it gives an idea of the direction for developing the interface.
+
+<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-write-screen.png" alt="Write screen on desktop" width="270"/>
+
+`Figure 8` Write screen on desktop
+
+*Notes*
+
+ * Logo feels out of place in the left column. ⚑
+ * Curious about integrating the graphic that will replace the right demi circle. 🤔
+ * Bin on the right is the only element with a gradient. 😕
+ * Border in the back button is too emotional. 😛
+
+I realized the difficulty in building a simple, balanced user interface. I imagined more details and harmony after assembling the mood board, but this is a good basis for the first iteration: simple, with room for improvement and feedback!
 
 [Back to top ↑](#)
 
@@ -266,6 +286,7 @@ In later steps of this project, more design methods will be explored:
 
 The design documentation should be a constant progress, a terrain for practice and experimentation. Design is for artists that present themselves to work everyday, though there comes time for materialization. Let's go to coding.
 
-⎘ Next page: [Architecture](Architecture)
-
 [Back to top ↑](#)
+
+
+⎘ Next page: [Architecture](Architecture)
