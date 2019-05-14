@@ -1,14 +1,14 @@
-## Outline
+This page has been divided into:
 
  * [Schedule](#Schedule)
  * [Epics](#Epics)
  * [Original Schedule](#Original-Schedule)
 
-⌐
+The content will be revised throughout the project to reflect its current state.
 
 ## Schedule
 
-This revised schedule follows a 12-week program to deliver the Web application for the *Notes* app.
+This revised schedule follows a 6-to-7-week program to deliver a beta, Web application for the *Notes* app.
 
 | Month | Week            | Topic     |
 |-------|-----------------|-----------|
@@ -16,34 +16,71 @@ This revised schedule follows a 12-week program to deliver the Web application f
 |       | 22 Apr - 26 Apr | A. Docs   |
 | May   | 29 Apr - 3 May  |           |
 |       |  6 May - 10 May | B. Setup  |
-|       | 13 May - 17 May | C. Server |
+|       | 13 May - 17 May | C. Code   |
 |       | 20 May - 24 May |           |
-|       | 27 May - 31 May |           |
-| June  |  3 Jun - 7  Jun | D. Client |
-|       | 10 Jun - 14 Jun |           |
-|       | 17 Jun - 21 Jun |           |
-|       | 24 Jun - 28 Jun | E. Deploy |
-| July  |  1 Jul - 5  Jul | F. Buffer |
-|       |  8 Jul - 12 Jul |           |
+|       | 27 May - 31 May | D. Deploy |
+| June  |  3 Jun - 7  Jun | E. Review |
 
-Reference table:
+*A. Docs*
 
-| Id | Title         | Description                    |
-|----|---------------|--------------------------------|
-| A  | Documentation | Analysis, design, architecture |
-| B  | Setup         | Tools, build, infrastructure   |
-| C  | Server        | API, database, gateway, authentication |
-| D  | Client        | Web app                        |
-| E  | Deploy        | Release, production            |
-| F  | Buffer        | 25% buffer                     |
+This is the documentation. I included:
 
-⌐
+ * Analysis (why this project, its scope)
+ * Design (user experience and user interface)
+ * Architecture (client app, servers, tools)
 
-## Epics
+With such preparation, many decisions will be taken once implementation starts.
 
-The following stories aim to explain why the project has been decomposed this way from perspectives of management, engineering and design.
+*B. Setup*
 
-*Management*
+This is where I install and setup software before starting to code.
+I included:
+
+ * Install development tools and software libraries.
+ * Buy domain name(s) and setup cloud infrastructure.
+ * Prepare deployment process with hello-world app.
+
+With setup completed, it'll be easier to test the app during development.
+
+*C. Code*
+
+This is where the automated tests and algorithms are put together in code.
+I included:
+
+ * Database scripts and data fixtures.
+ * API server implementation using popular software libraries.
+ * Web application interface development and communication with server.
+ * Gateway server setup and static file storage.
+
+With code in place, the beta version of the application will come to life.
+
+*D. Deploy*
+
+This is the final step to release the application and integrate all the work.
+I included:
+
+ * Deploy application to production.
+ * Add necessarity security for the release of the app.
+
+*E. Review*
+
+This step is the retrospective over this 7-week-long sprint towards beta app.
+I included:
+
+ * Document and evaluate solution based on design and initial scope.
+ * Analyze work logs with regards to productivity and motivation.
+ * Identify lessons for next iterations, next projects.
+ * Review remaining questions.
+ * Plan next iterations.
+
+
+[Back to top ↑](#)
+
+## Project management
+
+The following objectives describe the vision behind the management, engineering and design during this project:
+
+ *Management*
 
  * As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
 
@@ -53,19 +90,9 @@ The following stories aim to explain why the project has been decomposed this wa
 
  * As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
 
- * As a developer, I want changes to be **tested automatically** when pushed before production in order to develop a quality solution.
-
- * As a developer, I want to be able to **test performance** of the API in production in order to fine-tune the implementation for better performance.
-
- * As a developer, I want to **create releases** for stage or production using automated tools in order to develop efficiently, with minimal errors.
-
- * As a developer, I want to **test in production** in order to uncover issues when a new release is published.
-
 *Design*
 
  * As a designer, I want to draw **mockups**, including animation and keyboard-shortcut specifics, in order to give a direction for the experience using this app.
-
- * As a designer, I want to build one **user flow** for note-taking, another for organizing, in order to give an idea of the navigation and interaction within the app.
 
  * As a designer, I want to create a **mood board** in order to capture fonts, texts, colors, layouts that will inspire the look-and-feel for the app.
 
@@ -73,7 +100,16 @@ The following stories aim to explain why the project has been decomposed this wa
 
  * As a designer, I want to design the interface **layouts** with specifications for both desktop and mobile in order to communicate details to develop the app.
 
-⌐
+
+### Comments
+
+While on the third week on this roadmap, I realize I will have spent more than 50% of my time in planning mode, preparing the app's design, both in terms of design and architecture.
+
+The reason why I spend so much time on planning and design is that I'm trying to capture more of the software development lifecycle than jump right into code. This steady progression towards the coding part helps analyze the situation and reflect on the process towards building a good quality app.
+
+However, being in this third week, after analyzing three apps more in depth, regarding the experience and deducting the amount of scalability behind these products, I realize the effort to build such apps is impressive. While I tried to distill to the basic functionality to make a notes app in a few weeks, I am hurt to see that I won't be able to bring my efforts to the level of a professional app with basic features. This realistic mirror towards my skills is an important lesson towards my next iteration in the project, and my projects in other settings.
+
+[Back to top ↑](#)
 
 ## Original Schedule
 
@@ -94,3 +130,5 @@ To compare at the end of this project, this is the original schedule which spann
 |       | 24 Jun - 28 Jun | F. Buffer |
 | July  |  1 Jul - 5  Jul |           |
 |       |  8 Jul - 12 Jul |           |
+
+[Back to top ↑](#)
