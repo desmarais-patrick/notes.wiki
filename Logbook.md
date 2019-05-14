@@ -1,11 +1,17 @@
-Logbook reflects thinking during this project.
+Logbook reflects thinking during this project. It has been divided into:
 
-⌜
+ * [Structure](#structure)
+ * [Logs](#logs)
 
-Log structure:
+Logs will be appended as the project progresses.
+
+## Structure
+
+A log should take the form of:
 
  * Theme (a few words)
- * Log sheet (picture scan)
+ * Overview of work done (1-2 sentences, log sheet if available)
+ * Overview of what's to come (1-2 sentences)
  * Rating for productivity (over 5, higher better)
  * Rating for motivation (over 5, higher better)
  * Questions left at the end of the day (0-3)
@@ -13,13 +19,13 @@ Log structure:
 
 Ratings are meant to observe work spirit throughout project. Maybe I can identify which parts were most motivating and reflect on what are my productivity and motivation patterns. Hence, ratings should be accompanied with quick notes as complement. *Productivity* is based on the amount of tasks completed and time within weekdays between 9am and 5pm. *Motivation* is based on the overall satisfaction at beginning, during and the end of the day.
 
-Questions arising during design and development are first recorded here for context, then filtered for resolution in the [Questions](questions) page.
+Questions arising during design and development are first recorded here for context, then filtered for resolution in the [Questions](/desmarais-patrick/notes/wiki/Questions) page.
 
-Future considerations are ideas emanating during development. They are also  recorded here before filter in the [Future Considerations](future-considerations) page.
+Future considerations are ideas emanating during development. They are also recorded here before being filtered in the [Future Considerations](/desmarais-patrick/notes/wiki/Future%20Considerations) page.
 
-⌜
+[Back to top ↑](#)
 
-# Logs
+## Logs
 
 | Week no. | Month | Day | Theme | Link |
 |:--------:| -----:|:---:| ----- | ---- |
@@ -37,10 +43,16 @@ Future considerations are ideas emanating during development. They are also  rec
 |          |       | 9   | ...   |      |
 |          |       | 10  | User interface design | [Link](#may-tenth) |
 | -        |       |     |       |      |
+| 4        |       | 13  | Code architecture | [Link](#may-thirteenth) |
+|          |       | 14  | ...   |      |
+|          |       | 15  | ...   |      |
+|          |       | 16  | ...   |      |
+|          |       | 17  | ...   |      |
+| -        |       |     |       |      |
 
-⌜
+[Back to top ↑](#)
 
-## First Log
+### First Log
 
 This project takes root in many personal projects that were started, mostly remaining in a design stage. Finally, for the next two months, I plan on creating a working application.
 
@@ -74,8 +86,6 @@ See repo at [notes/assets/log](https://github.com/desmarais-patrick/notes/tree/m
 
 The effectiveness is encouraging. Estimates vary close to 25%. I'm motivated to continue exploring this format.
 
----
-
 [Back to top ↑](#)
 
 🗒 **April 26th, 2019** Design research & first logbook entry.
@@ -97,9 +107,9 @@ Future considerations:
 
  * Build app with less features. Ex. No group edits, but personally-themed groups designed by myself. ==> Bring down complexity, upgrade quality.
 
-⌜
+[Back to top ↑](#)
 
-## May First
+### May First
 
 🗒 **May 1st, 2019** Prepare paper prototype.
 
@@ -136,9 +146,7 @@ Future considerations:
 
 [Back to top ↑](#)
 
-⌜
-
-## May Third
+### May Third
 
 🗒 **May 3rd, 2019** Desktop paper prototype.
 
@@ -167,9 +175,7 @@ Future considerations:
 
 [Back to top ↑](#)
 
-⌜
-
-## May Sixth
+### May Sixth
 
 🗒 **Monday, May 6th, 2019** Paper prototypes.
 
@@ -206,9 +212,7 @@ Future considerations:
 
 [Back to top ↑](#)
 
-⌜
-
-## May Tenth
+### May Tenth
 
 🗒 **Monday, May 10th, 2019** User interface design.
 
@@ -241,4 +245,28 @@ Future considerations:
 
 [Back to top ↑](#)
 
+### May Thirteenth
+
+🗒 **Monday, May 13th, 2019** Code architecture.
+
+I worked on the code architecture. The result of today's sketching and thoughts will soon be found on the [Architecture](/desmarais-patrick/notes/wiki/Architecture) page. I am missing a few digital diagrams, as sketching was initially done by hand for more freedom for annotations. 😉
+
+Tomorrow, I wish to finish the code architecture section and move on to researching tools and technologies to help build the project. 🚀
+
+Productivity (4/5) - 80% of planned tasks completed. Total: 6h 30m.
+
+Motivation (4/5) - Good plan today, wish to gradually increase number of hours spend on project per day.
+
+Questions:
+
+ * When working on a personal project on his own time, how much self-confidence and courage is necessary to set his own target date and respect it, while achieving what I expected and maintaining a good life balance?
+
+ * As project scope is at its minimal, are automated tests and automatic deployment processes considered over-engineering for such a simple architecture? If so, what is the tipping point where they should be integrated before it becomes a technical debt?
+
+Future considerations:
+
+ * Transform diagrams drawn into UML standard diagrams.
+ * Find or develop a tool to draw basic UML diagrams without the clunkiness or heavy price tag.
+
+[Back to top ↑](#)
 
