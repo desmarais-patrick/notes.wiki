@@ -226,6 +226,13 @@ While many iterations have been explored during the initial sketching, the user 
 
 ### Mood board
 
+I created a collage of ideas from observation, using:
+
+ * screenshots,
+ * designs and illustrations,
+ * quotes and inspirational movie scenes,
+ * fonts and colour palettes.
+
 *Disclaimer*: I don't own, nor did I ask for permission 😊, to use any of the pictures in the following mood board. I wish to respect the rights and ownership of these images, as found on Pinterest or Google Images, so please contact me in case of inappropriate use. My intention is to present my inspirations for creating a personal, homely user interface for the Notes app. Sorry if I offend anyone, I don't mean to steal or damage reputation of anyone.
 
 <img src="https://raw.githubusercontent.com/desmarais-patrick/notes/master/assets/exports/mood-board.jpg" alt="Mood board" width="270"/>
