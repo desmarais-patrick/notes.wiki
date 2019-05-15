@@ -1,4 +1,4 @@
-## Outline
+The Analysis page has been divided into:
 
  * [Context](#context)
  * [Research and inspiration](#research-and-inspiration)
@@ -6,7 +6,7 @@
  * [User stories](#user-stories)
  * [Non-functional requirements](#non-functional-requirements)
 
-⌐
+The page will be updated following the project iterations.
 
 ## Context
 
@@ -27,7 +27,7 @@ Hence, I use notes as a first repository, a bit like a "brainstorming center" to
 
 This Notes project is also an opportunity to experiment with programming and design. 🤓
 
-⌐
+[Back to top ↑](#)
 
 ## Research and inspiration
 
@@ -89,7 +89,7 @@ Collaboration is done using Google Drive, and an interesting drawing feature is 
 
 While the approach is fresh and different, I prefer the compact-list approach. While organizing seems the most advanced compared to *Notes* and *Evernote*, I had difficulty to keep things clean and in order with both labels and colors. Like the other apps, the flat structure of labels (one, top level list) is limiting if we seek to organize further how labels relate to each other. For example, dimensions of time (short-, medium- and long-term) could be grouped together to qualify a note with an action and easily switch between groups of time. The same for a place or a type. But then is that still a note, or now a project, a recurrence, an objective, a list?
 
-⌐
+[Back to top ↑](#)
 
 ## Proposed solution
 
@@ -114,20 +114,20 @@ As *Notes* and *Evernote* and *Google Keep* outline, and as my experience using 
 
 Drawing from features, here is a mockup of the main user interface for the proposed solution:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/notes-app-mockup-1.png" width="400" />
+<img src="/desmarais-patrick/notes/blob/master/exports/notes-app-mockup-1.png" alt="Mockup of the Notes app" width="400" />
 
-Figure 1: Notes app mockup
+`Figure 1` Notes app's interface.
 
 
 ### Architecture
 
 Here is a simple diagram of the architecture used for building the proposed solution as a Web application:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/notes-app-architecture.png" width="400" />
+<img src="/desmarais-patrick/notes/blob/master/exports/notes-app-architecture.png" alt="Diagram of the Notes app" width="400" />
 
-Figure 2: Notes app architecture
+`Figure 2` Notes app's architecture
 
-⌐
+[Back to top ↑](#)
 
 ## User stories
 
@@ -155,7 +155,7 @@ Figure 2: Notes app architecture
 
 Note that no user stories have been created for creating or editing **groups**, nor **signing up**. These features are important for customizing the app based on user preferences. The additional complexity in designing and developing such features require more time and effort, and they should be considered in the next phases for this project.
 
-⌐
+[Back to top ↑](#)
 
 ## Non-Functional Requirements
 
@@ -165,3 +165,4 @@ For security reasons, the number of characters per note should be limited to 100
 
 For performance, pages should load on average in less than 1 second. API calls should return values on average in less than 100ms.
 
+[Back to top ↑](#)
