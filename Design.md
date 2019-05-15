@@ -26,7 +26,7 @@ The **main screen** evolved to include 5 main elements:
 
 Preview of the evolution:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/sketches.jpg" title="Initial sketches for Notes app" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/design/sketches.jpg" title="Initial sketches for Notes app" width="270">
 
 `Figure 1` Sketching for Notes app
 
@@ -46,7 +46,7 @@ These initial drafts explore various interface options but only keep focus on a 
 
 The initial list of elements was much larger, log of April 24th:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-24.png" title="Mockup dynamic input (02)" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/log-01-2019-04-24.png" title="Mockup dynamic input (02)" width="270">
 
 `Figure 2` Initial list of design elements.
 
@@ -67,7 +67,7 @@ Before refining the previous sketch, popular apps used for note-taking or task m
 
 *Notes*:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/analysis.jpg" title="Analysis notes" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/analysis/analysis.jpg" alt="Analysis notes" width="270">
 
 `Figure 3` Analysis notes divided by apps.
 
@@ -206,9 +206,9 @@ I later did the same for mobile.
 
 Notes taken during the prototype runs were documented as user flows for desktop and mobile:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-desktop-iteration-1.jpg" alt="Paper prototype on desktop - Iteration 1" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/design/paper-prototype-desktop-iteration-1.jpg" alt="Paper prototype on desktop - Iteration 1" width="270">
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/paper-prototype-mobile-iteration-1.jpg" apt="Paper prototype on mobile - Iteration 1" width="270">
+<img src="https://github.com/desmarais-patrick/notes/blob/master/exports/design/paper-prototype-mobile-iteration-1.jpg" apt="Paper prototype on mobile - Iteration 1" width="270">
 
 `Figure 4 & 5` Paper prototypes as user flow for iteration 1.
 
@@ -235,7 +235,7 @@ I created a collage of ideas from observation, using:
 
 *Disclaimer*: I don't own, nor did I ask for permission 😊, to use any of the pictures in the following mood board. I wish to respect the rights and ownership of these images, as found on Pinterest or Google Images, so please contact me in case of inappropriate use. My intention is to present my inspirations for creating a personal, homely user interface for the Notes app. Sorry if I offend anyone, I don't mean to steal or damage reputation of anyone.
 
-<img src="https://raw.githubusercontent.com/desmarais-patrick/notes/master/assets/exports/mood-board.jpg" alt="Mood board" width="270"/>
+<img src="/desmarais-patrick/notes/master/exports/design/mood-board.jpg" alt="Mood board" width="270"/>
 
 `Figure 6` Mood board
 
@@ -257,7 +257,7 @@ I created a collage of ideas from observation, using:
 
 I started working on a design system to assemble colours, fonts and components. It's basic for now, but it should grow over the next phases, along with the complexity of the project.
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-design-system.jpg" alt="Design system" width="270"/>
+<img src="/desmarais-patrick/notes/blob/master/exports/design/ui-design-system.jpg" alt="Design system" width="270"/>
 
 `Figure 7` Design system
 
@@ -267,7 +267,7 @@ I started working on a design system to assemble colours, fonts and components. 
 
 This is just the first layout for desktop, but it gives an idea of the direction for developing the interface.
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-write-screen.png" alt="Write screen on desktop" width="270"/>
+<img src="/desmarais-patrick/notes/blob/master/exports/design/ui-write-screen.png" alt="Write screen on desktop" width="270"/>
 
 `Figure 8` Write screen on desktop
 
