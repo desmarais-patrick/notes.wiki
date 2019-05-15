@@ -1,10 +1,10 @@
 The architecture page has been divided into:
 
  * [Systems overview](#systems-overview)
- * [Client Application Modules](#client-application-modules)
+ * [Client application modules](#client-application-modules)
  * [URL routes](#url-routes)
  * [API routes](#api-routes)
- * [API Server Modules](#api-server-modules)
+ * [API server modules](#api-server-modules)
  * [Data model](#data-model)
  * [Further architecture'ing](#further-architectureing)
 
@@ -21,9 +21,9 @@ Web application files, such as HTML, CSS and JavaScript files, will be available
 
 API server gives access to the application data stored on a database system. This API server contain the logic to translate stored data to the client.
 
-<img src="/desmarais-patrick/blob/master/exports/architecture/systems-overview.svg" width="270" alt="Client-server architecture">
+<img src="/desmarais-patrick/notes/blob/master/exports/architecture/systems-overview.svg" width="600" alt="Client-server architecture">
 
-[Figure 1](/desmarais-patrick/blob/master/exports/architecture/systems-overview.svg) Client-server architecture.
+[Figure 1](/desmarais-patrick/notes/blob/master/exports/architecture/systems-overview.svg) Client-server architecture.
 
 [Back to top ↑](#)
 
@@ -39,9 +39,9 @@ The client application is divided into multiple layers.
 
 While the following Model-View-Controller architecture could be used on many platforms, it's first planned for Web:
 
-<img src="/desmarais-patrick/blob/master/exports/architecture/client-app.svg" width="270" alt="Client application modules">
+<img src="/desmarais-patrick/notes/blob/master/exports/architecture/client-app.svg" width="600" alt="Client application modules">
 
-[Figure 2](/desmarais-patrick/blob/master/exports/architecture/client-app.svg) Diagram of client app modules.
+[Figure 2](/desmarais-patrick/notes/blob/master/exports/architecture/client-app.svg) Diagram of client app modules.
 
 [Back to top ↑](#)
 
@@ -75,7 +75,9 @@ In the next iterations, more URLs will take form to allow users to bookmark the 
 
 ## API Routes
 
-A REST API has been described using the Swagger specifications. See [api.yaml](/desmarais-patrick/blob/master/exports/architecture/api.yaml).
+A REST API has been described using the Swagger specifications. See [api.yaml](/desmarais-patrick/notes/blob/master/exports/architecture/api.yaml).
+
+Pending deployment, the API may be viewed by copy-pasting `api.yaml` content to the online [Swagger Editor](https://editor.swagger.io/).
 
 [Back to top ↑](#)
 
@@ -85,9 +87,9 @@ The API server holds the logic for accessing the application data.
 
 As the logic complexity grows, new model and controller classes will join `NoteController` and `NoteModel` to help the router answer server requests. Similarly, database driver implementations can be added easily following the `DatabaseDriver` interface.
 
-<img src="/desmarais-patrick/blob/master/exports/architecture/api-server.svg" width="270" alt="API server module diagram">
+<img src="/desmarais-patrick/notes/blob/master/exports/architecture/api-server.svg" width="600" alt="API server module diagram">
 
-[Figure 3](/desmarais-patrick/blob/master/exports/architecture/api-server.svg) API server module diagram with annotations.
+[Figure 3](/desmarais-patrick/notes/blob/master/exports/architecture/api-server.svg) API server module diagram with annotations.
 
 [Back to top ↑](#)
 
@@ -95,9 +97,9 @@ As the logic complexity grows, new model and controller classes will join `NoteC
 
 The database model helps visualize the fields for the main collection of this database: `notes`.
 
-<img src="/desmarais-patrick/blob/master/exports/architecture/database-model.svg" width="270" alt="Data model">
+<img src="/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg" width="600" alt="Data model">
 
-[Figure 4](/desmarais-patrick/blob/master/exports/architecture/database-model.svg) Data model.
+[Figure 4](/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg) Data model.
 
 Handling group and delete actions will bring interesting questions to prioritize performance, readability and maintenance.
 
