@@ -78,11 +78,11 @@ As for the log sheet, an outline with estimates has been designed to capture pla
 
 Previous log sheets:
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-19.png" title="Log sheet for 2019-04-19" width="270">
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-22.png" title="Log sheet for 2019-04-22" width="270">
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-23.png" title="Log sheet for 2019-04-23" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/log-01-2019-04-19.png" title="Log sheet for 2019-04-19" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/log-01-2019-04-22.png" title="Log sheet for 2019-04-22" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/log-01-2019-04-23.png" title="Log sheet for 2019-04-23" width="270">
 
-See repo at [notes/assets/log](https://github.com/desmarais-patrick/notes/tree/master/assets/logs).
+See repo at [notes/assets/log](/desmarais-patrick/notes/tree/master/exports/logs).
 
 The effectiveness is encouraging. Estimates vary close to 25%. I'm motivated to continue exploring this format.
 
@@ -90,7 +90,7 @@ The effectiveness is encouraging. Estimates vary close to 25%. I'm motivated to 
 
 🗒 **April 26th, 2019** Design research & first logbook entry.
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/logs/log-01-2019-04-26.jpg" title="Log sheet for 2019-04-26" width="270">
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/log-01-2019-04-26.jpg" title="Log sheet for 2019-04-26" width="270">
 
 `Figure` Log sheet for today.
 
@@ -152,8 +152,7 @@ Future considerations:
 
 I finished drawing many components for paper prototype. 😀 I only realized I was missing the mobile prototype at the end of the day. 😅 Drawing and cutting pieces, I already started taking notes on how animation could reveal the components, how much padding for easy-or-difficult clicks.
 
-<!-- TODO: Add image for paper prototype on desktop.
-<img src="https://github.com/desmarais-patrick/notes/blob/.../assets/exports/paper-prototype.jpg" alt="Paper prototype components (desktop)" width="270"> -->
+<!-- Add component image of desktop paper prototype... <img src="/desmarais-patrick/notes/blob/master/exports/design/paper-prototype-desktop-iteration-1.jpg" alt="Paper prototype components (desktop)" width="270"> -->
 
 I am undecided how to document running user stories through this paper prototype. Photo album, Youtube/Vimeo video... 🤔
 
@@ -218,7 +217,7 @@ Future considerations:
 
 It has been a hard week to finish the paper prototype. I expected to finish last Friday, but I wasn't productive enough. I knew I had to review the roadmap (which I didn't update yet in the Wiki), and I have been avoiding this. Hard to face reality about not meeting expectations... 😊 New lessons here.
 
-<img src="https://github.com/desmarais-patrick/notes/blob/master/assets/exports/ui-write-screen.png" alt="User interface design for iteration 1" width="270"/>
+<img src="/desmarais-patrick/notes/blob/master/exports/design/ui-write-screen.png" alt="User interface design for iteration 1" width="270"/>
 
 `Figure` User interface design for iteration 1.
 
