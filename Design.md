@@ -235,7 +235,7 @@ I created a collage of ideas from observation, using:
 
 *Disclaimer*: I don't own, nor did I ask for permission 😊, to use any of the pictures in the following mood board. I wish to respect the rights and ownership of these images, as found on Pinterest or Google Images, so please contact me in case of inappropriate use. My intention is to present my inspirations for creating a personal, homely user interface for the Notes app. Sorry if I offend anyone, I don't mean to steal or damage reputation of anyone.
 
-<img src="/desmarais-patrick/notes/master/exports/design/mood-board.jpg" alt="Mood board" width="270"/>
+<img src="/desmarais-patrick/notes/blob/master/exports/design/mood-board.jpg" alt="Mood board" width="270"/>
 
 `Figure 6` Mood board
 
