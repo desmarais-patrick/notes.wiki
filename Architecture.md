@@ -6,6 +6,7 @@ The architecture page has been divided into:
  * [API routes](#api-routes)
  * [API server modules](#api-server-modules)
  * [Data model](#data-model)
+ * [Tools and software](#tools-and-software)
  * [Further architecture'ing](#further-architectureing)
 
 The page will be improved as the project progresses through its different phases.
@@ -102,6 +103,68 @@ The database model helps visualize the fields for the main collection of this da
 [Figure 4](/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg) Data model.
 
 Handling group and delete actions will bring interesting questions to prioritize performance, readability and maintenance.
+
+[Back to top ↑](#)
+
+## Tools and Software
+
+This section surveys different tools and software to help build the proposed design and architecture.
+It has been divided into:
+
+ * [Tools](#tools)
+ * [Platforms](#platforms)
+ * [Technologies and frameworks](#technologies-and-frameworks)
+
+More choices will be taken during development, keeping in mind that less tools might help keep a simpler approach to building software.
+
+### Tools
+
+*Integrated development environments (IDEs)*
+
+ * VIM
+ * Sublime
+ * Atom
+ * Visual Studio Code
+ * IntelliJ Webstorm ($)
+
+For its light aspect, *Visual Studio Code* seems a good option.
+
+### Platforms
+
+*Cloud platform*
+
+Following preliminary research, *Google Cloud* has been chosen based on pricing and curiosity, having already worked with Amazon Web Services.
+
+### Technologies and Frameworks
+
+*Server technology*
+
+For the API server, many technologies and frameworks come to mind:
+
+ * Node.js technology (JavaScript)
+ * Apollo platform (JavaScript)
+ * Spring framework (Java)
+ * Django framework (Python)
+ * Echo framework (Go)
+
+Being more familiar with *Node.js*, though not its latest versions and ECMAScript features.
+
+Future iterations could explore other frameworks and programming languages to compare with this initial choice.
+
+*Client technology*
+
+For the Web client, many technologies and frameworks come to mind:
+
+ * JavaScript
+ * Apollo platform
+ * React.js
+ * Vue.js
+ * Angular
+
+Being more familiar with *JavaScript*, though not the latest ECMAScript features.
+
+Future iterations should, similarly to server technology, explore other platforms to compare with this initial choice.
+More platforms (iOS, Android, macOS) will also reveal other technologies and frameworks to compare with the Web.
 
 [Back to top ↑](#)
 
