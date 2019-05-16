@@ -45,7 +45,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 4        |       | 13  | Code architecture | [Link](#may-thirteenth) |
 |          |       | 14  | ...   |      |
-|          |       | 15  | ...   |      |
+|          |       | 15  | Paper-to-digital architecture | [Link](#may-fifteenth) |
 |          |       | 16  | ...   |      |
 |          |       | 17  | ...   |      |
 | -        |       |     |       |      |
@@ -266,6 +266,45 @@ Future considerations:
 
  * Transform diagrams drawn into UML standard diagrams.
  * Find or develop a tool to draw basic UML diagrams without the clunkiness or heavy price tag.
+
+[Back to top ↑](#)
+
+### May Fifteenth
+
+🗒 **Wednesday, May 15th, 2019** Paper-to-digital architecture.
+
+I completed the digitalization (diagrams, Swagger API, table information) for the [Architecture](/desmarais-patrick/notes/wiki/Architecture) page. Many of yesterday's readings about API design helped shaped the content for next architecture iterations.
+
+I did a mini-survey of available [tools and software](/desmarais-patrick/notes/wiki/Architecture#tools-and-software) in the architecture page. A few decisions have been made regarding where to start, for:
+
+| Type of Tool/Software | Decision                  |
+| ----------------------|---------------------------|
+| Editor                | Visual Studio Code        |
+| Server platform       | Google Cloud              |
+| Server technology     | Node.js                   |
+| Client technology     | No framework              |
+
+I outlined a few tools and technology to research:
+
+ * Google Cloud
+ * Node.js
+ * MongoDB
+ * ECMAScript features
+ * Chrome Dev Tools
+
+This research has been started and will resume tomorrow. In addition to reading documentation, I wish to practice with tutorial and exercises. 🚀
+
+Productivity (4/5) - 70% of planned tasks completed. Total: 6h 45m.
+
+Motivation (4/5) - Same as Monday.
+
+Questions:
+
+ * While many tools and technologies are familiar, new features and versions are continuously released. What should be the plan regarding maintaining the application part-time, so as to avoid spending time updating libraries instead of working on new features?
+
+Future considerations:
+
+ * Log system could be managed by some software. Review C# app about timesheet.
 
 [Back to top ↑](#)
 
