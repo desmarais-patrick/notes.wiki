@@ -46,7 +46,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 4        |       | 13  | Code architecture | [Link](#may-thirteenth) |
 |          |       | 14  | ...   |      |
 |          |       | 15  | Paper-to-digital architecture | [Link](#may-fifteenth) |
-|          |       | 16  | ...   |      |
+|          |       | 16  | Tools and technology research | [Link](#may-sixteenth) |
 |          |       | 17  | ...   |      |
 | -        |       |     |       |      |
 
@@ -307,4 +307,47 @@ Future considerations:
  * Log system could be managed by some software. Review C# app about timesheet.
 
 [Back to top ↑](#)
+
+### May Sixteenth
+
+🗒 **Wednesday, May 16th, 2019** Tools and technology research.
+
+Reading Node.js guides, I confirmed many concepts about:
+
+ * Asynchronous programming and non-blocking I/O
+ * ES6 compliance based on V8
+ * Node.js's strengths and weaknesses with regards to parallelism and performance
+ * How to debug with the new inspector (eager to try it 😃)
+ * Dockerizing example (cool example to start with 👌)
+ * Event loop, timers, callbacks, poll queue, `process.nextTick` vs. `setImmediate()`
+ * Events, streams and backpressure.
+
+It's been since 2012 that I return to Node.js, and I'm happy I can continue to build on the concepts and experience with this runtime.
+
+I am still uncomfortable about the promises and `async`/`await` approach to asynchronous programming with JavaScript. The syntax is still unfamiliar...this seems difficult to change. 😅
+
+Continuing on this tools and technology research, I gathered many articles relating to:
+
+* MongoDB guides and API
+* JavaScript review
+* Chrome browser developer tools
+* CSSTricks and front-end development
+
+I started a hands-on review with MongoDB following their guides and tutorials. I will continue this tomorrow. 🚀
+
+Productivity (2/5) - 20% of planned tasks completed. Total: 4h.
+
+Motivation (3/5) - I didn't finish my tools and technology research, though I'm glad I could see my knowledge progress.
+
+Questions:
+
+ * How can I integrate reading on tools and technology for full-time projects, even after preparation phase is completed?
+
+Future considerations:
+
+ * Migrate Node.js note summary to a Pages document.
+ * Create a Github Pages repository to gather knowledge about technology.
+
+[Back to top ↑](#)
+
 
