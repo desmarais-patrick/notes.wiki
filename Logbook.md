@@ -47,7 +47,13 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 14  | ...   |      |
 |          |       | 15  | Paper-to-digital architecture | [Link](#may-fifteenth) |
 |          |       | 16  | Tools and technology research | [Link](#may-sixteenth) |
-|          |       | 17  | ...   |      |
+|          |       | 17  | Learn and practice with chosen tools. | [Link](#may-seventeen) |
+| -        |       |     |       |      |
+| 5        |       | 20  | Holiday 🎉 |      |
+|          |       | 21  | Learn and practice (cont'd) | [Link](may-twenty-first) |
+|          |       | 22  | Learn and practice (cont'd) | [Link](#may-twenty-second) |
+|          |       | 23  |       |      |
+|          |       | 24  |       |      |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -310,7 +316,7 @@ Future considerations:
 
 ### May Sixteenth
 
-🗒 **Wednesday, May 16th, 2019** Tools and technology research.
+🗒 **Thursday, May 16th, 2019** Tools and technology research.
 
 Reading Node.js guides, I confirmed many concepts about:
 
@@ -351,3 +357,78 @@ Future considerations:
 [Back to top ↑](#)
 
 
+### May Seventeenth
+
+🗒 **Friday, May 17th, 2019** Learn and practice with chosen tools.
+
+The MongoDB tutorial with Node.js was really fun! I added many questions to research; I'm not sure how to follow up on those readings and exercises 🤔. Learning is really fun, it requires some time though. It's also knowing where to stop for now in order to continue towards building the project. 🚀
+
+<!-- Consider adding image of MongoDB logo. -->
+
+It felt good to review database features: memories about previous projects where I applied, or near-applied, these concepts.
+
+Productivity (2/5) - 20% of planned tasks completed. Total: 4h.
+
+Motivation (4/5) - I didn't finish my tools and technology research, though I'm glad I could see my knowledge progress.
+
+Questions:
+
+ * See paper notes around this date, concerning MongoDB.
+ * How to follow up on reading and exercises?
+
+Future considerations:
+
+ * Compare and constrast database solutions based on hands-on experience.
+
+[Back to top ↑](#)
+
+
+### May Twenty-First
+
+🗒 **Tuesday, May 21st, 2019** Learn and practice (cont'd)
+
+Yesterday, Monday 20th was holiday. 😊
+
+More readings on **Chrome DevTools** for Front-End development. I created a document to digest interesting tips when developping a client Web application. For example, even though I used DevTools for many years as front-end developer, I didn't know about *Capture Screenshots* in the Network panel which shows the page as resources are loaded. 😮
+
+<!-- Consider adding image of Chrome DevTools documentation page. -->
+
+Learning about development tools to help boost productivity seems to prove a lot of potential. Mastering tools! 💪 I wish to pursue this approach at work. My previous lead, François, enabled weekly discussions and presentations about a development topic, which I wish to re-create with a team and share what I've learned. It could be a simple shortcut or revealing a usage demo for a tool. Maybe I could even share my feedback with the team behind the tool. 🤔
+
+While I had many bookmarks for JavaScript on the **Mozilla Developer Network** site, I only kept some references to return later. There seems to be very interesting guides about the innerworking of browsers. 🤓
+
+Productivity (3/5) - 70% of planned tasks completed. Total: 4h.
+
+Motivation (4/5) - I spent much time on figuring out a strategy to keep bookmarks, an exercise of letting go. I'm happy I could clear many and filter most important for later, though I'd like to find a new, good-enough strategy later.
+
+Questions:
+
+ * Are statistics gathered by Chrome DevTools valid for Gecko and Webkit browsers too?
+
+Future considerations:
+
+ * Develop a strategy for keeping questions, readings, or topics to review later. An efficient way to grow my knowledge base, my skills, at the right time, without feeling overwhelmed.
+
+[Back to top ↑](#)
+
+### May Twenty-Second
+
+🗒 **Wednesday, May 22nd, 2019** Learn and practice (cont'd)
+
+The Google Cloud Platform (**GCP**) tutorial is really neat. I installed many software this morning, further setting up my development environment. A few architecture questions came up.
+
+<!-- Consider adding image of the Bookshelf tutorial. -->
+
+Productivity (3/5) - X% of planned tasks completed. Total: 4h.
+
+Motivation (4/5) - I woke up so early and started GCP tutorial.
+
+Questions:
+
+ * 
+
+Future considerations:
+
+ * Moving each week of log entries as a separate markdown file. An index file (`README.md`) would display table of contents.
+
+[Back to top ↑](#)
