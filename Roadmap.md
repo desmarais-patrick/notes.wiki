@@ -13,38 +13,37 @@ This revised schedule follows a 6-to-7-week program to deliver a beta, Web appli
 | Month | Week            | Topic     |
 |-------|-----------------|-----------|
 | April |                 |           |
-|       | 22 Apr - 26 Apr | A. Docs   |
+|       | 22 Apr - 26 Apr | A. Design |
 | May   | 29 Apr - 3 May  |           |
-|       |  6 May - 10 May | B. Setup  |
-|       | 13 May - 17 May | C. Code   |
+|       |  6 May - 10 May |           |
+|       | 13 May - 17 May | B. Code   |
 |       | 20 May - 24 May |           |
-|       | 27 May - 31 May | D. Deploy |
-| June  |  3 Jun - 7  Jun | E. Review |
+|       | 27 May - 31 May |           |
+| June  |  3 Jun - 7  Jun | C. Review |
 
-*A. Docs*
+*A. Design*
 
-This is the documentation. I included:
+This first step is the preparation before the project starts.
+I included:
 
  * Analysis (why this project, its scope)
+ * Roadmap
  * Design (user experience and user interface)
  * Architecture (client app, servers, tools)
 
-With such preparation, many decisions will be taken once implementation starts.
+With design in hand, many decisions will help give a direction for 
+the implementation.
 
-*B. Setup*
+*B. Code*
 
-This is where I install and setup software before starting to code.
+This is where software is installed and setup for development.
 I included:
 
  * Install development tools and software libraries.
  * Buy domain name(s) and setup cloud infrastructure.
  * Prepare deployment process with hello-world app.
 
-With setup completed, it'll be easier to test the app during development.
-
-*C. Code*
-
-This is where the automated tests and algorithms are put together in code.
+Then, code starts for the various elements outline in the design.
 I included:
 
  * Database scripts and data fixtures.
@@ -52,19 +51,16 @@ I included:
  * Web application interface development and communication with server.
  * Gateway server setup and static file storage.
 
-With code in place, the beta version of the application will come to life.
-
-*D. Deploy*
-
-This is the final step to release the application and integrate all the work.
-I included:
+Finally, with code in place, a beta version of the application will be ready 
+for production.
 
  * Deploy application to production.
  * Add necessarity security for the release of the app.
 
-*E. Review*
 
-This step is the retrospective over this 7-week-long sprint towards beta app.
+*C. Review*
+
+A retrospective will cover the 7-week-long sprint towards beta app.
 I included:
 
  * Document and evaluate solution based on design and initial scope.
@@ -73,6 +69,8 @@ I included:
  * Review remaining questions.
  * Plan next iterations.
 
+This is the final step. It marks the end of this first iteration for the 
+notes project.
 
 [Back to top ↑](#)
 
@@ -80,7 +78,7 @@ I included:
 
 The following objectives describe the vision behind the management, engineering and design during this project:
 
- *Management*
+*Management*
 
  * As a manager, I want to create a **schedule** in order to complete project within 10 to 12 weeks.
 
@@ -103,7 +101,7 @@ The following objectives describe the vision behind the management, engineering 
 
 ### Comments
 
-While on the third week on this roadmap, I realize I will have spent more than 50% of my time in planning mode, preparing the app's design, both in terms of design and architecture.
+While on the third week on this roadmap, I realized I will have spent more than 50% of my time in planning mode, preparing the app's design, both in terms of design and architecture.
 
 The reason why I spend so much time on planning and design is that I'm trying to capture more of the software development lifecycle than jump right into code. This steady progression towards the coding part helps analyze the situation and reflect on the process towards building a good quality app.
 
