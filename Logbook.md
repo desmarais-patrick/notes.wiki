@@ -419,13 +419,15 @@ The Google Cloud Platform (**GCP**) tutorial is really neat. I installed many so
 
 <!-- Consider adding image of the Bookshelf tutorial. -->
 
-Productivity (3/5) - X% of planned tasks completed. Total: 4h.
+Most of the rest of the day I spent reviewing the roadmap and detailing steps for the code phase of the project.
 
-Motivation (4/5) - I woke up so early and started GCP tutorial.
+<!-- Consider adding screenshot of Todoist. -->
 
-Questions:
+As technology decisions are more concrete, I plan to review the architecture in **GCP** terms and build simple start of apps for detailing how deployment should work.
 
- * 
+Productivity (4/5) - 90% of planned tasks completed. Total: 6h.
+
+Motivation (5/5) - I woke up so early and started GCP tutorial. Day unfolded with great energy.
 
 Future considerations:
 
