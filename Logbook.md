@@ -52,8 +52,14 @@ Future considerations are ideas emanating during development. They are also reco
 | 5        |       | 20  | Holiday 🎉 |      |
 |          |       | 21  | Learn and practice (cont'd) | [Link](may-twenty-first) |
 |          |       | 22  | Learn and practice (cont'd) | [Link](#may-twenty-second) |
-|          |       | 23  |       |      |
-|          |       | 24  |       |      |
+|          |       | 23  | Learn and practice (cont'd) |      |
+|          |       | 24  | Learn and practice (cont'd) |      |
+| -        |       |     |       |      |
+| 6        |       | 27  | Deployment outline | [Link](#may-twenty-seventh) |
+|          |       | 28  |       |      |
+|          |       | 29  |       |      |
+|          |       | 30  |       |      |
+|          |       | 31  |       |      |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -432,5 +438,31 @@ Motivation (5/5) - I woke up so early and started GCP tutorial. Day unfolded wit
 Future considerations:
 
  * Moving each week of log entries as a separate markdown file. An index file (`README.md`) would display table of contents.
+
+[Back to top ↑](#)
+
+### May Twenty-Seventh
+
+🗒 **Monday, May 27th, 2019** Deployment outline
+
+For the past three days on the project, I've been working my way through the tutorial and Google Cloud documentation. It's really neat! 😃
+
+I didn't as much time as I expected in the past days for personal reasons, but the progress has been good today. I sorted out the deployment notes into the different projects:
+
+ - API server
+ - Database server
+ - Web client
+ - Static file server
+ - Gateway server
+
+I left out the authentication server for now, as it is not included in the roadmap for this first iteration.
+
+I plan to finish one last tutorial, which is more like a CodeLab, hopefully still up-to-date, that delves into more detail than the Getting-Started section of the Google Cloud Platform documentation.
+
+Then, I'll definitely work on hello-world projects for the API server and Web client to be able to test out and beef up the deployment notes.
+
+Productivity (3/5) - 70% of planned tasks completed. Total: 4h.
+
+Motivation (3/5) - I didn't put as much time as I wanted on the project today; however, motivation was there.
 
 [Back to top ↑](#)
