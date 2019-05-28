@@ -8,18 +8,19 @@ The content will be revised throughout the project to reflect its current state.
 
 ## Schedule
 
-This revised schedule follows a 6-to-7-week program to deliver a beta, Web application for the *Notes* app.
+This revised schedule follows a 8-week program to deliver a beta, Web application for the *Notes* app.
 
 | Month | Week            | Topic     |
 |-------|-----------------|-----------|
 | April |                 |           |
 |       | 22 Apr - 26 Apr | A. Design |
-| May   | 29 Apr - 3 May  |           |
+| May   | 29 Apr -  3 May |           |
 |       |  6 May - 10 May |           |
 |       | 13 May - 17 May | B. Code   |
 |       | 20 May - 24 May |           |
 |       | 27 May - 31 May |           |
-| June  |  3 Jun - 7  Jun | C. Review |
+| June  |  3 Jun -  7 Jun |           |
+|       | 10 Jun - 14 Jun | C. Review |
 
 *A. Design*
 
@@ -55,12 +56,12 @@ Finally, with code in place, a beta version of the application will be ready
 for production.
 
  * Deploy application to production.
- * Add necessarity security for the release of the app.
+ * Add necessary security for the release of the app.
 
 
 *C. Review*
 
-A retrospective will cover the 7-week-long sprint towards beta app.
+A retrospective will cover the 8-week-long sprint towards beta app.
 I included:
 
  * Document and evaluate solution based on design and initial scope.
