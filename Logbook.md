@@ -56,7 +56,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 24  | Learn and practice (cont'd) |      |
 | -        |       |     |       |      |
 | 6        |       | 27  | Deployment outline | [Link](#may-twenty-seventh) |
-|          |       | 28  |       |      |
+|          |       | 28  | One last tutorial | [Link](#may-twenty-eighth) |
 |          |       | 29  |       |      |
 |          |       | 30  |       |      |
 |          |       | 31  |       |      |
@@ -461,20 +461,30 @@ I plan to finish one last tutorial, which is more like a CodeLab, hopefully stil
 
 Then, I'll definitely work on hello-world projects for the API server and Web client to be able to test out and beef up the deployment notes.
 
-Productivity (3/5) - 70% of planned tasks completed. Total: 4h.
+Productivity (3/5) - 70% of planned tasks completed. Total: 3.5h.
 
-Motivation (3/5) - I didn't put as much time as I wanted on the project today; however, motivation was there.
+Motivation (2/5) - I didn't put as much time as I wanted on the project today; however, motivation was there to complete a few tasks.
 
 [Back to top ↑](#)
 
 ### May Twenty-Eighth
 
-🗒 **Tuesday, May 28th, 2019** Test with Hello-World
+🗒 **Tuesday, May 28th, 2019** One last tutorial
 
 This was the last tutorial, which I combined with the more actual documentation to complete without errors regarding Node.js libraries used for `@google-cloud/datastore` and `@google-cloud/storage`.
 
-<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-gcp-bookshelf-tutorial-02.png" alt="Codelabs - Build a Node.js Web App using Google Cloud Platform" width="270" />
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-gcp-bookshelf-tutorial-02.png" alt="Codelabs - Build a Node.js Web App using Google Cloud Platform" width="360" />
 
+I also updated the architecture with the Google Cloud terminology, see the [Architecture](/desmarais-patrick/wiki/Architecture) page.
 
+Tomorrow, I can start on working the hello-world projects mentioned yesterday.
+
+Productivity (3/5) - 70% of planned tasks completed. Total: 4.5h.
+
+Motivation (1/5) - Completing tutorial was nice, a bit stressed about the approaching deadline, disappointed to review roadmap. I'm also worried the client app will not be as polished as I imagined it.
+
+Further considerations:
+
+ - For deploying the application without authorization, a client-side password could be entered in order to go in *demo* mode and use the server API to persist notes.
 
 [Back to top ↑](#)
