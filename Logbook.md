@@ -447,7 +447,7 @@ Future considerations:
 
 For the past three days on the project, I've been working my way through the tutorial and Google Cloud documentation. It's really neat! 😃
 
-I didn't as much time as I expected in the past days for personal reasons, but the progress has been good today. I sorted out the deployment notes into the different projects:
+I didn't put as much time on the project as I expected in the past days for personal reasons, but the progress has been good today. I sorted out the deployment notes into the different projects:
 
  - API server
  - Database server
@@ -464,5 +464,17 @@ Then, I'll definitely work on hello-world projects for the API server and Web cl
 Productivity (3/5) - 70% of planned tasks completed. Total: 4h.
 
 Motivation (3/5) - I didn't put as much time as I wanted on the project today; however, motivation was there.
+
+[Back to top ↑](#)
+
+### May Twenty-Eighth
+
+🗒 **Tuesday, May 28th, 2019** Test with Hello-World
+
+This was the last tutorial, which I combined with the more actual documentation to complete without errors regarding Node.js libraries used for `@google-cloud/datastore` and `@google-cloud/storage`.
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-gcp-bookshelf-tutorial-02.png" alt="Codelabs - Build a Node.js Web App using Google Cloud Platform" width="270" />
+
+
 
 [Back to top ↑](#)
