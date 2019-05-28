@@ -26,6 +26,14 @@ API server gives access to the application data stored on a database system. Thi
 
 [Figure 1](/desmarais-patrick/notes/blob/master/exports/architecture/systems-overview.svg) Client-server architecture.
 
+Using Google Cloud services, the architecture looks like:
+
+<img src="/desmarais-patrick/notes/blob/master/exports/architecture/systems-overview-with-google-cloud.svg" width="600" alt="Client-server architecture with Google Cloud">
+
+[Figure 2](/desmarais-patrick/notes/blob/master/exports/architecture/systems-overview-with-google-cloud.svg) Client-server architecture with Google Cloud.
+
+While a local development environment might use an NGINX or Python development server to redirect URLs to local servers for the API and static files. Moreover, the Google Cloud SDK offers a Google Cloud Datastore Emulator (for now in beta) to completely work remotely.
+
 [Back to top ↑](#)
 
 ## Client Application Modules
@@ -42,7 +50,7 @@ While the following Model-View-Controller architecture could be used on many pla
 
 <img src="/desmarais-patrick/notes/blob/master/exports/architecture/client-app.svg" width="600" alt="Client application modules">
 
-[Figure 2](/desmarais-patrick/notes/blob/master/exports/architecture/client-app.svg) Diagram of client app modules.
+[Figure 3](/desmarais-patrick/notes/blob/master/exports/architecture/client-app.svg) Diagram of client app modules.
 
 [Back to top ↑](#)
 
@@ -90,7 +98,7 @@ As the logic complexity grows, new model and controller classes will join `NoteC
 
 <img src="/desmarais-patrick/notes/blob/master/exports/architecture/api-server.svg" width="600" alt="API server module diagram">
 
-[Figure 3](/desmarais-patrick/notes/blob/master/exports/architecture/api-server.svg) API server module diagram with annotations.
+[Figure 4](/desmarais-patrick/notes/blob/master/exports/architecture/api-server.svg) API server module diagram with annotations.
 
 [Back to top ↑](#)
 
@@ -100,7 +108,7 @@ The database model helps visualize the fields for the main collection of this da
 
 <img src="/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg" width="600" alt="Data model">
 
-[Figure 4](/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg) Data model.
+[Figure 5](/desmarais-patrick/notes/blob/master/exports/architecture/database-model.svg) Data model.
 
 Handling group and delete actions will bring interesting questions to prioritize performance, readability and maintenance.
 
