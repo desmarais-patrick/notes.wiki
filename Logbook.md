@@ -57,7 +57,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 6        |       | 27  | Deployment outline | [Link](#may-twenty-seventh) |
 |          |       | 28  | One last tutorial | [Link](#may-twenty-eighth) |
-|          |       | 29  |       |      |
+|          |       | 29  | API server start | [Link](#may-twenty-ninth) |
 |          |       | 30  |       |      |
 |          |       | 31  |       |      |
 | -        |       |     |       |      |
@@ -486,5 +486,31 @@ Motivation (1/5) - Completing tutorial was nice, a bit stressed about the approa
 Further considerations:
 
  - For deploying the application without authorization, a client-side password could be entered in order to go in *demo* mode and use the server API to persist notes.
+
+[Back to top ↑](#)
+
+
+### May Twenty-Ninth
+
+🗒 **Wednesday, May 29th, 2019** API server start
+
+The original plan involved more deployment wiring.
+In the end, I focused mostly on API server foundation.
+
+Here is a sample of the API response at the end of the day:
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-api-server-sample-response-01.png" alt="Sample API response" width="360" />
+
+Tomorrow, I wish to test deployment of this API server version.
+I will improve the instruction notes for this project, and move on to the next projects to confirm how they will be deployed.
+
+Productivity (1/5) - 5% of planned tasks completed. Total: 4.5h.
+
+Motivation (4/5) - Back to programming, proud of architecture taking form!
+
+Questions:
+
+ - How to relax into a day plan?
+   Keeping motivation while resisting temptation to dive too deep in a favorite aspect of the day.
 
 [Back to top ↑](#)
