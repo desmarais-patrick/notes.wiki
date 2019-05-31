@@ -58,7 +58,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 6        |       | 27  | Deployment outline | [Link](#may-twenty-seventh) |
 |          |       | 28  | One last tutorial | [Link](#may-twenty-eighth) |
 |          |       | 29  | API server start | [Link](#may-twenty-ninth) |
-|          |       | 30  |       |      |
+|          |       | 30  | Database start | [Link](#may-thirtieth) |
 |          |       | 31  |       |      |
 | -        |       |     |       |      |
 
@@ -512,5 +512,34 @@ Questions:
 
  - How to relax into a day plan?
    Keeping motivation while resisting temptation to dive too deep in a favorite aspect of the day.
+
+[Back to top ↑](#)
+
+
+### May Thirtieth
+
+🗒 **Thursday, May 30th, 2019** Database start
+
+Again, the original plan involved more deployment wiring.
+I worked on the data access for the API server.
+
+I realized the `notes-db-server-datastore` project isn't needed for now.
+During architecture, I tried to abstract technology used in the data layer.
+Abstraction hides details in client libraries that might help performance.
+I decided to keep the data layer details in the `notes-api-server-nodejs` project.
+
+Tomorrow, I will move on to start the Web client.
+
+Productivity (1/5) - 10% of planned tasks completed. Total: 6h.
+
+Motivation (4/5) - More programming, architecture challenges!
+
+Questions:
+
+ - While abstracting allows for easily switching between database platforms, it’s hard to keep the advantage of a database performance features by hiding away details from their client library.
+
+Future considerations:
+
+ - To mark the final review for this iteration, I should work on an article describing the journey to this iteration end. The path to the end of this 9-week journey is as much important as (maybe more) important the result itself.
 
 [Back to top ↑](#)
