@@ -59,7 +59,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 28  | One last tutorial | [Link](#may-twenty-eighth) |
 |          |       | 29  | API server start | [Link](#may-twenty-ninth) |
 |          |       | 30  | Database start | [Link](#may-thirtieth) |
-|          |       | 31  |       |      |
+|          |       | 31  | Data environments & web client start | [Link](#may-thirty-first) |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -541,5 +541,62 @@ Questions:
 Future considerations:
 
  - To mark the final review for this iteration, I should work on an article describing the journey to this iteration end. The path to the end of this 9-week journey is as much important as (maybe more) important the result itself.
+
+[Back to top ↑](#)
+
+
+### May Thirty-First
+
+🗒 **Thursday, May 31st, 2019** Data environments & web client start
+
+I finished the deployment notes relating to data.
+This is where the considerations about the environments mattered most:
+
+ * Local versus remote
+ * Development versus production
+
+Some writing! 😊
+
+I continued with a simple hello-world client application.
+I liked using my newly acquired knowledge of Bash to build a simple deploy script.
+
+Result:
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-01.png" alt="Screenshot of the initial client app displaying: Hello World!" width="360" />
+
+While working on a side project with the tool Todoist, I found many good 
+articles about productivity.
+One mentioned weekly reviews. I decided to try one review for this week.
+I think such reviews could have helped me be clearer, current and creative.
+I wonder if I would have spent so much time in design before starting a first iteration of development.
+Though I still discovered the project complexity during design steps... 🤔
+
+Without counting the warm-up and cooldown times everyday,
+and this time on the weekly review,
+I spent the following times on project tasks:
+
+ - Monday, 2 hours
+ - Tuesday, 3.75 hours
+ - Wednesday, 3.5 hours
+ - Thursday, 5.75 hours
+ - Friday, 2.25 hours
+
+Total: 17.25 hours.
+
+We're a long way from 35 hours per week on the project. 😕
+Let's try to increase time on the project next week.
+
+Productivity (3/5) - 70% of planned tasks completed. Total: 4h.
+
+Motivation (4/5) - Deployment worked so well, nice to apply Bash knowledge!
+
+Questions:
+
+ - Can weekly reviews help re-align objectives early on in a project, such as during the design phase?
+ - What were the blockers to productivity, working half the expected time on the project (17/35)?
+
+Future considerations:
+
+ - Adopt weekly review for remaining weeks on the project. Learn about productivity patterns, as well as blockers and sources of motivation.
 
 [Back to top ↑](#)
