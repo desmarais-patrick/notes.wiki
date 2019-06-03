@@ -31,11 +31,13 @@ Future considerations are ideas emanating during development. They are also reco
 |:--------:| -----:|:---:| ----- | ---- |
 | 1        | April | 26  | Design research & first logbook entry | [Link](#first-log) |
 | -        |       |     |       |      |
+| -        |       |     |       |      |
 | 2        |       | 29  | ...   |      |
 |          |       | 30  | ...   |      |
 |          | May   | 1   | Prepare paper prototype | [Link](#may-first) |
 |          |       | 2   | ...   |      |
 |          |       | 3   | Desktop paper prototype | [Link](#may-third) |
+| -        |       |     |       |      |
 | -        |       |     |       |      |
 | 3        |       | 6   | Paper prototypes | [Link](#may-sixth) |
 |          |       | 7   | ...   |      |
@@ -43,11 +45,13 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 9   | ...   |      |
 |          |       | 10  | User interface design | [Link](#may-tenth) |
 | -        |       |     |       |      |
+| -        |       |     |       |      |
 | 4        |       | 13  | Code architecture | [Link](#may-thirteenth) |
 |          |       | 14  | ...   |      |
 |          |       | 15  | Paper-to-digital architecture | [Link](#may-fifteenth) |
 |          |       | 16  | Tools and technology research | [Link](#may-sixteenth) |
 |          |       | 17  | Learn and practice with chosen tools. | [Link](#may-seventeen) |
+| -        |       |     |       |      |
 | -        |       |     |       |      |
 | 5        |       | 20  | Holiday 🎉 |      |
 |          |       | 21  | Learn and practice (cont'd) | [Link](may-twenty-first) |
@@ -55,11 +59,19 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 23  | Learn and practice (cont'd) |      |
 |          |       | 24  | Learn and practice (cont'd) |      |
 | -        |       |     |       |      |
+| -        |       |     |       |      |
 | 6        |       | 27  | Deployment outline | [Link](#may-twenty-seventh) |
 |          |       | 28  | One last tutorial | [Link](#may-twenty-eighth) |
 |          |       | 29  | API server start | [Link](#may-twenty-ninth) |
 |          |       | 30  | Database start | [Link](#may-thirtieth) |
 |          |       | 31  | Data environments & web client start | [Link](#may-thirty-first) |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
+| 7        |       |  3  | Final deployment steps | [Link](#june-third) |
+|          |       |  4  |       |      |
+|          |       |  5  |       |      |
+|          |       |  6  |       |      |
+|          |       |  7  |       |      |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -547,7 +559,7 @@ Future considerations:
 
 ### May Thirty-First
 
-🗒 **Thursday, May 31st, 2019** Data environments & web client start
+🗒 **Friday, May 31st, 2019** Data environments & web client start
 
 I finished the deployment notes relating to data.
 This is where the considerations about the environments mattered most:
@@ -598,5 +610,38 @@ Questions:
 Future considerations:
 
  - Adopt weekly review for remaining weeks on the project. Learn about productivity patterns, as well as blockers and sources of motivation.
+
+[Back to top ↑](#)
+
+
+### June Third
+
+🗒 **Monday, June 3rd, 2019** Final deployment steps
+
+Quickly finished local development server notes for the Web client app.
+Then jumped on research for the demonstration environment with
+*Google Cloud Scheduler*.
+Given the pricing after 3 executions (0.10 $/execution), I designed a new concept for the demo environment to account for:
+
+ - Service abuse
+ - Avoid reaching quotas for free limit
+
+Solution is to put a maximum on the number of requests to the database,
+as well as a maximum to the amount of data stored.
+I will then reset counts and demonstration data every 5 minutes based on usage.
+Since there is not authentication implemented, and agreement to a terms of use yet, this seems to be a necessary measure for the first iteration.
+
+However, the solution involves writing a new endpoint, most likely `/status`.
+Hence, I started working on cleaning up the *Router* and *Controller* classes.
+This is still in progress in a branch called `dev/sendjson`.
+
+Productivity (3/5) 50% of tasks planned were completed. Two in progress. Total: 8h.
+
+Motivation (3/5) I wish I had completed the refactor and the demo solution, but still, there was good work completed today.
+
+Future considerations:
+
+ - Use a technique such as Pomodoro, to help me re-center every 30 minutes or so. This is to avoid long solution design activities, simpler and more elegant solutions that balance details against project overview and timeline.
+ - Plan a walk when brainstorming on a solution. A TED talk by Marily Opezzo makes the case of walking to find new and relevant ideas.
 
 [Back to top ↑](#)
