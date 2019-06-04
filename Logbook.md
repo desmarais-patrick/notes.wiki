@@ -68,7 +68,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 | 7        |       |  3  | Final deployment steps | [Link](#june-third) |
-|          |       |  4  |       |      |
+|          |       |  4  | Refactor & demo preparation | [Link](#june-fourth) |
 |          |       |  5  |       |      |
 |          |       |  6  |       |      |
 |          |       |  7  |       |      |
@@ -643,5 +643,49 @@ Future considerations:
 
  - Use a technique such as Pomodoro, to help me re-center every 30 minutes or so. This is to avoid long solution design activities, simpler and more elegant solutions that balance details against project overview and timeline.
  - Plan a walk when brainstorming on a solution. A TED talk by Marily Opezzo makes the case of walking to find new and relevant ideas.
+
+[Back to top ↑](#)
+
+
+### June Fourth
+
+🗒 **Tuesday, June 4th, 2019** Refactor & demo preparation
+
+Finally, the refactoring started yesterday was completed.
+I chose readability over performance in the logic processing the request URL.
+This refactoring has lasted too long, 8h 30m compared to the planned 1-2h.
+Even today, I stopped when I realized I couldn't find an elegant solution for returning the total number of notes.
+The break suggested in yesterday's considerations helped to take a step back and stop refactoring! 😊
+
+Investigating Google Cloud DNS and Google Domains, I decided not to buy a domain name for this iteration.
+The cost is approximately 15-20 canadian dollars, which isn't necessary for a demonstration app.
+It would be nice to bind a domain name when completing more features of the application.
+
+The last work of the day was on the `status/` endpoint.
+The solution outlined yesterday isn't trivial to implement.
+I reviewed the Publish/Subscribe (Observer) design pattern to build an event logging system.
+This system will be used to track requests and request sizes in relevant places in the application.
+This tracking will trigger the logic necessary to prevent abuse and costs in demonstration mode.
+
+The `/status` endpoint is taking longer than expected.
+It might require another 1-3h. This is 250-300% over the original estimate of 1-2h. 😬
+
+Tomorrow, I plan to work on:
+
+ - `/status` endpoint
+ - Automated tests
+
+Productivity (2/5) 40% of task progress over day's plan. One task in progress. Total: 7h.
+
+Motivation (4/5) Good work completed today.
+
+Questions:
+
+ - How to compute a total for objects stored in Google Cloud Firestore in Datastore mode?
+ - How is the paging token relevant for Google Cloud Firestore in Datastore mode? Are objects returned in random order?
+
+Future considerations:
+
+ - Buy domain name when application has more features, in future iterations.
 
 [Back to top ↑](#)
