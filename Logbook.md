@@ -69,7 +69,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 7        |       |  3  | Final deployment steps | [Link](#june-third) |
 |          |       |  4  | Refactor & demo preparation | [Link](#june-fourth) |
-|          |       |  5  |       |      |
+|          |       |  5  | Stop demo'ing & API routes | [Link](#june-fifth) |
 |          |       |  6  |       |      |
 |          |       |  7  |       |      |
 | -        |       |     |       |      |
@@ -687,5 +687,25 @@ Questions:
 Future considerations:
 
  - Buy domain name when application has more features, in future iterations.
+
+[Back to top ↑](#)
+
+
+### June Fifth
+
+🗒 **Wednesday, June 5th, 2019** Stop demo'ing & API routes
+
+ - Change of plan (stop `/status` endpoint, no test).
+ - More important: API routes!
+ - Add model translation logic (JSON, Datastore, model).
+ - Start POST `/notes`.
+
+Productivity (2/5) 30% of tasks completed. One big task in progress. Total: 6h.
+
+Motivation (4/5) Code is slowing building up.
+
+Future considerations:
+
+ - Setting up tests (unit, coverage, end-to-end, performance) can help see the effect of any change to the implementation. I'm worried about the performance impact of my changes today...added many intermediate data translation steps.
 
 [Back to top ↑](#)
