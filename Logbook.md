@@ -70,7 +70,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 7        |       |  3  | Final deployment steps | [Link](#june-third) |
 |          |       |  4  | Refactor & demo preparation | [Link](#june-fourth) |
 |          |       |  5  | Stop demo'ing & API routes | [Link](#june-fifth) |
-|          |       |  6  |       |      |
+|          |       |  6  | API routes (cont'd) | [Link](#june-sixth) |
 |          |       |  7  |       |      |
 | -        |       |     |       |      |
 
@@ -707,5 +707,45 @@ Motivation (4/5) Code is slowing building up.
 Future considerations:
 
  - Setting up tests (unit, coverage, end-to-end, performance) can help see the effect of any change to the implementation. I'm worried about the performance impact of my changes today...added many intermediate data translation steps.
+
+[Back to top ↑](#)
+
+
+### June Sixth
+
+🗒 **Thursday, June 6th, 2019** API routes (cont'd)
+
+Today's focus was the API. I worked my way through two routes:
+
+ - `POST /notes {body}`
+ - `GET /notes/{id}`
+
+Two routes remain:
+
+ - `DELETE /notes/{id}`
+ - `PUT /notes/{id} {body}`
+
+It's the logic in the Controller and DatabaseDriver classes that remains.
+
+I was glad to re-discover Postman to test API routes.
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-api-server-postman-tests-01.png" alt="Screenshot of Postman interface during API testing" width="360" />
+
+Tomorrow, I wish to conclude implementation of API routes.
+I wish to record considerations kept on paper for the API server.
+Finally, I wish to create my first JavaScript files in the Web client project.
+
+Productivity (4/5) 75% of tasks completed. Two tasks in progress. Total: 5h.
+
+Motivation (4/5) API server is almost ready with basic routes.
+
+Questions:
+
+ - When working in teams, or on public repositories, when is rewriting bad for teamwork and efficiency?
+
+Further considerations:
+
+ - Many considerations were written down on paper.
+   To be added in Github issues, along with those in the previous days.
 
 [Back to top ↑](#)
