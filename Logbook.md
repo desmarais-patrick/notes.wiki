@@ -71,7 +71,14 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       |  4  | Refactor & demo preparation | [Link](#june-fourth) |
 |          |       |  5  | Stop demo'ing & API routes | [Link](#june-fifth) |
 |          |       |  6  | API routes (cont'd) | [Link](#june-sixth) |
-|          |       |  7  |       |      |
+|          |       |  7  | API routes (cont'd) |      |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
+| 8        |       | 10  | Review plan & API routes end | [Link](#june-tenth) |
+|          |       | 11  | | |
+|          |       | 12  | | |
+|          |       | 13  | | |
+|          |       | 14  | | |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -749,3 +756,43 @@ Further considerations:
    To be added in Github issues, along with those in the previous days.
 
 [Back to top ↑](#)
+
+
+### June Tenth
+
+🗒 **Monday, June 10th, 2019** Review plan & API routes end
+
+Friday was a special day, and it was also the first warm summer days.
+I completed the update route for the `notes/` endpoint.
+It results in only a small work day.
+
+Today is Monday.
+I started this week with reading on Merlin Mann's productivity articles.
+The *43Folders* website describes how to better write tasks.
+It was quite useful in re-aligning tasks for the upcoming weeks.
+Breaking down tasks, I see the roadmap should be updated to include one more week. 😊😕
+
+I am finally done with the API server:
+
+ * API routes ✅
+ * Digitize future considerations for API server ✅
+
+I'll be moving on the user interface tomorrow. 😃
+
+Productivity (4/5) 75% tasks completed. One task not started. Total: 6.5h.
+
+Motivation (5/5) Accumulating small victories and getting less distracted. 💪😛
+
+Questions:
+
+ - Will I be more productive if I breakdown tasks like Merlin Mann's article describe?
+ - Will I be able to spend more time per day on the project this week?
+   (Building up on motivation and less-distraction training?)
+
+Future considerations:
+
+ - Review will be super important to explain those reading this project.
+
+
+[Back to top ↑](#)
+
