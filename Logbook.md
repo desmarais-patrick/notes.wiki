@@ -75,7 +75,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 | 8        |       | 10  | Review plan & API routes end | [Link](#june-tenth) |
-|          |       | 11  | | |
+|          |       | 11  | Plan details & user interface start | [Link](#june-eleventh) |
 |          |       | 12  | | |
 |          |       | 13  | | |
 |          |       | 14  | | |
@@ -792,6 +792,40 @@ Questions:
 Future considerations:
 
  - Review will be super important to explain those reading this project.
+
+
+[Back to top ↑](#)
+
+
+### June Eleventh
+
+🗒 **Tuesday, June 11th, 2019** Plan details & User interface start
+
+Day started with planning further.
+I wanted to review plan outlined yesterday to choose most important features.
+I went ahead to design my TXT file with style.
+I added estimates and details as to how I will achieve to finish after 9 weeks.
+The user interface is the risky part left. Let's see!
+📆
+
+The structure for the user interface project has been laid out.
+I modified the deployment script to accept new CSS, JS and image files.
+The result is quite cool! 😃
+
+Tomorrow, I plan to continue with configuration considerations.
+I will start the communication layer. 📡
+
+Productivity (4/5) More planning than expected, but it's now clearer; favorites icons weren't necessary 😬. Good start for user interface. 🚀 Total: 6.5h.
+
+Motivation (5/5) Accumulating small victories, project is taking form and getting less distracted despite Raptors game last night. 🏀
+
+Questions:
+
+ - Going too minimal makes implementation less professional. Where's the line to build the right foundations while getting something shipped within the target date?
+
+Future considerations:
+
+ - Animations and illustrations for the action buttons. Ex. creating a new note pops out an element from the stack of cards. Or deleting an element creates a dunk or 3-point sound with the card going inside. 😎
 
 
 [Back to top ↑](#)
