@@ -76,7 +76,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 8        |       | 10  | Review plan & API routes end | [Link](#june-tenth) |
 |          |       | 11  | Plan details & user interface start | [Link](#june-eleventh) |
-|          |       | 12  | | |
+|          |       | 12  | User interface day 2 | [Link](#june-twelfth) |
 |          |       | 13  | | |
 |          |       | 14  | | |
 | -        |       |     |       |      |
@@ -826,6 +826,42 @@ Questions:
 Future considerations:
 
  - Animations and illustrations for the action buttons. Ex. creating a new note pops out an element from the stack of cards. Or deleting an element creates a dunk or 3-point sound with the card going inside. 😎
+
+
+[Back to top ↑](#)
+
+
+### June Twelfth
+
+🗒 **Wednesday, June 12th, 2019** User interface day 2
+
+Completed a simple configuration logic and compiled a few development notes.
+Further considerations are growing, as well as thoughts (and learnings) in 
+`DEV-NOTES.md`. 😀
+
+While working on the Request class, I thought back at François's approach.
+He used tests as documentation on how to use a class.
+This has the advantage of thinking about class designs as we're writing.
+Writing for how we want to use them. I like that! 😉
+
+I had no test framework in place, so I started working on a special branch.
+It's called `dev/test-framework` 😛.
+I plan to have only a few classes to run tests and report results on screen:
+
+ - Test class (for keeping track of asynchronous tests)
+ - TestSuite class (for keeping track of multiple tests)
+ - TestFramework class (or just the index for running all tests)
+
+It's still preliminary, and it aims to help me design the future classes.
+Let's see how it goes, and hopefully I am not pulled back too much.
+I still wish to finish the user interface by next week. 😬
+
+Once test framework is in place, I'll jump on finishing the communication layer.
+I will work on the model layer after that.
+
+Productivity (3/5) Unexpected test framework, less hours than expected. Total: 4.5h.
+
+Motivation (5/5) Learning and applying knowledge feels really good. 😀
 
 
 [Back to top ↑](#)
