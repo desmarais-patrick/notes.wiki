@@ -78,7 +78,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 11  | Plan details & user interface start | [Link](#june-eleventh) |
 |          |       | 12  | User interface day 2 | [Link](#june-twelfth) |
 |          |       | 13  | User interface day 3 | [Link](#june-thirteenth) |
-|          |       | 14  | | |
+|          |       | 14  | User interface day 4 | [Link](#june-fourteenth) |
 | -        |       |     |       |      |
 
 [Back to top ↑](#)
@@ -894,6 +894,35 @@ Applying injection makes it so much simpler to create tests.
 Productivity (2/5) Only a few hours spent on project, but still test functions completed. Total: 2.5h.
 
 Motivation (5/5) Learning and applying knowledge continues to feel really good. Completing the test functions was cool! 😀
+
+
+[Back to top ↑](#)
+
+
+### June Fourteenth
+
+🗒 **Friday, June 14th, 2019** User interface day 4
+
+Using yesterday's test framework, I completed tests and implementation for 
+RequestBuilder class.
+In order to test the XMLHttpRequest usage, I started working on live tests.
+I thought I could extract communication as a library to leave live tests out.
+Live tests might go better with the API server project.
+Since tests were being done in the Web client project, I continued there.
+I don't leave out the possibility of extracting this code in its own library.
+🏗
+
+Unfortunately, I couldn't complete the communication layer.
+There are still bugs when trying to make requests, avoid CORS issues.
+I still plan to build on today's work next week.
+I will go on with the following modules once live tests are in place:
+
+ - Communication layer (Request, RequestBuilder)
+ - Model layer (Note, NoteTranslation, Cache)
+
+Productivity (3/5) Continuing on test functions, not completed after all. Total: 4.5h.
+
+Motivation (4/5) Unit tests, live tests, ...working like a pro! 😀
 
 
 [Back to top ↑](#)
