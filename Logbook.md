@@ -77,7 +77,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 8        |       | 10  | Review plan & API routes end | [Link](#june-tenth) |
 |          |       | 11  | Plan details & user interface start | [Link](#june-eleventh) |
 |          |       | 12  | User interface day 2 | [Link](#june-twelfth) |
-|          |       | 13  | | |
+|          |       | 13  | User interface day 3 | [Link](#june-thirteenth) |
 |          |       | 14  | | |
 | -        |       |     |       |      |
 
@@ -866,3 +866,34 @@ Motivation (5/5) Learning and applying knowledge feels really good. 😀
 
 [Back to top ↑](#)
 
+
+### June Thirteenth
+
+🗒 **Thursday, June 13th, 2019** User interface day 3
+
+Completed a simple test framework. 💪 I am quite proud of the result.
+I understand more how the Mocha.js test framework must be built.
+There is a particular challenge in dealing with asynchronicity.
+It makes the code a bit less clean. 😊
+
+While working with the `new` keyword, I remembered a reading on inheritance.
+It's *JavaScript: The Good Parts* in which a different method is described.
+With the advent of the `class` keyword in newer ECMAScript, 
+it's a bit of work, but I could review the prototypal nature of JavaScript. 😀
+The drawback of this approach is the call stack when error occurs.
+It's missing the class name and instead displays `Object.that`. 😕
+
+Tomorrow, I plan to build on this test framework to continue working on:
+
+ - Communication layer (Request, RequestBuilder)
+ - Model layer (Note, NoteTranslation, Cache)
+
+Designing interface while implementing is really cool.
+Applying injection makes it so much simpler to create tests.
+
+Productivity (2/5) Only a few hours spent on project, but still test functions completed. Total: 2.5h.
+
+Motivation (5/5) Learning and applying knowledge continues to feel really good. Completing the test functions was cool! 😀
+
+
+[Back to top ↑](#)
