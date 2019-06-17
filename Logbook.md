@@ -80,6 +80,14 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 13  | User interface day 3 | [Link](#june-thirteenth) |
 |          |       | 14  | User interface day 4 | [Link](#june-fourteenth) |
 | -        |       |     |       |      |
+| -        |       |     |       |      |
+| 9        |       | 17  | User interface day 5 | [Link](#june-seventeen) |
+|          |       | 18  |       |      |
+|          |       | 19  |       |      |
+|          |       | 20  |       |      |
+|          |       | 21  |       |      |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
 
 [Back to top ↑](#)
 
@@ -923,6 +931,48 @@ I will go on with the following modules once live tests are in place:
 Productivity (3/5) Continuing on test functions, not completed after all. Total: 4.5h.
 
 Motivation (4/5) Unit tests, live tests, ...working like a pro! 😀
+
+
+[Back to top ↑](#)
+
+
+### June Seventeenth
+
+🗒 **Monday, June 17th, 2019** User interface day 5
+
+Today's work:
+
+ - Communication layer 
+   - Request class ✅
+   - RequestBuilder class ✅
+   - Unit tests ✅
+   - Live tests ✅
+ - Model layer ...
+   - Note class ✅
+   - LinkedList & Node classes ...
+
+I'm quite happy the live tests finally worked and uncovered some issues. 😅
+A new challenge consisted of cross-origin request security (CORS).
+I wrote a note in the ` DEV-NOTES.md` file for this.
+
+Paging is quite a challenging issue when it comes to automatic refreshes.
+I may be complicating my approach considering many constraints at once:
+
+ - Animation when list is updated
+ - Asking for more items
+ - Behaviour when long list and one item change in the middle
+ - Minimizing jumps on screen during refresh
+
+I'm thinking of going with a synchronized linked list to enable animations,
+but also list manipulations and refreshes. This would be on the model side.
+Let's see if this is a good idea. 😉
+
+I'm curious to make some research as to how infinite lists approach the
+above constraints. 🤔
+
+Productivity (4/5) Good productivity today, breaks and re-alignments helped. I can do better! 😉 Total: 6h.
+
+Motivation (5/5) Happy to have working live tests! 😀 Algorithm challenge for paging... 🤔
 
 
 [Back to top ↑](#)
