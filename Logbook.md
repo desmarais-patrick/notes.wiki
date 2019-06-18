@@ -81,8 +81,8 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 14  | User interface day 4 | [Link](#june-fourteenth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
-| 9        |       | 17  | User interface day 5 | [Link](#june-seventeen) |
-|          |       | 18  |       |      |
+| 9        |       | 17  | User interface day 5 | [Link](#june-seventeenth) |
+|          |       | 18  | Revert, revert, branch, branch | [Link](#june-eighteenth) |
 |          |       | 19  |       |      |
 |          |       | 20  |       |      |
 |          |       | 21  |       |      |
@@ -973,6 +973,35 @@ above constraints. 🤔
 Productivity (4/5) Good productivity today, breaks and re-alignments helped. I can do better! 😉 Total: 6h.
 
 Motivation (5/5) Happy to have working live tests! 😀 Algorithm challenge for paging... 🤔
+
+
+[Back to top ↑](#)
+
+
+### June Eighteenth
+
+🗒 **Tuesday, June 18th, 2019** Revert, revert, branch, branch
+
+Those days where you revert all your code since the morning. 😅
+Working on modelling list changes, I finally realized it was too complex.
+Interfaces, classes and behaviours accumulated:
+
+ - `SortedLinkedList` with `ChangeEvent` objects
+ - `Identifiable` and `Sortable` objects for `Nodes`
+ - `Comparator` functions for `Note` and `SortedLinkedList`
+
+Until a simple logic was found after looking into Java's `ChangeEvent` documentation.
+Only the `source` property was exposed, no "before-and-after" object.
+I realized the `ViewModel` using the list could compute the change.
+The difference between the old version (what's already in `ViewModel`) and 
+the new verison (what's returned via the `Model`'s `ChangeEvent`) allows to 
+compute the relevant changes for the `View`, if any. 🤓
+
+I'm still not done with the `Model`, but I have a more elegant solution in mind. 😊
+
+Productivity (1/5) No result to show. 😉 Total: 5h.
+
+Motivation (3/5) Progress isn't as expected. 😕
 
 
 [Back to top ↑](#)
