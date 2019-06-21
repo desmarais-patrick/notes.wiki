@@ -83,8 +83,8 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 9        |       | 17  | User interface day 5 | [Link](#june-seventeenth) |
 |          |       | 18  | Revert, revert, branch, branch | [Link](#june-eighteenth) |
-|          |       | 19  |       |      |
-|          |       | 20  |       |      |
+|          |       | 19  | OFF |      |
+|          |       | 20  | Restart model | [Link](#june-twentieth) |
 |          |       | 21  |       |      |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
@@ -1002,6 +1002,45 @@ I'm still not done with the `Model`, but I have a more elegant solution in mind.
 Productivity (1/5) No result to show. 😉 Total: 5h.
 
 Motivation (3/5) Progress isn't as expected. 😕
+
+
+[Back to top ↑](#)
+
+
+### June Twentieth
+
+🗒 **Thursday, June 20th, 2019** Restart model
+
+I didn't work on the project yesterday. 😕
+It's really difficult to find a good balance with details for this project.
+Motivation can actually provoke over-confidence thinking I can achieve more.
+😅
+
+I restarted the model implementation. Simpler is not always easy!
+I moved out some ideas to the `DEV-NOTES.md` files in further considerations.
+I like my new architecture for the model layer:
+
+ - `Note` holds information such as id, text, date.
+ - `NoteList` holds info such as the order of notes and refreshing status.
+ - `App` holds info such as initialization status.
+
+These are the model classes, and they are supported by a few more classes:
+
+ - `Cache` to store the aforementioned models
+ - `Translation` to prepare request bodies and read responses from server.
+
+A `Model` class has the API to interact with the communication layer for requests to the server, storing results in the `Cache` after `Translation`,
+and notifying view-model layer of any changes to the model.
+
+New tests are running 😛:
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-unit-tests-01.png" alt="Screenshot of unit tests run in browser for Web Client" width="360" />
+
+Let's continue tomorrow! 😊
+
+Productivity (2/5) Reset and start over more simply. Total: 4h 30m.
+
+Motivation (4/5) Solution is getting simpler, unknown is more accepted. 😊
 
 
 [Back to top ↑](#)
