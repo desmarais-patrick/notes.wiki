@@ -85,7 +85,14 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 18  | Revert, revert, branch, branch | [Link](#june-eighteenth) |
 |          |       | 19  | OFF |      |
 |          |       | 20  | Restart model | [Link](#june-twentieth) |
-|          |       | 21  |       |      |
+|          |       | 21  | ... |      |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
+| 10       |       | 24  | OFF |      |
+|          |       | 25  | ... |      |
+|          |       | 26  | OFF |      |
+|          |       | 27  | Return to project | [Link](#june-twenty-seventh) |
+|          |       | 28  |     |      |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 
@@ -1041,6 +1048,32 @@ Let's continue tomorrow! 😊
 Productivity (2/5) Reset and start over more simply. Total: 4h 30m.
 
 Motivation (4/5) Solution is getting simpler, unknown is more accepted. 😊
+
+
+[Back to top ↑](#)
+
+
+### June Twenty-Seventh
+
+🗒 **Thursday, June 27th, 2019** Return to project
+
+I worked on project on and off, small bits at a time, since Friday. 😊
+
+Today, I returned to the model.
+I added an `Events` class to handle an event-based communication.
+This communication will be used with ViewModel layer for model changes.
+I am happy of how I simplified my first development. 🤓
+This first development involved three classes and now there's only one.
+
+Tomorrow, I'll continue working on the `Note` and `Model` classes.
+Given the recent additions to the Model layer,
+I estimate that there's still two weeks of work to complete the user interface.
+The actual time on user interface is now twice the original estimate. 😕
+Let's see if I can keep things simple for next few days on the project.
+
+Productivity (3/5) Return to project. Total: 4h.
+
+Motivation (4/5) Solution is getting prettier. 😛
 
 
 [Back to top ↑](#)
