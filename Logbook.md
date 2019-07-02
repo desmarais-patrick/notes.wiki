@@ -83,18 +83,26 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 9        |       | 17  | User interface day 5 | [Link](#june-seventeenth) |
 |          |       | 18  | Revert, revert, branch, branch | [Link](#june-eighteenth) |
-|          |       | 19  | OFF |      |
+|          |       | 19  | OFF   |      |
 |          |       | 20  | Restart model | [Link](#june-twentieth) |
-|          |       | 21  | ... |      |
+|          |       | 21  | ...   |      |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
-| 10       |       | 24  | OFF |      |
-|          |       | 25  | ... |      |
-|          |       | 26  | OFF |      |
+| 10       |       | 24  | OFF   |      |
+|          |       | 25  | ...   |      |
+|          |       | 26  | OFF   |      |
 |          |       | 27  | Return to project | [Link](#june-twenty-seventh) |
 |          |       | 28  | Model, model, model | [Link](#june-twenty-eighth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
+| 11       |       |  1  | OFF   |      |
+|          |       |  2  | Model cont'd | [Link](#july-second) |
+|          |       |  3  |       |      |
+|          |       |  4  |       |      |
+|          |       |  5  |       |      |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
+
 
 [Back to top ↑](#)
 
@@ -1086,6 +1094,43 @@ Motivation (4/5) Solution is getting prettier. 😛
 The model section is progressing well, the API is quite neat. 😊
 
 Productivity (4/5) Total: 5.5h.
+
+Motivation (4/5) 😀
+
+
+[Back to top ↑](#)
+
+
+### July Second
+
+🗒 **Tuesday, July 2nd, 2019** Model (cont'd)
+
+Yesterday was Canada day! 😃
+
+`Model.getNote(id)` and `Model.createNote(text)` were completed.
+`getNote()` however took triple time as expected.
+It's setting up the caching mechanisms and test cases that took most time.
+
+  - Warm-up (plan and estimate) 25m spent
+  - Review Friday 10m spent
+  - `Model.getNote(id)` 165m spent
+  - `Model.createNote(text)` 35m spent
+  - `Model.updateNote(id, newText)` 55m spent
+  - Cooldown (commit, review, estimate) 25m spent
+
+While I started `Model.updateNote(id, text)`, I hit a roadblock.
+The special case is when the note has just been created and is then updated.
+Since the ID may not have been returned from the server, how to update note?
+How to reference the note without its ID to the back-end?
+Where to throttle the number of updates sent to back-end?
+I shouldn't send one update for every character changed...
+
+These questions revealed some limitations with the current API.
+For example, to keep front-end code elegant, the API should be adapted.
+Maybe even the database technology used to be able to synchronize and retrieve.
+I'll keep these questions for tomorrow. 🤔
+
+Productivity (4/5) Total: 5.25h
 
 Motivation (4/5) 😀
 
