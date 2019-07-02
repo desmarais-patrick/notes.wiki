@@ -92,7 +92,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 25  | ... |      |
 |          |       | 26  | OFF |      |
 |          |       | 27  | Return to project | [Link](#june-twenty-seventh) |
-|          |       | 28  |     |      |
+|          |       | 28  | Model, model, model | [Link](#june-twenty-eighth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 
@@ -1074,6 +1074,20 @@ Let's see if I can keep things simple for next few days on the project.
 Productivity (3/5) Return to project. Total: 4h.
 
 Motivation (4/5) Solution is getting prettier. 😛
+
+
+[Back to top ↑](#)
+
+
+### June Twenty-Eighth
+
+🗒 **Friday, June 28th, 2019** Model, model, model
+
+The model section is progressing well, the API is quite neat. 😊
+
+Productivity (4/5) Total: 5.5h.
+
+Motivation (4/5) 😀
 
 
 [Back to top ↑](#)
