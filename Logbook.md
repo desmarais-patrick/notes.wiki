@@ -98,7 +98,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 11       | July  |  1  | Holiday 🎉 |      |
 |          |       |  2  | Model cont'd | [Link](#july-second) |
 |          |       |  3  | Finished Model! 🎇 | [Link](#july-third) |
-|          |       |  4  |       |      |
+|          |       |  4  | Design system 📐 | [Link](#july-fourth) |
 |          |       |  5  |       |      |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
@@ -1093,7 +1093,7 @@ Motivation (4/5) Solution is getting prettier. 😛
 
 The model section is progressing well, the API is quite neat. 😊
 
-Productivity (4/5) Total: 5.5h.
+Productivity (4/5) Total: 5.5h 📈
 
 Motivation (4/5) 😀
 
@@ -1130,7 +1130,7 @@ For example, to keep front-end code elegant, the API should be adapted.
 Maybe even the database technology used to be able to synchronize and retrieve.
 I'll keep these questions for tomorrow. 🤔
 
-Productivity (4/5) Total: 5.25h
+Productivity (4/5) Total: 5.25h 📉
 
 Motivation (4/5) 😀
 
@@ -1149,9 +1149,41 @@ Most ideas have been added to `DEV-NOTES.md`.
 
 I started a new branch `dev/view` for the next layer.
 
-Productivity (4/5) Total: 4.5h
+Productivity (4/5) Total: 4.5h 📉
 
 Motivation (5/5) This completed step is a good motivator to continue. 😀
+
+
+[Back to top ↑](#)
+
+
+### July Fourth
+
+🗒 **Thursday, July 4th, 2019** Design system 📐
+
+Planning out the view layer, I decomposed into:
+
+ - HTML & CSS structure (responsive considerations)
+ - Page and view lifecycle for rendering
+ - View-specific logic for list, editor, header and footer.
+
+To develop each component independently,
+and also see the impact of a change in style or behaviour,
+I thought of building a design system.
+
+Hence, only the logic for the page would be left for the app.
+Each component could be previewed using a page specifically for design system.
+
+Developing such design system might require more time initially.
+However, the design and development of views will be more agreeable.
+I estimated work between 7 and 25 hours.
+The range is large.
+It will be my first time building such system.
+I hope it will be worth it.
+
+Productivity (2/5) New side-project is taking more time than expected. Total: 2.5h 📉
+
+Motivation (4/5) Building design system seems promising. 😀
 
 
 [Back to top ↑](#)
