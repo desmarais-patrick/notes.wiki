@@ -99,7 +99,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       |  2  | Model cont'd | [Link](#july-second) |
 |          |       |  3  | Finished Model! 🎇 | [Link](#july-third) |
 |          |       |  4  | Design system 📐 | [Link](#july-fourth) |
-|          |       |  5  |       |      |
+|          |       |  5  | Design system 📐 | [Link](#july-fifth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 
@@ -1184,6 +1184,27 @@ I hope it will be worth it.
 Productivity (2/5) New side-project is taking more time than expected. Total: 2.5h 📉
 
 Motivation (4/5) Building design system seems promising. 😀
+
+
+[Back to top ↑](#)
+
+
+### July Fifth
+
+🗒 **Friday, July 5th, 2019** Design system 📐
+
+Working on the design system...
+
+Before starting work, I estimated tasks to completion.
+Since it's my first time working on such system, task decomposition was hard.
+In fact, much more time was spent creating the first few sections.
+I hadn't included time to think about how the page should look initially.
+In the end, I completed two sections (*texts* and *colors*).
+I'm ready to continue working on the next sections Monday. 😊
+
+Productivity (2/5) Not as much focused time as expected. Total: 3h 📈
+
+Motivation (4/5) Nice design for design system page. 😀
 
 
 [Back to top ↑](#)
