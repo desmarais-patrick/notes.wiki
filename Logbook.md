@@ -65,7 +65,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 29  | API server start | [Link](#may-twenty-ninth) |
 |          |       | 30  | Database start | [Link](#may-thirtieth) |
 |          |       | 31  | Data environments & web client start | [Link](#may-thirty-first) |
-| -        |       |     |       |      |
+| -        | June  |     |       |      |
 | -        |       |     |       |      |
 | 7        |       |  3  | Final deployment steps | [Link](#june-third) |
 |          |       |  4  | Refactor & demo preparation | [Link](#june-fourth) |
@@ -88,16 +88,16 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 21  | ...   |      |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
-| 10       |       | 24  | OFF   |      |
+| 10       |       | 24  | Holiday 🎉 |      |
 |          |       | 25  | ...   |      |
 |          |       | 26  | OFF   |      |
 |          |       | 27  | Return to project | [Link](#june-twenty-seventh) |
 |          |       | 28  | Model, model, model | [Link](#june-twenty-eighth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
-| 11       |       |  1  | OFF   |      |
+| 11       | July  |  1  | Holiday 🎉 |      |
 |          |       |  2  | Model cont'd | [Link](#july-second) |
-|          |       |  3  |       |      |
+|          |       |  3  | Finished Model! 🎇 | [Link](#july-third) |
 |          |       |  4  |       |      |
 |          |       |  5  |       |      |
 | -        |       |     |       |      |
@@ -1133,6 +1133,25 @@ I'll keep these questions for tomorrow. 🤔
 Productivity (4/5) Total: 5.25h
 
 Motivation (4/5) 😀
+
+
+[Back to top ↑](#)
+
+
+### July Third
+
+🗒 **Wednesday, July 3rd, 2019** Finished Model! 🎇
+
+I completed the model layer.
+I added items to finish later, such as the ID returned by server.
+Many items can be improved.
+Most ideas have been added to `DEV-NOTES.md`.
+
+I started a new branch `dev/view` for the next layer.
+
+Productivity (4/5) Total: 4.5h
+
+Motivation (5/5) This completed step is a good motivator to continue. 😀
 
 
 [Back to top ↑](#)
