@@ -102,6 +102,13 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       |  5  | Design system 📐 | [Link](#july-fifth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
+| 12       |       |  8  | Design system 📐 | [Link](#july-eighth) |
+|          |       |  9  | | |
+|          |       | 10  | | |
+|          |       | 11  | | |
+|          |       | 12  | | |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
 
 
 [Back to top ↑](#)
@@ -1205,6 +1212,37 @@ I'm ready to continue working on the next sections Monday. 😊
 Productivity (2/5) Not as much focused time as expected. Total: 3h 📈
 
 Motivation (4/5) Nice design for design system page. 😀
+
+
+[Back to top ↑](#)
+
+
+### July Eighth
+
+🗒 **Monday, July 8th, 2019** Design system 📐
+
+It was nice to apply animation skills learned in the Sarah Drasner and Val Head's workshop.
+I opened up Mozilla Developer Network and CSS Tricks sites.
+They are good reminders for the vocabulary and implementation details.
+What we practiced during the workship quickly came back.
+The produced animations are quite simple, but they are nice first iteration ones. 😀
+Plus, I get to experiment how to play with HTML and CSS to help with good animation transitions.
+I can use this knowledge while I build the following components.
+And also bring a nicer experience to the alpha version.
+
+I was blocked a few minutes on how to transition to the final state and stay with those styles.
+After reading a few examples, I found a solution, but I'm not convinced this is the right approach.
+Should I use GSAP to help with triggering animations in JavaScript? 🤔
+
+The progress isn't as fast as expected.
+Speaking with a friend during the weekend however helped bring down the anxiety of this first experience.
+This is the first time I'm building such high-end app, all the way.
+I should give myself a break, enjoy it while I do it without putting too high expectations. 😊
+I hope the design system page will be useful for the rest of the user interface.
+
+Productivity (2/5) Not as much time as expected, bad day preparation (lunch, too much planning). Total: 3.25h 📈
+
+Motivation (4/5) Animations are working nicely, good first applied experience. 😀
 
 
 [Back to top ↑](#)
