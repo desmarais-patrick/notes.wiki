@@ -104,7 +104,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 12       |       |  8  | Design system 📐 | [Link](#july-eighth) |
 |          |       |  9  | Design system 📐 | [Link](#july-ninth) |
-|          |       | 10  | | |
+|          |       | 10  | Design system 📐 | [Link](#july-tenth) |
 |          |       | 11  | | |
 |          |       | 12  | | |
 | -        |       |     |       |      |
@@ -1280,6 +1280,43 @@ It's cool to work next to a friend, it's motivating. 😀
 Productivity (4/5) Good preparation for the day; some time spent reviewing past notes and good productivity. Total: 7.5h 📈
 
 Motivation (5/5) Productivity was good, result good too. 😀
+
+
+[Back to top ↑](#)
+
+
+### July Tenth
+
+🗒 **Tuesday, July 10th, 2019** Design system 📐
+
+Again following on the work of previous days was nice.
+I added two new sections and started a third one for the design system:
+
+ - Application status (existed, small fix to outline)
+ - Breakpoints (new)
+ - Links (existed, added secondary links)
+ - Header (new)
+ - Editor (started)
+
+According to my list of components to do, I have completed 8 out of 18.
+Among the remaining components, the editor and list seem the biggest.
+They have not been completed yet, but hopefully build on previous components.
+😊
+
+Working on the user interface, I notice the details missing in the mockups.
+I wish I had updated the designs as I was working on the implementation.
+Now I notice the extra details that changed.
+This will be useful for the next time I start a project.
+I'll be able to better define the level of details I can build upon.
+The structure established during design is still useful. 😀
+
+Productivity has been much lower today. 😕
+I started late despite the good preparation for the day.
+I also took long break during lunch and the afternoon.
+
+Productivity (4/5) Good preparation but missed hours. Total: 4.5h 📉
+
+Motivation (3/5) Result is still improving, productivity to improve.
 
 
 [Back to top ↑](#)
