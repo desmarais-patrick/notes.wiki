@@ -1314,7 +1314,7 @@ Productivity has been much lower today. 😕
 I started late despite the good preparation for the day.
 I also took long break during lunch and the afternoon.
 
-Productivity (4/5) Good preparation but missed hours. Total: 4.5h 📉
+Productivity (4/5) Good preparation but missed hours. Total: 5.25h 📉
 
 Motivation (3/5) Result is still improving, productivity to improve.
 
