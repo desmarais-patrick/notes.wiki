@@ -103,7 +103,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 | 12       |       |  8  | Design system 📐 | [Link](#july-eighth) |
-|          |       |  9  | | |
+|          |       |  9  | Design system 📐 | [Link](#july-ninth) |
 |          |       | 10  | | |
 |          |       | 11  | | |
 |          |       | 12  | | |
@@ -1243,6 +1243,43 @@ I hope the design system page will be useful for the rest of the user interface.
 Productivity (2/5) Not as much time as expected, bad day preparation (lunch, too much planning). Total: 3.25h 📈
 
 Motivation (4/5) Animations are working nicely, good first applied experience. 😀
+
+
+[Back to top ↑](#)
+
+
+### July Ninth
+
+🗒 **Tuesday, July 9th, 2019** Design system 📐
+
+Following on the work of previous days was nice.
+I added three more sections to the design system:
+
+ - Animations (existed, finished third animation)
+ - Logo (new)
+ - Links (new)
+ - Application status (new)
+
+The last one proved to be more challenging.
+I created more classes in the application to handle setting up this component.
+I added two new factories: `ViewModelFactory` and `ViewFactory`.
+They support the creation of the `ApplicationStatus` view.
+Pieces are falling into place and the foundation is holding.
+It's a good sign.
+😀
+
+I particularly like the approach of writing how I want to use a class.
+That is before starting to implement it.
+It gives an end goal, and it helps think about injection.
+There are still improvements that I detect as I write, but the result is nice.
+😀
+
+I also got to spend time working next to my friend today.
+It's cool to work next to a friend, it's motivating. 😀
+
+Productivity (4/5) Good preparation for the day; some time spent reviewing past notes and good productivity. Total: 7.5h 📈
+
+Motivation (5/5) Productivity was good, result good too. 😀
 
 
 [Back to top ↑](#)
