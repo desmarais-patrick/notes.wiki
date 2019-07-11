@@ -105,7 +105,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 12       |       |  8  | Design system 📐 | [Link](#july-eighth) |
 |          |       |  9  | Design system 📐 | [Link](#july-ninth) |
 |          |       | 10  | Design system 📐 | [Link](#july-tenth) |
-|          |       | 11  | | |
+|          |       | 11  | Design system 📐 | [Link](#july-eleventh) |
 |          |       | 12  | | |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
@@ -1317,6 +1317,64 @@ I also took long break during lunch and the afternoon.
 Productivity (4/5) Good preparation but missed hours. Total: 5.25h 📉
 
 Motivation (3/5) Result is still improving, productivity to improve.
+
+
+[Back to top ↑](#)
+
+
+### July Eleventh
+
+🗒 **Thursday, July 11th, 2019** Design system 📐
+
+Today was dedicated to the editor. ✍️
+This component is more complex than the header, the last component worked on.
+
+I divided the day into:
+
+ - Outline/plan
+ - Design
+ - Study
+ - Development
+ - Review
+ - Save
+
+I really like the approach to building an outline for the work ahead.
+Especially when it's the first time doing this kind of feature.
+Today, I assigned target times for each step and recorded the actual time.
+I slightly went over certain values to be able to finish a sub-task.
+
+During design, I reviewed my initial mockups and the one in Sketch.
+I adapted them according to the latest implementation.
+And then I separated each element into its parts.
+
+I had opened a few tabs from the Mozilla Developer Network documentation.
+I read on the `textarea` and `label` and `button` elements.
+I refreshed some previous knowledge, plus really enjoyed the examples.
+It helped orient some experiments to come regarding `change` events.
+
+I had outlined for development to take into account the design.
+Since design was dependent on how I would develop the editor.
+I thought I could build a static structure with HTML and CSS, responsive.
+I did, but I had also planned to create the skeleton for the logic.
+This, I didn't start.
+
+The result is quite neat:
+
+ - Desktop
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-design-system-01.png" title="Screenshot of editor component on desktop" width="720">
+
+ - Mobile
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-design-system-02.png" title="Screenshot of editor component on mobile" width="360">
+
+Productivity was higher than yesterday. 😀
+I started a bit late still, but good preparation for the day.
+Breaks were shorter than yesterday.
+
+Productivity (4/5) Good preparation but missed hours. Total: 4.25h 📉
+
+Motivation (4/5) Result is still improving, productivity to improve.
 
 
 [Back to top ↑](#)
