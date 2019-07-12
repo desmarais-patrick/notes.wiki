@@ -106,7 +106,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       |  9  | Design system 📐 | [Link](#july-ninth) |
 |          |       | 10  | Design system 📐 | [Link](#july-tenth) |
 |          |       | 11  | Design system 📐 | [Link](#july-eleventh) |
-|          |       | 12  | | |
+|          |       | 12  | Design system 📐 | [Link](#july-twelfth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 
@@ -1375,6 +1375,32 @@ Breaks were shorter than yesterday.
 Productivity (4/5) Good preparation but missed hours. Total: 4.25h 📉
 
 Motivation (4/5) Result is still improving, productivity to improve.
+
+
+[Back to top ↑](#)
+
+
+### July Twelfth
+
+🗒 **Friday, July 12th, 2019** Design system 📐
+
+A mini day working on creating views:
+
+ - `EditorView`
+   - `DeleteNoteActionView`
+   - `NewNoteActionView`
+   - `NoteDateView`
+   - `NoteStatusView`
+   - `NoteTextView`
+
+They are still preliminary implementations, laying out the structure.
+
+I still wished I could put more hours today.
+I have reserved time to do a proper review of the week.
+
+Productivity (1/5) Good preparation but only few hours. Total: 2.5h 📉
+
+Motivation (3/5) Code is building up, productivity to improve.
 
 
 [Back to top ↑](#)
