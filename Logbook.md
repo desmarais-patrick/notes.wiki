@@ -110,7 +110,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 | 13       |       | 15  | Review & Design system 📐 | [Link](#july-fifteenth) |
-|          |       | 16  |  | |
+|          |       | 16  | Design system 📐 | [Link](#july-sixteenth) |
 |          |       | 17  |  | |
 |          |       | 18  |  | |
 |          |       | 19  |  | |
@@ -1489,6 +1489,31 @@ Hence, it was much wiring and uniformization today.
 Productivity (3/5) Good review helped evaluate time left; good progress on editor and view structure. Total: 4.25h 📈
 
 Motivation (3/5) What's left is a bit overwhelming, but slow progress is okay. The artist's way! 😊
+
+
+[Back to top ↑](#)
+
+
+### July Sixteenth
+
+🗒 **Tuesday, July 16th, 2019** Design system 📐
+
+Coding the views for the editor!
+
+ - `DateView` ✔︎
+ - `StatusView` ✔︎
+ - `InputView` ...
+
+According to the estimates of yesterday, this is around 10 hours of work.
+Previous days include the groundwork to be able to complete these views.
+For example, the design system page design and layout and HTML+CSS for editor.
+
+I was quite happy of the easy application of animations on text changes.
+The effect is neat when the views are initialized.
+
+Productivity (3.5/5) Good preparation, good increase in hours. Total: 5.5h 📈
+
+Motivation (4/5) Small wins, productivity improves.
 
 
 [Back to top ↑](#)
