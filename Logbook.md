@@ -109,6 +109,13 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 12  | Design system 📐 | [Link](#july-twelfth) |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
+| 13       |       | 15  | Review & Design system 📐 | [Link](#july-fifteenth) |
+|          |       | 16  |  | |
+|          |       | 17  |  | |
+|          |       | 18  |  | |
+|          |       | 19  |  | |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
 
 
 [Back to top ↑](#)
@@ -1401,6 +1408,87 @@ I have reserved time to do a proper review of the week.
 Productivity (1/5) Good preparation but only few hours. Total: 2.5h 📉
 
 Motivation (3/5) Code is building up, productivity to improve.
+
+
+[Back to top ↑](#)
+
+
+### July Fifteenth
+
+🗒 **Monday, July 15th, 2019** Review performance 👓 and design system 📐
+
+*Review performance*
+
+Last week, I work on the view elements through the design system.
+So far, work for design system includes:
+
+ - Setup design system page (medium)
+ - Breakpoints, texts, colors and animations (3 * small + medium)
+ - Logo and links (2 * small)
+ - Header and application status components (small + medium)
+ - Editor component (in progress; 2 * small)
+
+I spent 28.25 hours working on the views.
+It's only an average of 4 hours per day.
+This includes planning, outlining, designing and developing activities.
+
+For the views, I still want to complete:
+
+ - Editor view:
+   - Date (medium)
+   - Status (medium)
+   - Input (medium)
+   - Delete action (medium)
+   - New action (medium)
+   - Integration (medium)
+ - List view:
+   - List item (large)
+   - Back-to-top link (small)
+   - Jump between editor and list item (medium)
+ - Load more button (medium)
+ - Footer (small)
+ - 404 and 500 content (small)
+
+Since no big component has been completed so far, this remains a risk.
+Counting small for 1 point, medium for 3 points and big for 5 points;
+what was completed in 28 hours is 17 points.
+What's left is estimated at 32 points, so it could take as much as 52 hours.
+
+Hence, following a slow increase in terms of hours compared to last week,
+I could probably reach 30 hours of work this week, and 35 hours next week.
+The design system could then be finished by next Thursday.
+
+The last tasks for this project include:
+
+ - View
+   - Design system
+   - Integrate design system components together
+   - Deploy front-end
+ - Integrate front-end and back-end
+   - Fix back-end configurations
+   - Fix create and update calls on API server
+   - Miscellaneous fixes
+   - Demo environment adjustments and tests
+   - Deployment
+ - Review article and publication
+
+There is still much to do.
+I didn't expect to finish by September, but it will most likely extend to this date.
+With a gradual increase on the number of hours put on project per week,
+good discipline in keeping things simple,
+I could finish a bit sooner.
+
+As a good friend told me, let's try to make the best of each day. 😉
+
+*Design system 📐*
+
+Today's work touched upon many elements of the editor.
+The empty views for theses elements were put together.
+Hence, it was much wiring and uniformization today.
+
+Productivity (3/5) Good review helped evaluate time left; good progress on editor and view structure. Total: 4.25h 📈
+
+Motivation (3/5) What's left is a bit overwhelming, but slow progress is okay. The artist's way! 😊
 
 
 [Back to top ↑](#)
