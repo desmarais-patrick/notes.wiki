@@ -1515,5 +1515,12 @@ Productivity (3.5/5) Good preparation, good increase in hours. Total: 5.5h 📈
 
 Motivation (4/5) Small wins, productivity improves.
 
+Questions:
+
+ - Ways to create a hierarchy of views?
+  - (i) Lookup existing frameworks and how it's managed.
+  - (i) Lookup WPF and Microsoft documentation.
+  - (i) Lookup master's thesis subjects on software architecture.
+
 
 [Back to top ↑](#)
