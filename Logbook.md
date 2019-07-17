@@ -111,7 +111,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | 13       |       | 15  | Review & Design system 📐 | [Link](#july-fifteenth) |
 |          |       | 16  | Design system 📐 | [Link](#july-sixteenth) |
-|          |       | 17  |  | |
+|          |       | 17  | Design system 📐 | [Link](#july-seventeenth) |
 |          |       | 18  |  | |
 |          |       | 19  |  | |
 | -        |       |     |       |      |
@@ -1445,12 +1445,12 @@ For the views, I still want to complete:
    - List item (large)
    - Back-to-top link (small)
    - Jump between editor and list item (medium)
- - Load more button (medium)
+   - Load more button (medium)
  - Footer (small)
  - 404 and 500 content (small)
 
 Since no big component has been completed so far, this remains a risk.
-Counting small for 1 point, medium for 3 points and big for 5 points;
+Counting small for 1 point, medium for 3 points and large for 5 points;
 what was completed in 28 hours is 17 points.
 What's left is estimated at 32 points, so it could take as much as 52 hours.
 
@@ -1521,6 +1521,41 @@ Questions:
   - (i) Lookup existing frameworks and how it's managed.
   - (i) Lookup WPF and Microsoft documentation.
   - (i) Lookup master's thesis subjects on software architecture.
+
+
+[Back to top ↑](#)
+
+
+### July Seventeenth
+
+🗒 **Wednesday, July 17th, 2019** Design system 📐
+
+Finished coding the `EditorView`! 😃
+
+It feels really good to build on top of the nice structure in place.
+The design system allows to concentrate on the user interface.
+The responses when actions should communicate to the back-end are faked.
+Hence, it's easy to test rapidly, and also to work offline. 😉
+
+I hope there won't be too many surprises when integrating views together.
+And with the real communication module. 🤔
+
+Reviewing the estimates of Monday, I have now completed 18 points.
+This took 22 hours, i.e. 1.22 hours per point.
+
+The next view is the list, which is estimated at 12 points.
+It includes the `ListItemView` which is a large one.
+This view will be challenging.
+I notice now that there is an integration task missing for all the list views.
+There might be 3 more points to take into account.
+Based on recent statistics and these estimates, it might take between:
+
+ - 18.5 hours
+ - 25   hours
+
+Productivity (3.5/5) Good preparation, started late but good hours. Total: 4.75h 📉
+
+Motivation (3/5) Good win with editor completed, lower number of hours, better planning (less things, less worry).
 
 
 [Back to top ↑](#)
