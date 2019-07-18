@@ -112,7 +112,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 13       |       | 15  | Review & Design system 📐 | [Link](#july-fifteenth) |
 |          |       | 16  | Design system 📐 | [Link](#july-sixteenth) |
 |          |       | 17  | Design system 📐 | [Link](#july-seventeenth) |
-|          |       | 18  |  | |
+|          |       | 18  | Design system 📐 | [Link](#july-eighteenth) |
 |          |       | 19  |  | |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
@@ -1556,6 +1556,35 @@ Based on recent statistics and these estimates, it might take between:
 Productivity (3.5/5) Good preparation, started late but good hours. Total: 4.75h 📉
 
 Motivation (3/5) Good win with editor completed, lower number of hours, better planning (less things, less worry).
+
+
+[Back to top ↑](#)
+
+
+### July Eighteenth
+
+🗒 **Thursday, July 18th, 2019** Design system 📐
+
+Started work on the `ListItemView` today! 
+
+Forgot to show how the design system looks for:
+
+ - Editor
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-design-system-03-editor.png" title="Screenshot of editor component on desktop" width="720">
+
+ - List items (start)
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-design-system-04-list-items.png" title="Screenshot of list item components on desktop" width="360">
+
+I made good progress with the styles, and I started working on the logic.
+Since each list item is based on a note model, I thought of reusing logic.
+The editor has sub-views including the date view that are useful for items.
+Hence, I touched a bit on the code for the editor today. 😉
+
+Productivity (3.5/5) Good preparation, started late but good hours. Total: 5.5h 📈
+
+Motivation (4/5) Good win with styling the items, increase in number of hours, better planning (less things, less worry).
 
 
 [Back to top ↑](#)
