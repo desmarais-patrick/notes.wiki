@@ -113,7 +113,14 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 16  | Design system 📐 | [Link](#july-sixteenth) |
 |          |       | 17  | Design system 📐 | [Link](#july-seventeenth) |
 |          |       | 18  | Design system 📐 | [Link](#july-eighteenth) |
-|          |       | 19  |  | |
+|          |       | 19  | Design system 📐 | [Link](#july-nineteenth) |
+| -        |       |     |       |      |
+| -        |       |     |       |      |
+| 14       |       | 22  | | |
+|          |       | 23  | | |
+|          |       | 24  | | |
+|          |       | 25  | | |
+|          |       | 26  | | |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
 
@@ -1585,6 +1592,71 @@ Hence, I touched a bit on the code for the editor today. 😉
 Productivity (3.5/5) Good preparation, started late but good hours. Total: 5.5h 📈
 
 Motivation (4/5) Good win with styling the items, increase in number of hours, better planning (less things, less worry).
+
+
+[Back to top ↑](#)
+
+
+### July Nineteenth
+
+🗒 **Friday, July 19th, 2019** Design system 📐
+
+*Day review*
+
+Continue cleaning up `EditorViewModel`.
+
+Since I extracted `NoteDateViewModel` from `EditorViewModel`,
+I work to separate concerns in the editor.
+I'm not sure this work really impacts the final solution,
+but the resulting separation of classes is much cleaner to read.
+
+I started outlining the work for the `ListItemViewModel`.
+The training to separate the `EditorViewModel` will be useful.
+Pulling information from the `Model` instance and notifying other views.
+
+*Week review*
+
+From Monday's planning, the number of points increased from 32 to 58 points.
+
+ - (✓) Editor view:
+   - (✓) Date (medium)
+   - (✓) Status (medium)
+   - (✓) Input (medium)
+   - (✓) Delete action (medium)
+   - (✓) New action (medium)
+   - (✓) Integration (medium)
+ - (...) List view:
+   - (...) List item
+     - (✓) Styling (medium)
+     - (...) Date display (medium)
+     - (...) Text start display (medium)
+     - (...) Lines count display (medium)
+     - (...) Edit action (medium)
+     - (...) Delete action (medium)
+     - (...) Integration (medium)
+   - Jump between editor and list item (medium)
+   - Load more button (medium)
+   - Integration (medium)
+ - Footer
+   - Styling (medium)
+   - Back-to-top link (small)
+ - 404 and 500 content
+   - Styling different page (medium)
+   - Error handling (medium)
+
+I spent 23.5 hours to complete 21 points and start list item parts to the count of 18 points (20% completed).
+Hence, it's about 24 hours for 25 points.
+The velocity for this week is then 0.96 hour per point.
+This is faster than last week's 1.64 hours per point.
+However, given increase in points after editor completed,
+we might finish in 45 hours.
+Hence, design system might be done by August 5th.
+
+I also didn't reach the objective of 30 hours this week.
+
+Productivity (2/5) Special lunch 😃, started late 😕. Total: 3.5h 📉
+
+Motivation (3/5) Not moving forward, but more quality solution.
 
 
 [Back to top ↑](#)
