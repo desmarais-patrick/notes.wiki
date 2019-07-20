@@ -114,7 +114,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 17  | Design system 📐 | [Link](#july-seventeenth) |
 |          |       | 18  | Design system 📐 | [Link](#july-eighteenth) |
 |          |       | 19  | Design system 📐 | [Link](#july-nineteenth) |
-| -        |       |     |       |      |
+| -        |       | 20  | Design system 📐 | [Link](#july-twentieth) |
 | -        |       |     |       |      |
 | 14       |       | 22  | | |
 |          |       | 23  | | |
@@ -1657,6 +1657,43 @@ I also didn't reach the objective of 30 hours this week.
 Productivity (2/5) Special lunch 😃, started late 😕. Total: 3.5h 📉
 
 Motivation (3/5) Not moving forward, but more quality solution.
+
+
+[Back to top ↑](#)
+
+
+### July Twentieth
+
+🗒 **Saturday, July 20th, 2019** Design system 📐
+
+Start outline remaining views:
+
+ - `AppView`
+ - `ListView`
+ - `EditActionView`
+
+They are not completed, but the structure is taking form.
+I wanted to prepare ground for animating simple actions such as:
+
+ - Add a new note
+ - Delete an existing note
+ - Edit a note
+
+These are the main actions apart from the general synchronization.
+When the list changes a lot, I only plan to cross-fade to the new list.
+This will avoid too many things going on the page at once.
+
+The work is still preliminary, and the amount of code is bigger than expected.
+Many events travel between views; hence, wiring is complex.
+A review of the patterns used for propagating events could be interesting.
+I'm curious how existing frameworks solves this, 
+keeping model and views cleanly separated.
+I sometimes worry when a view pushes updates that they will return to itself.
+More practice with the hierarchy of views to come...
+
+Productivity (4/5) Miscellaneous extra day on project this week. Total: 4.5h 📈
+
+Motivation (3/5) More coding than expected to progress with list item.
 
 
 [Back to top ↑](#)
