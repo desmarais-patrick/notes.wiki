@@ -115,7 +115,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 18  | Design system 📐 | [Link](#july-eighteenth) |
 |          |       | 19  | Design system 📐 | [Link](#july-nineteenth) |
 | -        |       | 20  | Design system 📐 | [Link](#july-twentieth) |
-| -        |       |     |       |      |
+| -        |       | 21  | Design system 📐 | [Link](#july-twenty-first) |
 | 14       |       | 22  | | |
 |          |       | 23  | | |
 |          |       | 24  | | |
@@ -1694,6 +1694,31 @@ More practice with the hierarchy of views to come...
 Productivity (4/5) Miscellaneous extra day on project this week. Total: 4.5h 📈
 
 Motivation (3/5) More coding than expected to progress with list item.
+
+
+[Back to top ↑](#)
+
+
+### July Twenty-First
+
+🗒 **Sunday, July 21st, 2019** Design system 📐
+
+Update `ListItemViewModel` with publish-subscribe behaviour.
+I realize much time is spent on making the app reactive to events.
+Events can be user-triggered or server-triggered.
+The information flows both ways with views catching on different levels.
+
+No integration into the user interface has been done yet for this view.
+I am a bit worried many things will break 😬, that there will be much fixing.
+I should have taken a step to release a small part and get feedback.
+Let's see how it goes.
+
+A small step today. Let's continue tomorrow with the views,
+or the view models under the `ListItemViewModel`.
+
+Productivity (3/5) Just an extra hour on Sunday. Total: 1h 📉
+
+Motivation (3/5) Slow progress, continue training. 😉
 
 
 [Back to top ↑](#)
