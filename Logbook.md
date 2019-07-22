@@ -116,7 +116,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 19  | Design system 📐 | [Link](#july-nineteenth) |
 | -        |       | 20  | Design system 📐 | [Link](#july-twentieth) |
 | -        |       | 21  | Design system 📐 | [Link](#july-twenty-first) |
-| 14       |       | 22  | | |
+| 14       |       | 22  | Design system 📐 | [Link](#july-twenty-second) |
 |          |       | 23  | | |
 |          |       | 24  | | |
 |          |       | 25  | | |
@@ -1719,6 +1719,54 @@ or the view models under the `ListItemViewModel`.
 Productivity (3/5) Just an extra hour on Sunday. Total: 1h 📉
 
 Motivation (3/5) Slow progress, continue training. 😉
+
+
+[Back to top ↑](#)
+
+
+### July Twenty-Second
+
+🗒 **Monday, July 22nd, 2019** Design system 📐
+
+*Plan*
+
+Today, I plan to work on the list view.
+
+| Aspect | Effort magnitude | Status     |
+|--------|------------------|------------|
+| 1. List | | Started |
+| 1.1. List item | | Started |
+| 1.1.0. Visual structure | Medium | Done |
+| 1.1.1. Date display | Medium | Started |
+| 1.1.2. Text start display | Medium | |
+| 1.1.3. Lines count display | Medium | |
+| 1.1.4. Edit action | Medium | Started |
+| 1.1.5. Delete action | Medium | Started |
+| 1.1.6. Integration with list | Medium | Started |
+| 1.2. List-editor navigation | | |
+| 1.2.1. Scroll in place animation | Medium | |
+| 1.3. Load more action | | |
+| 1.3.1. Visual structure | Small |
+| 1.3.2. Integration with list | Small | |
+| 1.4. Visual structure with sub views | Small | |
+| 1.5. Integration within app | Medium | Started |
+| TOTAL  | 30 points | 27 points left |
+| TOTAL  | 29-50 hours | 16 hours completed |
+
+ - Small: 1-1.5 hours
+ - Medium: 3-5 hours
+ - Large: 5-8 hours
+
+Many aspects of the list have been started.
+I'll try completing one or two today, to bring points down.
+
+*Review*
+
+To come at the end of the day...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 
 [Back to top ↑](#)
