@@ -1762,11 +1762,30 @@ I'll try completing one or two today, to bring points down.
 
 *Review*
 
-To come at the end of the day...
+Day started well with simple adjustments.
+However, as I found incomplete work in the List, I thought I could finish it.
+I battled with differences between two lists all day.
+The result isn't satisfying.
+Trying to apply it to the view, it wasn't fully compatible.
 
-Productivity (-/5) ... Total: -h 📉📈
+This gymnastic is to allow a simple animation in three cases:
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+ - When one item is added, the list grows slightly.
+ - When one item is removed, the list shrinks slightly.
+ - When many items change, the items cross-fades to adapt their content.
+
+I can't find a satisfying answer.
+I try to be efficient, and this might be the problem.
+Using simple set operations, I can find a neat solution.
+However, this neat solution is not optimized for common use cases.
+
+If I don't have new ideas until tomorrow, I'll choose the set operations.
+I'll keep a TODO in that case to return later and optimize this section.
+I'm curious if there are algorithms developed for this particular use case.
+
+Productivity (2/5) No task completed, stuck in algorithm. Total: 8.25h 📈
+
+Motivation (2/5) I wish more concentration and small wins tomorrow. 😕
 
 
 [Back to top ↑](#)
