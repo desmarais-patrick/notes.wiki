@@ -117,7 +117,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       | 20  | Design system 📐 | [Link](#july-twentieth) |
 | -        |       | 21  | Design system 📐 | [Link](#july-twenty-first) |
 | 14       |       | 22  | Design system 📐 | [Link](#july-twenty-second) |
-|          |       | 23  | | |
+|          |       | 23  | Design system 📐 | [Link](#july-twenty-third) |
 |          |       | 24  | | |
 |          |       | 25  | | |
 |          |       | 26  | | |
@@ -1786,6 +1786,32 @@ I'm curious if there are algorithms developed for this particular use case.
 Productivity (2/5) No task completed, stuck in algorithm. Total: 8.25h 📈
 
 Motivation (2/5) I wish more concentration and small wins tomorrow. 😕
+
+
+[Back to top ↑](#)
+
+
+### July Twenty-Third
+
+🗒 **Tuesday, July 23rd, 2019** Design system 📐
+
+*Plan*
+
+ - Generate and display HTML for a ListItemView. (60-180m)
+ - Create sub-views to hook ListItemView on view models. (60-90m)
+ - Create view models for ListItemView. (75-180m)
+ - Integrate view models in ListItemViewModel. (60-120m)
+ - Try a new algorithm for sync'ing list. (30-75m)
+
+Estimated time: 285-645m (~5-11h)
+
+*Review*
+
+To come at the end of the day...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 
 [Back to top ↑](#)
