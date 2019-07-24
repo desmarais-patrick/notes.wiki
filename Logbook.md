@@ -1797,9 +1797,9 @@ Motivation (2/5) I wish more concentration and small wins tomorrow. 😕
 
 *Plan*
 
- - Generate and display HTML for a ListItemView. (60-180m)
- - Create sub-views to hook ListItemView on view models. (60-90m)
- - Create view models for ListItemView. (75-180m)
+ - Generate and display HTML for a ListItemView. (60-180m) --> 105m
+ - Create sub-views to hook ListItemView on view models. (60-90m) --> 85m
+ - Create view models for ListItemView. (75-180m) --> 65m
  - Integrate view models in ListItemViewModel. (60-120m)
  - Try a new algorithm for sync'ing list. (30-75m)
 
@@ -1807,11 +1807,57 @@ Estimated time: 285-645m (~5-11h)
 
 *Review*
 
-To come at the end of the day...
+I closed up a few tasks for list view, 
+but I didn't as many hours as the previous days.
 
-Productivity (-/5) ... Total: -h 📉📈
+Updated table:
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+| Aspect | Effort magnitude | Status     |
+|--------|------------------|------------|
+| 1. List | | Started |
+| 1.1. List item | | Started |
+| 1.1.0. Visual structure | Medium | Done |
+| 1.1.1. Date display | Medium | **Done** |
+| 1.1.2. Text start display | Medium | **Done** |
+| 1.1.3. Lines count display | Medium | **Done** |
+| 1.1.4. Edit action | Medium | **Done** |
+| 1.1.5. Delete action | Medium | **Done** |
+| 1.1.6. Integration with list | Medium | Started |
+| 1.2. List-editor navigation | | |
+| 1.2.1. Scroll in place animation | Medium | |
+| 1.3. Load more action | | |
+| 1.3.1. Visual structure | Small |
+| 1.3.2. Integration with list | Small | |
+| 1.4. Visual structure with sub views | Small | |
+| 1.5. Integration within app | Medium | Started |
+| TOTAL  | 30 points | 27 points left |
+| TOTAL  | 29-50 hours | 16 hours completed |
+
+ - Small: 1-1.5 hours
+ - Medium: 3-5 hours
+ - Large: 5-8 hours
+
+Hence, I closed 5 medium tasks, for a total of 9-15 hours of work.
+This was building up with the work on the previous days.
+Much of the previous days consisted in laying out the foundation.
+
+I had three new ideas:
+
+ 1. New algorithm solution.
+ 2. New outline for the review's *What I Learned* section.
+ 3. New event structure for the views.
+
+I'll detail the first two on July 24th.
+
+As for the third one, it concerns the amount of work spent for hooks.
+I tried configuring event listeners following an observer pattern;
+however, events go through multiple view layers.
+It's annoying to configure all those events twice or thrice across all layers.
+I'll try some prototype on July 24th as well.
+
+Productivity (3/5) Much finished, less hours. Total: 4.25h 📉
+
+Motivation (4/5) Better sleep, better performance, more small victories. 🚀
 
 
 [Back to top ↑](#)
