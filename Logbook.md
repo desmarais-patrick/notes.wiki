@@ -118,7 +118,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       | 21  | Design system 📐 | [Link](#july-twenty-first) |
 | 14       |       | 22  | Design system 📐 | [Link](#july-twenty-second) |
 |          |       | 23  | Design system 📐 | [Link](#july-twenty-third) |
-|          |       | 24  | | |
+|          |       | 24  | Design system 📐 | [Link](#july-twenty-fourth) |
 |          |       | 25  | | |
 |          |       | 26  | | |
 | -        |       |     |       |      |
@@ -1843,9 +1843,9 @@ Much of the previous days consisted in laying out the foundation.
 
 I had three new ideas:
 
- 1. New algorithm solution.
+ 1. New algorithm solution for changing lists.
  2. New outline for the review's *What I Learned* section.
- 3. New event structure for the views.
+ 3. New event structure for the view models.
 
 I'll detail the first two on July 24th.
 
@@ -1858,6 +1858,39 @@ I'll try some prototype on July 24th as well.
 Productivity (3/5) Much finished, less hours. Total: 4.25h 📉
 
 Motivation (4/5) Better sleep, better performance, more small victories. 🚀
+
+
+[Back to top ↑](#)
+
+
+### July Twenty-Fourth
+
+🗒 **Wednesday, July 24th, 2019** Design system 📐
+
+*Plan*
+
+ - Draft for the review's *What I Learned* section. (120-150m)
+   - List 15-20 elements (technical, meta work, meta life).
+   - Choose simple outline with 5-7 elements.
+   - Design supporting visual material for those 5-7 elements.
+   - Prepare first slide in Keynote.
+ - New attempt at the algorithm for changing lists,
+   branch `dev/view-list-updates`. (45-75m)
+ - Prototype for view (model) events. (45-75m)
+ - Continue work on ListItemViewModel. Strategy TBD. (150-200m)
+   - Update design system with state transition buttons.
+   - Adapt event system.
+   - Finish integration with ListItemView.
+
+Estimated time: 360-500m (~6-8.5h)
+
+*Review*
+
+To come at the end of the day...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 
 [Back to top ↑](#)
