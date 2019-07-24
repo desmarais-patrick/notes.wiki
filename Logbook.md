@@ -1870,27 +1870,28 @@ Motivation (4/5) Better sleep, better performance, more small victories. 🚀
 *Plan*
 
  - Draft for the review's *What I Learned* section. (120-150m)
-   - List 15-20 elements (technical, meta work, meta life).
-   - Choose simple outline with 5-7 elements.
-   - Design supporting visual material for those 5-7 elements.
-   - Prepare first slide in Keynote.
+   - List 15-20 elements (technical, meta work, meta life). *--> 60m*
+   - Choose simple outline with 5-7 elements. *--> 40m*
+   - Design supporting visual material for those 5-7 elements. *--> 85m*
+   - Prepare first slide in Keynote. *--> Print instead... 45m*
  - New attempt at the algorithm for changing lists,
-   branch `dev/view-list-updates`. (45-75m)
+   branch `dev/view-list-updates`. (45-75m) *--> 100m (still not done)*
+ - *Read on Github Pages for the review (40m)*
  - Prototype for view (model) events. (45-75m)
  - Continue work on ListItemViewModel. Strategy TBD. (150-200m)
    - Update design system with state transition buttons.
    - Adapt event system.
    - Finish integration with ListItemView.
 
-Estimated time: 360-500m (~6-8.5h)
+Estimated time: 360-500m (~6-8.5h) *--> 6h 10m*
 
 *Review*
 
 To come at the end of the day...
 
-Productivity (-/5) ... Total: -h 📉📈
+Productivity (3/5) Good progress on review and nice try for the algorithm; not touching all plan items though. Total: 6.25h 📈
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+Motivation (3/5) Still no solution for list updates. 😕 Good simple review pages. 😊
 
 
 [Back to top ↑](#)
