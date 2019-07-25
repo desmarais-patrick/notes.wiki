@@ -119,7 +119,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 14       |       | 22  | Design system 📐 | [Link](#july-twenty-second) |
 |          |       | 23  | Design system 📐 | [Link](#july-twenty-third) |
 |          |       | 24  | Design system 📐 | [Link](#july-twenty-fourth) |
-|          |       | 25  | | |
+|          |       | 25  | Design system 📐 | [Link](#july-twenty-fifth) |
 |          |       | 26  | | |
 | -        |       |     |       |      |
 | -        |       |     |       |      |
@@ -1892,6 +1892,61 @@ To come at the end of the day...
 Productivity (3/5) Good progress on review and nice try for the algorithm; not touching all plan items though. Total: 6.25h 📈
 
 Motivation (3/5) Still no solution for list updates. 😕 Good simple review pages. 😊
+
+
+[Back to top ↑](#)
+
+
+### July Twenty-Fifth
+
+🗒 **Thursday, July 25th, 2019** Design system 📐
+
+I started early this morning on the blackboard.
+I tried laying out the list problem and assign responsibilities to classes.
+I wish to try my sixth attempt at solving this puzzle today. 😃
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/blackboard-list-update-problem-solving.jpg" title="Picture of blackboard, solving list updates problem" width="720">
+
+*Plan*
+
+ - [x] Study Github on Github Learning Lab *30m*
+ - [ ] New attempt at the algorithm for changing lists. (60-90m)
+   - [x] Brainstorm about problem definition *30m*
+   - [...] Clean up `ListItemView` and `ListItemViewModel`. *30m*
+   - [ ] Clean up `ListView` and `ListViewModel`.
+   - [ ] Clean up utilities.
+ - [ ] Prototype #1 for view (model) events. (75-90m)
+   - [x] Establish strategy for prototype. *30m*
+   - [ ] Create a new branch
+   - [ ] Event class (reuse model one?)
+   - [ ] Add an `EditNote` event.
+   - [ ] Add a `DeleteNote` event.
+ - [ ] Prototype #2 for view (model) events. (75-90m)
+   - [x] Establish strategy for prototype. *15m*
+   - [ ] Create a new branch
+   - [ ] EventPropagation class.
+   - [ ] Replace event system with EventPropagation instances.
+     - [ ] Test with an `EditNote` event.
+     - [ ] Test with a `DeleteNote` event.
+ - [ ] Reflection on best approach for view (model) events. (30m)
+ - Improve design system. (150-200m)
+   - Update design system with state transition buttons for list items.
+
+Schedule:
+
+ - **AM**: Algorithm
+ - **PM**: Events
+ - **Tomorrow** (or Monday): Design system improvement
+
+Estimated time: 4h
+
+*Review*
+
+To come at the end of the day...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 
 [Back to top ↑](#)
