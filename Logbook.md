@@ -1909,20 +1909,22 @@ I wish to try my sixth attempt at solving this puzzle today. 😃
 
 *Plan*
 
- - [x] Study Github on Github Learning Lab *30m*
+ - [✓] Study Github on Github Learning Lab *30m*
  - [ ] New attempt at the algorithm for changing lists. (60-90m)
-   - [x] Brainstorm about problem definition *30m*
-   - [...] Clean up `ListItemView` and `ListItemViewModel`. *30m*
-   - [ ] Clean up `ListView` and `ListViewModel`.
-   - [ ] Clean up utilities.
+   - [✓] Brainstorm about problem definition *30m*
+   - [✓] Clean up `ListItemView` and `ListItemViewModel`. *60m*
+   - [✓] Clean up `ListView` and `ListViewModel`. *75m*
+   - [x] Clean up utilities.
  - [ ] Prototype #1 for view (model) events. (75-90m)
-   - [x] Establish strategy for prototype. *30m*
-   - [ ] Create a new branch
-   - [ ] Event class (reuse model one?)
-   - [ ] Add an `EditNote` event.
-   - [ ] Add a `DeleteNote` event.
+   - [✓] Establish strategy for prototype. *30m*
+   - [✓] Create a new branch
+   - [✓] Event class (reuse model one?) *30m*
+   - [x] Add an `EditNote` event.
+   - [x] Add a `DeleteNote` event.
+   - [✓] Adapt views to use this system. *180m*
+   - [✓] Test with design system page (with debugging). *45m*
  - [ ] Prototype #2 for view (model) events. (75-90m)
-   - [x] Establish strategy for prototype. *15m*
+   - [✓] Establish strategy for prototype. *15m*
    - [ ] Create a new branch
    - [ ] EventPropagation class.
    - [ ] Replace event system with EventPropagation instances.
@@ -1942,11 +1944,27 @@ Estimated time: 4h
 
 *Review*
 
-To come at the end of the day...
+It was a big afternoon, no break. 😕
+I should have stopped for a break at least.
+I just wanted to finish, now I pushed too far. 😕
 
-Productivity (-/5) ... Total: -h 📉📈
+Unfortunately, today's work doesn't show in the points.
+The list integration is taking much longer than expected.
+The algorithm to have these nice animations wasn't obvious.
+I made a new attempt today; it looks sound in implementation.
+I'm not super proud of the cleanliness in the code:
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+ - Two (private) arrays that could desynchronize.
+ - A lot of code and not so clear set operations.
+
+This is the solution I got for now.
+I still need to implement the logic for the `ListView`.
+Then, I can test with the design system and see how if it works as expected.
+It should be fun to see it running. 😃 I hope it'll run. 😊
+
+Productivity (4/5) Good number of hours; not enough breaks though. Didn't complete many items in planning and still missing a check for the list. Total: 8.25h 📈
+
+Motivation (4/5) Hope to see the effort of this week be fruitful for next week. Displaying a working list would be cool! 😁
 
 
 [Back to top ↑](#)
