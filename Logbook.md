@@ -1925,11 +1925,11 @@ I wish to try my sixth attempt at solving this puzzle today. 😃
    - [✓] Test with design system page (with debugging). *45m*
  - [ ] Prototype #2 for view (model) events. (75-90m)
    - [✓] Establish strategy for prototype. *15m*
-   - [ ] Create a new branch
-   - [ ] EventPropagation class.
-   - [ ] Replace event system with EventPropagation instances.
-     - [ ] Test with an `EditNote` event.
-     - [ ] Test with a `DeleteNote` event.
+   - [x] Create a new branch
+   - [✓] EventPropagation class.
+   - [✓] Replace event system with EventPropagation instances.
+     - [✓] Test with an `EditNote` event.
+     - [✓] Test with a `DeleteNote` event.
  - [ ] Reflection on best approach for view (model) events. (30m)
  - Improve design system. (150-200m)
    - Update design system with state transition buttons for list items.
@@ -1966,5 +1966,25 @@ Productivity (4/5) Good number of hours; not enough breaks though. Didn't comple
 
 Motivation (4/5) Hope to see the effort of this week be fruitful for next week. Displaying a working list would be cool! 😁
 
+*Further considerations*
+
+I added many todos today, but there is one that is missing and more global:
+
+ - Consider adding an event check to abstract the logic with 
+   `setTimeout` calls.
+   This might be difficult to test or not.
+   Benefits:
+   
+   - Less (and more readable) code in view models
+   - Possibly centralized pausing for app events, restart when event occurs with model.
+
+```
+var eventCheck = eventCheckBuilder.create(eventName, intervalInMillis,callback);
+eventCheck.start();
+eventCheck.stop();
+eventCheck.setAlwaysFastForward(true);
+```
+
+ - Review with other frameworks what they do to notify views when something is triggered by another view. (Wondering if I should store some view-related information in the model... 🤔 doesn't seem logical, but so much easier.)
 
 [Back to top ↑](#)
