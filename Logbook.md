@@ -120,9 +120,16 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 23  | Design system 📐 | [Link](#july-twenty-third) |
 |          |       | 24  | Design system 📐 | [Link](#july-twenty-fourth) |
 |          |       | 25  | Design system 📐 | [Link](#july-twenty-fifth) |
-|          |       | 26  | | |
+|          |       | 26  | OFF | |
 | -        |       |     |       |      |
-| -        |       |     |       |      |
+| -        |       | 28  | Design system 📐 | [Link](#july-twenty-eighth) |
+| 15       |       | 29  | | |
+|          |       | 30  | | |
+|          |       | 31  | | |
+|          |       | 1   | | |
+|          |       | 2   | | |
+| -        |       |     | | |
+| -        |       |     | | |
 
 
 [Back to top ↑](#)
@@ -1986,5 +1993,28 @@ eventCheck.setAlwaysFastForward(true);
 ```
 
  - Review with other frameworks what they do to notify views when something is triggered by another view. (Wondering if I should store some view-related information in the model... 🤔 doesn't seem logical, but so much easier.)
+
+[Back to top ↑](#)
+
+
+### July Twenty-Eighth
+
+🗒 **Sunday, July 28th, 2019** Design system 📐
+
+I stitched together the paper prototypes in order to easily present in person.
+Many components were difficult to grasp when going through scenarios.
+Although it was flexible enough to test out many different configurations,
+I highlighted a simple version to make it easier to understand.
+I realized the issue when presenting to my friend and family.
+I hope the next presentation will be smoother. 😁
+
+I continued with the design system.
+The design for the list has been added to a new section in the design system.
+A few items have been fixed to allow for integrating script code.
+Work will continue tomorrow. 😀
+
+Productivity (4/5) Small afternoon. Total: 2.5h 📉
+
+Motivation (4/5) It's nice to be able to put a component now. It took only an hour to show the skeleton. I have good foundations! 😊
 
 [Back to top ↑](#)
