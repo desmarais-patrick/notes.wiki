@@ -123,7 +123,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 26  | OFF | |
 | -        |       |     |       |      |
 | -        |       | 28  | Design system 📐 | [Link](#july-twenty-eighth) |
-| 15       |       | 29  | | |
+| 15       |       | 29  | Design system 📐 | [Link](#july-twenty-ninth) |
 |          |       | 30  | | |
 |          |       | 31  | | |
 |          |       | 1   | | |
@@ -2016,5 +2016,70 @@ Work will continue tomorrow. 😀
 Productivity (4/5) Small afternoon. Total: 2.5h 📉
 
 Motivation (4/5) It's nice to be able to put a component now. It took only an hour to show the skeleton. I have good foundations! 😊
+
+[Back to top ↑](#)
+
+
+### July Twenty-Ninth
+
+🗒 **Monday, July 29th, 2019** Design system 📐
+
+#### Plan
+
+ - [✓] Plan *25m*
+ - [✓] Implement `NoteListView` and adapt `NoteListViewModel`.
+   - [✓] Create HTML nodes. (15-30m) *65m*
+   - [✓] Logic for updating items. (30-180m) *130m*
+   - [x] Adapt CSS based on empty or not. (10-30m) *35m*
+   - [✓] Remove HTML nodes and subscriptions to view model. (10-20m) *25m*
+   - [✓] Create sub-view for loading more items. (90-240m) *45m*
+     - [✓] HTML nodes
+     - [✓] View Model
+     - [x] Loading fade
+     - [✓] Error notice
+     - [x] Offline notice
+   - [✓] Test for:
+     - [✓] Add one item (20-30m) *5m*
+     - [✓] Remove one item (5-15m) *5m*
+     - [✓] Update many items (15-45m) *5m*
+     - [x] Add ten items (15-30m)
+   - [✓] Review current design and add improvement notes
+         (without working on improvements) (15-30m) *15m*
+
+Schedule:
+
+ - **AM**: Plan & `NoteListView`
+ - **PM**: `LoadMoreNotesView` & review
+
+Estimated time: 4-13h
+
+*Actual time: 6h*
+
+#### Review
+
+Wow! I set out to work on the `ListView` and it worked! 😃
+I didn't complete many elements, but I stuck to the plan. 😃
+
+<img src="/desmarais-patrick/notes/blob/master/exports/logs/screenshot-web-client-design-system-05-list.png" title="Screenshot of the Web client with list component" width="720">
+
+I wish I could polish the design system page a bit more.
+The buttons for triggering the states seem out of place.
+The separation between sections and components could also be improved. 😊
+
+I skipped many animations, and left a new branch for smooth animations. 😕
+Most of the work is there to render those animations;
+however, scheduling them is the difficulty now.
+The model and the initialization compete for showing an empty list and 
+the first few elements.
+I'll check how to schedule the rendering appropriately. 🤔
+
+Tomorrow, I will set out to make the footer component.
+Maybe I will start the app, putting all components together. 🚀
+I could try a deployment and update README, hoping for not much surprises. 😮 
+
+
+Productivity (5/5) Completed most of logic for list. Total: 6h 📈
+
+Motivation (4/5) While not as polished as hoped, really good effort today! 🚀
 
 [Back to top ↑](#)
