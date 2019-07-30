@@ -124,7 +124,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       |     |       |      |
 | -        |       | 28  | Design system 📐 | [Link](#july-twenty-eighth) |
 | 15       |       | 29  | Design system 📐 | [Link](#july-twenty-ninth) |
-|          |       | 30  | | |
+|          |       | 30  | Finishing design system 📐? | [Link](#july-thirtieth) |
 |          |       | 31  | | |
 |          |       | 1   | | |
 |          |       | 2   | | |
@@ -2081,5 +2081,57 @@ I could try a deployment and update README, hoping for not much surprises. 😮
 Productivity (5/5) Completed most of logic for list. Total: 6h 📈
 
 Motivation (4/5) While not as polished as hoped, really good effort today! 🚀
+
+[Back to top ↑](#)
+
+### July Thirtieth
+
+🗒 **Tuesday, July 30th, 2019** Finishing design system 📐?
+
+#### Plan
+
+ - [✓] Plan *30m*
+ - [ ] Footer component
+   - [ ] Design research *40m*
+   - [ ] Re-design *10m*
+   - [ ] HTML and CSS (20-45m)
+   - [ ] Back-to-top component (15-60m)
+   - [ ] Integrate component in HTML and JavaScript (15-30m)
+ - [ ] User interface
+   - [ ] HTML, CSS and JS links (20-45m)
+   - [ ] Tests: (10-30m)
+     - [ ] Initialization to empty
+     - [ ] Working offline
+   - [ ] Warn before closing unsaved work (20-45m)
+   - [ ] Debugging (0-120m)
+ - [ ] API server
+   - [ ] Assess what's left (15-20m)
+   - [ ] Prepare demo/test/dev/prod branches and tag versions to deploy (20-45m)
+   - [ ] Design for returning identifiers upon creating notes with Firebase (10-30m)
+   - [ ] Design for demo server and demo notice on front-end (10-30m)
+ - [ ] Review
+   - [ ] General review (15m)
+   - [ ] Review story points and time spent on design system (15m)
+ 
+ Extra:
+
+ - [✓] Project review page design. *10m*
+
+Schedule:
+
+ - **AM**: Plan & footer component
+ - **PM**: User interface & API server & review
+
+Estimated time: 4-10h (API server could be too much 😊)
+
+Actual time: ...
+
+#### Review
+
+...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 [Back to top ↑](#)
