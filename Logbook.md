@@ -1308,7 +1308,7 @@ Motivation (5/5) Productivity was good, result good too. 😀
 
 ### July Tenth
 
-🗒 **Tuesday, July 10th, 2019** Design system 📐
+🗒 **Wednesday, July 10th, 2019** Design system 📐
 
 Again following on the work of previous days was nice.
 I added two new sections and started a third one for the design system:
@@ -2091,19 +2091,19 @@ Motivation (4/5) While not as polished as hoped, really good effort today! 🚀
 #### Plan
 
  - [✓] Plan *30m*
- - [ ] Footer component
-   - [ ] Design research *40m*
-   - [ ] Re-design *10m*
-   - [ ] HTML and CSS (20-45m)
-   - [ ] Back-to-top component (15-60m)
-   - [ ] Integrate component in HTML and JavaScript (15-30m)
+ - [✓] Footer component
+   - [✓] Design research *40m*
+   - [✓] Re-design *10m*
+   - [✓] HTML and CSS (20-45m) *90m (+ design system improvements 😊)*
+   - [✓] Back-to-top component (15-60m) *35m*
+   - [✓] Integrate component in HTML and JavaScript (15-30m) *0m*
  - [ ] User interface
-   - [ ] HTML, CSS and JS links (20-45m)
-   - [ ] Tests: (10-30m)
-     - [ ] Initialization to empty
-     - [ ] Working offline
+   - [✓] HTML, CSS and JS links (20-45m) *30m*
+   - [✓] Tests: (10-30m) *10m*
+     - [✓] Initialization to empty
+     - [✓] Working offline
    - [ ] Warn before closing unsaved work (20-45m)
-   - [ ] Debugging (0-120m)
+   - [ ] Debugging (0-120m) *15m*
  - [ ] API server
    - [ ] Assess what's left (15-20m)
    - [ ] Prepare demo/test/dev/prod branches and tag versions to deploy (20-45m)
@@ -2116,6 +2116,11 @@ Motivation (4/5) While not as polished as hoped, really good effort today! 🚀
  Extra:
 
  - [✓] Project review page design. *10m*
+ - [✓] Deploy front-end files.
+   - [✓] Update `README.md` *15m*
+   - [✓] Update `deploy.sh` *15m*
+   - [✓] Upload files on server.
+   - [✓] Test upload *20m (failed)*
 
 Schedule:
 
@@ -2124,14 +2129,43 @@ Schedule:
 
 Estimated time: 4-10h (API server could be too much 😊)
 
-Actual time: ...
+Actual time: 5h 15m
 
 #### Review
 
-...
+Design system is almost complete.
+To accomplish an estimate of 76 points
+(which is the sum of overall size of each element breakdown as tasks),
+it took 98 hours.
+This pace (or velocity) is equivalent to 1.3 hours per point.
+Hence, if I'd use the scale for building this type of design system, 
+for a future feature, then I'd be able to evaluate the approximate time 
+to completion based on that pace. 🤔
+It's interesting analysis! 🤓
 
-Productivity (-/5) ... Total: -h 📉📈
+A few elements in the user interface that could be improved or is missing:
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+ - Animation when adding new note onto the list.
+ - Less animation on small devices with small screen
+   (ex. no need to animate list on adding new note since not displayed).
+ - Warning when about to close window and unsaved work.
+ - Note status displayed on list item with icon.
+ - Application status displayed (and model reviewed) to know when work in progress.
+ - Review TODOs (count is 37 today) in code for improvements.
+
+There are many elements to improve. I see so many. 😊
+I'm a bit nervous to show this to friends and family. 😕
+I saw reactions from design friends when showed work by engineering students:
+
+> Is this only what you've done in all this time?
+
+They compare to those awesome apps out there; the work of those great teams.
+I wish to write an article about my process, but I am not sure I'm ready for 
+the critic.
+This will be good for the ego and for self-improvement. 😊
+
+Productivity (4/5) Completed design system and user interface! Total: 5h 📉
+
+Motivation (5/5) User interface is neat! 😛🚀 I see what makes my teeth grind. 😅
 
 [Back to top ↑](#)
