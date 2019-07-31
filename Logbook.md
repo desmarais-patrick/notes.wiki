@@ -125,7 +125,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       | 28  | Design system 📐 | [Link](#july-twenty-eighth) |
 | 15       |       | 29  | Design system 📐 | [Link](#july-twenty-ninth) |
 |          |       | 30  | Finishing design system 📐? | [Link](#july-thirtieth) |
-|          |       | 31  | | |
+|          |       | 31  | Deploying user interface | [Link](#july-thirty-first) |
 |          |       | 1   | | |
 |          |       | 2   | | |
 | -        |       |     | | |
@@ -2169,3 +2169,58 @@ Productivity (4/5) Completed design system and user interface! Total: 5h 📉
 Motivation (5/5) User interface is neat! 😛🚀 I see what makes my teeth grind. 😅
 
 [Back to top ↑](#)
+
+
+### July Thirty-First
+
+🗒 **Wednesday, July 31st, 2019** Deploying user interface
+
+#### Review
+
+Yesterday, I couldn't test the user interface on the server.
+I had the `index.html` page without styles or scripts.
+Network panel in Chrome DevTools showed 404 errors following a 307 response.
+307 response means it has been moved temporarily.
+I tried switching them to the default bucket, but then I was blocking the API.
+😕
+
+Hence, I started enumerating different options after some research:
+
+ 1. Buy a domain and serve a static website.
+    Add CORS options in API server.
+    (Low cost--1 to 15$, low work--30m to 2 days)
+ 2. Build a Web server and use API server as a micro-service.
+    No CORS options since all under the same domain,
+    ex. notes-238418.appspot.com.
+    Perfect for deploying different environments.
+    (Lowest cost--0$, medium work--1 to 5 days)
+ 3. Host everything on a home computer.
+    (Highest cost--3 to 85$, highest work--3 to 14 days)
+ 4. Find another hosting option than Google Cloud.
+    (Uncertain cost--0 to 20$, uncertain work--1 to 10 days)
+
+Given the appeal of option #2 about no CORS options, I started working 
+on a web server, see [desmarais-patrick/notes-web-server](https://github.com/desmarais-patrick/notes-web-server) on Github.
+
+However, as I finished layout at the end of the day, I realized 
+the original estimate was low. It's closer to 5 days of work.
+Many elements are uncertain:
+
+ - How fast will I reach maximum free quota of 50'000 requests by hour?
+   (120 files + 10 API calls) = 130 requests per visit.
+   384 free visits, and then 0.06$ per 768 visits.
+ - Cost of an extra App Engine microservice for the API isn't clear.
+ - How will performance for piping resources be on Node.js server?
+
+Actually, listing down the uncertainties, it's not that bad.
+4 days of work could be saved in exchange for a 15$ tests (option #1)...
+Worth it? 🤔
+
+I'll let it go for today, and take a decision tomorrow.
+
+Productivity (3/5) Wrestling with deployment options. Total: 3h 📉
+
+Motivation (4/5) Torn between options; I wanted to release sooner. 😅
+
+[Back to top ↑](#)
+
