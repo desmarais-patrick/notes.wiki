@@ -126,7 +126,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 15       |       | 29  | Design system 📐 | [Link](#july-twenty-ninth) |
 |          |       | 30  | Finishing design system 📐? | [Link](#july-thirtieth) |
 |          |       | 31  | Deploying user interface | [Link](#july-thirty-first) |
-|          |       | 1   | | |
+|          | August | 1   | Deployment continues | [Link](#august-first) |
 |          |       | 2   | | |
 | -        |       |     | | |
 | -        |       |     | | |
@@ -2221,6 +2221,73 @@ I'll let it go for today, and take a decision tomorrow.
 Productivity (3/5) Wrestling with deployment options. Total: 3h 📉
 
 Motivation (4/5) Torn between options; I wanted to release sooner. 😅
+
+[Back to top ↑](#)
+
+
+### August First
+
+🗒 **Thursday, August 1st, 2019** Deployment continues
+
+#### Plan
+
+ - [✓︎] Plan *40m*
+ - [✓︎] Deployment solutions
+   - [✓︎] Research domain names *125m*
+   - [✓︎] Buy domain name and test *20m*
+   - [✓︎] Document experiments with domain names *20m*
+ - [ ] API server
+   - [ ] Return identifiers on create (30-120m)
+     - [✓︎] Read article *5m*
+     - [✓︎] Launch development server with fresh emulator *5m*
+     - [✓︎] Write draft script *50m*
+     - [✓︎] Test with draft script on emulator *75m*
+     - [ ] Test with draft script on remote
+     - [ ] Adapt logic in code
+     - [ ] Test with emulator
+     - [ ] Test with API in production and Postman
+     - [ ] Test with web application
+     - [ ] Merge branch to master
+     - [ ] Bump version and add release tag
+     - [ ] Deploy to Google Cloud
+   - [ ] Add configurations
+     - [ ] List 3 minimal configurations (5-10m)
+     - [ ] Review configuration logic (15-20m)
+     - [ ] Adapt structure and logic (10-90m)
+     - [ ] Test 3 configurations (30m)
+     - [ ] Document in README how to use them. (5-30m)
+     - [ ] Try and adapt remote deployment configuration. (5-60m)
+ - [ ] Extra
+   - [ ] Read Google Cloud articles
+ - [ ] Review (20m)
+
+Schedule:
+
+ - **AM**: Deployment solutions
+ - **PM**: API server
+
+Estimated time: 5-10h
+
+Actual time: 5.75h
+
+#### Review
+
+Dividing the strategy for deploying the front-end application...
+I didn't find an obvious solution, but I documented a few options based on
+my current knowledge of Web security and Google Cloud solutions.
+The first strategy will be implemented and tested in the next few days.
+
+Investigating how to return identifiers after creating a note with Datastore...
+I started working on a test file to learn how to use the API more in depth.
+This idea was taken from the book Clean Code.
+This test file can be used later when updating a library to see if the 
+expected behaviour from (and assumptions about) the library are still good.
+
+Volunteering this weekend, let's see if I can squeeze some work...
+
+Productivity (3/5) Good work, not as obvious as I expected. Total: 5.75h 📈
+
+Motivation (4/5) Designing strategies and applying knowledge and skills 🚀
 
 [Back to top ↑](#)
 
