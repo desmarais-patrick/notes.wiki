@@ -132,7 +132,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       | 4   | | |
 | 16       |       | 5   | API Server | [Link](#august-fifth) |
 |          |       | 6   | Integration and bug fixes | [Link](#august-sixth) |
-|          |       | 7   | Preview version | [Link](#august-seventh) |
+|          |       | 7   | API Server (Bad Refactor) | [Link](#august-seventh) |
 |          |       | 8   | | |
 |          |       | 9   | | |
 | -        |       | 10  | | |
@@ -2407,7 +2407,7 @@ Motivation (4/5) 🚀
 
 ### August Seventh
 
-🗒 **Wednesday, August 7th, 2019** Preview version
+🗒 **Wednesday, August 7th, 2019** API Server (Bad Refactor)
 
 #### Plan
 
@@ -2415,6 +2415,11 @@ Motivation (4/5) 🚀
  - [-] Plan *30m*
  - [ ] Add `user` field to notes
    - [ ] Changes to model, request, router and controller in API server
+     - [-] Model *15m*
+     - [ ] Request *210m (in progress)*
+     - [ ] Router
+     - [ ] Controller
+     - [ ] Datastore
    - [ ] Changes to model and request in user interface
    - [ ] Add user identification string generation in user interface
    - [ ] Save user identification using local storage
@@ -2436,7 +2441,7 @@ Motivation (4/5) 🚀
    - [ ] Release new versions
  - [ ] Prepare presentation to friends...
  - [ ] Start writing project article...
- - [ ] Review (10-20m)
+ - [-] Review *15m*
 
 Schedule:
 
@@ -2448,14 +2453,31 @@ Maybe I can start the changes in the user interface today.
 
 Estimated time: 4h
 
-Actual time: ...
+Actual time: 5h
 
 #### Review
 
-...
+While adding the new field `user`, I realize many points of improvement.
+Unfortunately, I didn't want to copy the same logic across all routes.
+Hence, the change for the request is much bigger than expected.
+Copying the same logic could have been a good first iteration actually.
+Then, we could have noticed the points of improvement.
+These points could have been evaluated in releasing the app or not.
+Now, I've opened a big task with too much refactoring in progress.
+Sure, the architecture is cleaner,
+but it's about re-doing a lot of stuff that was already working. 😕
 
-Productivity (-/5) ... Total: -h 📉📈
+I'm tempted to see the quick-and-dirty way of adding `user`.
+And then I can compare with the work started on this new branch.
+Let's see for tomorrow.
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+Time spent on project continues to grow.
+The objective is to reach 8-10 hours to reach full production.
+
+Productivity (3/5) Not as many hours but progressing;
+today's code is not usable.
+Total: 5h 📈
+
+Motivation (3/5) Big bites, wrong bites... 😬😕
 
 [Back to top ↑](#)
