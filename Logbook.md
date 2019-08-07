@@ -127,9 +127,16 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 30  | Finishing design system 📐? | [Link](#july-thirtieth) |
 |          |       | 31  | Deploying user interface | [Link](#july-thirty-first) |
 |          | August | 1   | Deployment continues | [Link](#august-first) |
-|          |       | 2   | | |
-| -        |       |     | | |
-| -        |       |     | | |
+|          |       | 2   | API Server | [Link](#august-second) |
+| -        |       | 3   | API Server | [Link](#august-third) |
+| -        |       | 4   | | |
+| 16       |       | 5   | API Server | [Link](#august-fifth) |
+|          |       | 6   | Integration and bug fixes | [Link](#august-sixth) |
+|          |       | 7   | Preview version | [Link](#august-seventh) |
+|          |       | 8   | | |
+|          |       | 9   | | |
+| -        |       | 10  | | |
+| -        |       | 11  | | |
 
 
 [Back to top ↑](#)
@@ -2291,3 +2298,164 @@ Motivation (4/5) Designing strategies and applying knowledge and skills 🚀
 
 [Back to top ↑](#)
 
+
+### August Second
+
+🗒 **Friday, August 2nd, 2019** API server
+
+I continued working on the test file for Datastore,
+just before my volunteering shift.
+
+Productivity (1/5) Total: 1h 📉
+
+Motivation (4/5) 🚀
+
+[Back to top ↑](#)
+
+
+### August Third
+
+🗒 **Saturday, August 3rd, 2019** API server
+
+I learned how identifiers work on Google Cloud Datastore.
+A difference between numeric identifier and string names...it wasn't obvious.
+I wonder why this difference, at least on the Node.js API.
+
+I applied this knowledge in the API to return the identifier upon creation.
+
+Productivity (1/5) Total: 2h 📉
+
+Motivation (4/5) 🚀
+
+[Back to top ↑](#)
+
+
+### August Fifth
+
+🗒 **Monday, August 5th, 2019** API server
+
+Tasks:
+
+ - [-] Configurations for development and production environments.
+ - [ ] Demo-production environment modifications (users and keys).
+ - [ ] Document this weekend's ideas from papers for improving API server.
+ - [ ] Gather outline ideas for writing article.
+
+*Review*
+
+I designed and added the code for configurations.
+I have two environments, later we could adapt for three.
+
+ - Development (local)
+ - Production
+
+The one that we could add is development in remote mode, 
+where the interface and server are not necessarily on the same machine.
+
+As I successfully configured the Cross-Origin Request Security options,
+the interface successfully communicated with the server.
+It was time to test the remote operations.
+
+A few items were fixed:
+
+ - Update didn't encode information properly  :s
+ - Editing a note didn't scroll page back to editor  :s
+ - Selecting an item in the list required two clicks  :s
+
+More items to fix tomorrow.
+
+Productivity (1/5) Total: 3h 📈
+
+Motivation (4/5) 🚀
+
+[Back to top ↑](#)
+
+
+### August Sixth
+
+🗒 **Tuesday, August 6th, 2019** Integration and bug fixes
+
+Tasks:
+
+ - [-] Configurations for development and production environments.
+ - [ ] Demo-production environment modifications (users and keys).
+ - [ ] Document this weekend's ideas from papers for improving API server.
+ - [ ] Gather outline ideas for writing article.
+
+#### Review
+
+Bugs have been fixed in the user interface.
+Button for loading more notes was always displayed.
+Now, it is only displayed when more notes are available.
+The availability is detected based on the result from the last request.
+The logic for synchronization is still missing though.
+
+Work started for keeping notes in the browser, not shared with everyone.
+The idea for this preview version of the app uses a concept of user.
+User identification will be generated in the browser.
+Hence, every request will be bound to this generated user.
+This will allow for users to keep their notes private.
+It will also allow them to keep notes over multiple sessions.
+Those sessions will need to be in the same browser.
+
+Productivity (1/5) Total: 4h 📈
+
+Motivation (4/5) 🚀
+
+[Back to top ↑](#)
+
+
+### August Seventh
+
+🗒 **Wednesday, August 7th, 2019** Preview version
+
+#### Plan
+
+ - [-] Update log entries *30m*
+ - [-] Plan *30m*
+ - [ ] Add `user` field to notes
+   - [ ] Changes to model, request, router and controller in API server
+   - [ ] Changes to model and request in user interface
+   - [ ] Add user identification string generation in user interface
+   - [ ] Save user identification using local storage
+   - [ ] Add notice for this version in the header and footer.
+   - [ ] Test locally
+ - [ ] Deploy version 0.1.0
+   - [ ] Add version in API server.
+   - [ ] Add version in user interface.
+   - [ ] Clean up Google Cloud Console configurations.
+   - [ ] Deploy versions.
+   - [ ] Test remotely
+   - [ ] Any bug fixes
+ - [ ] Development tests
+   - [ ] Write down a few use cases
+     - [ ] Include variants on platform and devices.
+   - [ ] Execute tests
+   - [ ] Bug fixes
+   - [ ] Bump versions
+   - [ ] Release new versions
+ - [ ] Prepare presentation to friends...
+ - [ ] Start writing project article...
+ - [ ] Review (10-20m)
+
+Schedule:
+
+ - **AM**: Plan
+ - **PM**: API server modifications
+
+The API server modifications will probably take between 1 to 3 hours.
+Maybe I can start the changes in the user interface today.
+
+Estimated time: 4h
+
+Actual time: ...
+
+#### Review
+
+...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+
+[Back to top ↑](#)
