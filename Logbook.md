@@ -2491,23 +2491,23 @@ Motivation (3/5) Big bites, wrong bites... 😬😕
 
  - [-] Plan *15m*
  - [ ] Add `user` field to notes
-   - [ ] Changes to API server
-     - [-] Model *0m (from yesterday)*
-     - [ ] Router (10-30m)
-     - [ ] Controller (10m)
-     - [ ] Datastore (10m)
+   - [ ] Changes to API server *90m*
+     - [-] Model (already done)
+     - [-] Router (10-30m)
+     - [-] Controller (10m)
+     - [-] Datastore (10m)
    - [ ] Changes to user interface
-     - [ ] User identification generation (15m)
-     - [ ] Persistence with local storage (15m)
+     - [-] User identification generation (15m) *30m*
+     - [-] Persistence with local storage (15m) *40m*
      - [ ] Model changes (10-60m)
-     - [ ] Request changes (10-60m)
+     - [ ] Request changes (10-60m) *45m (in progress)*
      - [ ] Version information (15-60m)
    - [ ] Test locally
      - [ ] Fix bug 1 (15m)
      - [ ] Fix bug 2 (15m)
      - [ ] Fix bug 3 (15m)
  - [ ] Document API ideas on paper (15-60m)
- - [ ] Review (20m)
+ - [-] Review (20m) *5m*
 
 Schedule:
 
@@ -2516,14 +2516,24 @@ Schedule:
 
 Estimated time: 3-6.5h
 
-Actual time: ...
+Actual time: 3.75h
 
 #### Review
 
-...
+I didn't put as many hours as I expected,
+but the progress was really good.
+I skipped a few unit tests and clean-ups which I am not proud of.
+These should be addressed once the `0.1.*` version is released.
+I tagged it as a pre-alpha version given how many features are missing.
 
-Productivity (-/5) ... Total: -h 📉📈
+This project is a closed loop which I am proud of.
+It's a full-stack application.
+It's also a full life-cycle, from design to release.
+Let me tell you there is a lot of work to make an application.
+This is true however that app is simple.
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+Productivity (3/5) Few hours, but good progress. Total: 3.75h 📉
+
+Motivation (4/5) 😀
 
 [Back to top ↑](#)
