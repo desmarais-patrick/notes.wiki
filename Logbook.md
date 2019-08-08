@@ -133,7 +133,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 16       |       | 5   | API Server | [Link](#august-fifth) |
 |          |       | 6   | Integration and bug fixes | [Link](#august-sixth) |
 |          |       | 7   | API Server (Bad Refactor) | [Link](#august-seventh) |
-|          |       | 8   | | |
+|          |       | 8   | API Server | [Link](#august-eighth) |
 |          |       | 9   | | |
 | -        |       | 10  | | |
 | -        |       | 11  | | |
@@ -2479,5 +2479,51 @@ today's code is not usable.
 Total: 5h 📈
 
 Motivation (3/5) Big bites, wrong bites... 😬😕
+
+[Back to top ↑](#)
+
+
+### August Eighth
+
+🗒 **Thursday, August 8th, 2019** API Server
+
+#### Plan
+
+ - [-] Plan *15m*
+ - [ ] Add `user` field to notes
+   - [ ] Changes to API server
+     - [-] Model *0m (from yesterday)*
+     - [ ] Router (10-30m)
+     - [ ] Controller (10m)
+     - [ ] Datastore (10m)
+   - [ ] Changes to user interface
+     - [ ] User identification generation (15m)
+     - [ ] Persistence with local storage (15m)
+     - [ ] Model changes (10-60m)
+     - [ ] Request changes (10-60m)
+     - [ ] Version information (15-60m)
+   - [ ] Test locally
+     - [ ] Fix bug 1 (15m)
+     - [ ] Fix bug 2 (15m)
+     - [ ] Fix bug 3 (15m)
+ - [ ] Document API ideas on paper (15-60m)
+ - [ ] Review (20m)
+
+Schedule:
+
+ - **AM**: Plan & API Server
+ - **PM**: User interface, test and document
+
+Estimated time: 3-6.5h
+
+Actual time: ...
+
+#### Review
+
+...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 [Back to top ↑](#)
