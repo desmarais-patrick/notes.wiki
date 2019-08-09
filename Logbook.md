@@ -134,7 +134,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 6   | Integration and bug fixes | [Link](#august-sixth) |
 |          |       | 7   | API Server (Bad Refactor) | [Link](#august-seventh) |
 |          |       | 8   | API Server | [Link](#august-eighth) |
-|          |       | 9   | | |
+|          |       | 9   | User-Based Notes and Release Info | [Link](#august-ninth) |
 | -        |       | 10  | | |
 | -        |       | 11  | | |
 
@@ -2535,5 +2535,53 @@ This is true however that app is simple.
 Productivity (3/5) Few hours, but good progress. Total: 3.75h 📉
 
 Motivation (4/5) 😀
+
+[Back to top ↑](#)
+
+
+### August Ninth
+
+🗒 **Friday, August 9th, 2019** User-Based Notes and Release Info
+
+#### Plan
+
+ - [✓︎︎︎︎] Add `user` field to notes *90m*
+ - [✓︎] (Extra) Review spacing in user interface *60m*
+ - [✓︎] Add version information to user interface *90m*
+ - [✓︎] Plan *-m*
+ - [ ] Deploy server and interface (20-45m)
+ - [ ] Submit code to Github (5-20m)
+ - [ ] Review outline, audience for project review (15-45m)
+ - [ ] Review (20m) *10m*
+
+Schedule:
+
+ - **AM**: `user` field
+ - **PM**: version information and project review
+
+Estimated time: 5-7h
+
+Actual time: ...
+
+#### Review
+
+`user` field has been added to the interface.
+The client-server interaction works correctly locally.
+
+I didn't start the day with a plan, but instead continued on yesterday.
+This is normally dangerous for breaks, though more free to do extra.
+Such extra task was fixing spaces between components on the interface.
+It's nice to take care of the interface.
+It's returning later with fresh eyes that bring those polish sessions.
+
+Creating the version information, I am trying to set expectations.
+I plan to explain the context in person.
+I expect that people might not understand what's special about this app.
+The experience is what is most valuable.
+Maybe this is my most important lesson.
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
 
 [Back to top ↑](#)
