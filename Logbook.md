@@ -2545,14 +2545,14 @@ Motivation (4/5) 😀
 
 #### Plan
 
- - [✓︎︎︎︎] Add `user` field to notes *90m*
- - [✓︎] (Extra) Review spacing in user interface *60m*
- - [✓︎] Add version information to user interface *90m*
- - [✓︎] Plan *-m*
+ - [-] Add `user` field to notes *90m*
+ - [-] (Extra) Review spacing in user interface *60m*
+ - [-] Add version information to user interface *90m*
+ - [-] Plan *15m*
  - [ ] Deploy server and interface (20-45m)
  - [ ] Submit code to Github (5-20m)
- - [ ] Review outline, audience for project review (15-45m)
- - [ ] Review (20m) *10m*
+ - [︎-] Review outline, audience for project review (15-45m) *30m*
+ - [-] Review (20m) *10m*
 
 Schedule:
 
@@ -2561,7 +2561,7 @@ Schedule:
 
 Estimated time: 5-7h
 
-Actual time: ...
+Actual time: 5h
 
 #### Review
 
@@ -2579,6 +2579,71 @@ I plan to explain the context in person.
 I expect that people might not understand what's special about this app.
 The experience is what is most valuable.
 Maybe this is my most important lesson.
+
+I tried defining the audience for the review:
+
+ - Me
+ - Friends (developers, designers, managers, animators, etc.)
+ - Family (entrepreneurs, health professionals, etc.)
+ - Next employer
+
+There are many topics I could cover.
+I will have to choose. 😊
+
+Productivity (3/5) Not following progression on hours. Total: 5h 📈
+
+Motivation (4/5) Almost ready to deploy, a bit tired. 😃
+
+[Back to top ↑](#)
+
+
+### August Eleventh
+
+🗒 **Sunday, August 11th, 2019** Deploy!
+
+#### Review
+
+Deployed version 0.1.1, but got 500 error on the query for notes.
+Need to research more!
+It's live.
+
+Productivity (1/5) Total: 1h 📉
+
+Motivation (4/5) Aargh, I wished I could have deployed to show my friends today.
+
+[Back to top ↑](#)
+
+
+### August Eleventh
+
+🗒 **Monday, August 12th, 2019** Deploy, take two!
+
+#### Plan
+
+ - [-] Fix 500 error and document error. *60m*
+ - [-] Plan (15m) *20m*
+ - [ ] Read on storytelling: Presentation Zen. (30m)
+ - [ ] Write draft outline #1. (15-30m)
+ - [ ] Research material for outline. (30-60m)
+ - [ ] Write draft #1. (60-120m)
+ - [ ] Complete Github Pages tutorial. (75-90m)
+ - [ ] Review (15m)
+
+Schedule:
+
+ - **AM**: Deploy
+ - **PM**: Project review
+
+Estimated time: 4-13h
+
+Actual time: ...
+
+
+#### Review
+
+Deployed version 0.1.2! 💪😃
+
+...
 
 Productivity (-/5) ... Total: -h 📉📈
 
