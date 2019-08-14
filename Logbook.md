@@ -136,7 +136,14 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 8   | API Server | [Link](#august-eighth) |
 |          |       | 9   | User-Based Notes and Release Info | [Link](#august-ninth) |
 | -        |       | 10  | | |
-| -        |       | 11  | | |
+| -        |       | 11  | Deploy! | [Link](#august-eleventh) |
+| 17       |       | 12  | Deploy, take two! | [Link](#august-twelfth) |
+|          |       | 13  | Review away from computer | [Link](#august-thirteenth) |
+|          |       | 14  |  |  |
+|          |       | 15  |  |  |
+|          |       | 16  |  |  |
+| -        |       | 17  |  |  |
+| -        |       | 18  |  |  |
 
 
 [Back to top ↑](#)
@@ -2614,7 +2621,7 @@ Motivation (4/5) Aargh, I wished I could have deployed to show my friends today.
 [Back to top ↑](#)
 
 
-### August Eleventh
+### August Twelfth
 
 🗒 **Monday, August 12th, 2019** Deploy, take two!
 
@@ -2622,10 +2629,10 @@ Motivation (4/5) Aargh, I wished I could have deployed to show my friends today.
 
  - [-] Fix 500 error and document error. *60m*
  - [-] Plan (15m) *20m*
- - [ ] Read on storytelling: Presentation Zen. (30m)
- - [ ] Write draft outline #1. (15-30m)
+ - [-] Read on storytelling: Presentation Zen. (30m) *120m*
+ - [-] Write draft outline #1. (15-30m) *30m*
  - [ ] Research material for outline. (30-60m)
- - [ ] Write draft #1. (60-120m)
+ - [-] Write draft #1. (60-120m) *45m*
  - [ ] Complete Github Pages tutorial. (75-90m)
  - [ ] Review (15m)
 
@@ -2636,17 +2643,78 @@ Schedule:
 
 Estimated time: 4-13h
 
-Actual time: ...
+Actual time: 4.5h
 
 
 #### Review
 
 Deployed version 0.1.2! 💪😃
+So the app is officially launched.
+I hope a hacker will not overflow the database. 😊
 
-...
+I found back the book: *Presentation Zen*.
+It's a novel approach to presenting that involves simplicity.
+I really liked watching the Google Authors video about this topic.
+Having bought the book, I never finished reading before presentation.
+This is the time!
 
-Productivity (-/5) ... Total: -h 📉📈
+I will use this book to construct my story.
+I want my project review to be well crafted.
+The first outline and the first draft are inspired from previous ideas.
+During the project, through the Wiki, I started writing down ideas.
+There are many subjects and the audience is varied.
+The common point seems being workers.
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+Productivity (4/5) Nice victory, new writing pace. Total: 4.5h 📈
+
+Motivation (4/5) Personal issues, but good motivation for writing. 😊
+
+[Back to top ↑](#)
+
+
+### August Thirteenth
+
+🗒 **Tuesday, August 13th, 2019** Review away from computer
+
+#### Plan
+
+ - [-] Continue reading *Presentation Zen* (4-6h) *270m*
+ - [-] Brainstorm topics for project review (1h) *45m*
+ - [-] Complete logs for last days *30m*
+
+#### Review
+
+This book is so interesting!
+I recorded a few paper notes on my readings today.
+I plan to organize those notes tomorrow.
+There is a proposed process for crafting a story.
+
+The book proposes the identification of a problem to solve.
+This makes the central theme for the presentation.
+The audience can then be engaged in its solution throughout presentation.
+The idea for today was:
+
+> Take the time to do, and complete (!), a personal project.
+
+Its supporting points would include:
+
+ - Preparation and forming a good, simple outline.
+ - Dealing with my own expectations and making hard choices in reality.
+ - Keep the motivation and show courage.
+
+Each of those points would touch upon analysis, design and coding.
+Much details will be left out.
+It's hard, but the book sold me on this idea.
+This keeps the audience from being overfed.
+
+I will then redirect to my Wiki for details, so I'll update it too.
+
+It's exciting to have such a mentor in storytelling.
+Reading this book seems like a good choice.
+Let's see about my first application of this author's concepts.
+
+Productivity (4/5) Nice reading. Total: 5.75h 📈
+
+Motivation (5/5) 🚀
 
 [Back to top ↑](#)
