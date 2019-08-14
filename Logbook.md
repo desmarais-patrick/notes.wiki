@@ -139,7 +139,7 @@ Future considerations are ideas emanating during development. They are also reco
 | -        |       | 11  | Deploy! | [Link](#august-eleventh) |
 | 17       |       | 12  | Deploy, take two! | [Link](#august-twelfth) |
 |          |       | 13  | Review away from computer | [Link](#august-thirteenth) |
-|          |       | 14  |  |  |
+|          |       | 14  | Project review | [Link](#august-fourteenth) |
 |          |       | 15  |  |  |
 |          |       | 16  |  |  |
 | -        |       | 17  |  |  |
@@ -2716,5 +2716,76 @@ Let's see about my first application of this author's concepts.
 Productivity (4/5) Nice reading. Total: 5.75h 📈
 
 Motivation (5/5) 🚀
+
+[Back to top ↑](#)
+
+
+### August Fourteenth
+
+🗒 **Wednesday, August 14th, 2019** Project review
+
+#### Plan
+
+ - [-] Plan day *20m*
+ - [ ] Github Pages
+   - [-] Github Flow on Github Learning Lab *30m*
+   - [-] Github Pages on Github Learning Lab *45m*
+   - [-] Setup Github Pages for notes repository *30m*
+   - [ ] Read Jekyll documentation for styling (20-30m)
+   - [ ] Create style à la Frank Chimero (30m) *30m*
+   - [ ] Review if Jekyll is a good choice or own static pages (15m)
+   - [ ] Copy written notes to document on software development (15m)
+ - [ ] Review *Presentation Zen* notes
+   - [ ] Copy 12 pages from paper to document (30-60m)
+   - [ ] Capture ideas (or tasks) written down while reading (10-15m)
+ - [ ] Review writing strategy
+   - [ ] Copy 20 pages from paper to document (60-120m)
+   - [-] Layout strategy and set date (10-15m) *30m*
+ - [-] Prepare graphic for about page. (30m) *45m*
+ - [ ] Review day (20m)
+
+Schedule:
+
+ - **AM**: Github Pages
+ - **PM**: Github Pages & writing strategy
+
+Estimated time: 5.5-7.5h
+
+Actual time: 4h
+
+#### Review
+
+I followed tutorials for building a site using Jekyll.
+Jekyll is the tool used by Github to drive Github Pages.
+This tool presents content such as portoflio and other static contents.
+Deployment is handled automatically; however, styling isn't obvious.
+The basic templates aren't in line with the design in mind.
+
+I would like to write an article in a clean format.
+I am inspired by Frank Chimero's design,
+especially the one described in his article *The Web's Grain*.
+
+Working with Jekyll saves a bit time, I think.
+The bundler is easier for managing the deployment steps.
+Let's see how it goes.
+
+I divided a strategy that will take the following steps:
+
+ - [-] Create graphic with app screenshots
+ - [ ] Build structure for about page
+ - [ ] Update links in about page to existing wiki pages
+ - [ ] Writing story about project
+ - [ ] Polish design documentation (thinking process)
+ - [ ] Polish code documentation (thinking process)
+ - [ ] Review general documentation, wiki
+ - [ ] Final review
+ - [ ] Clean up
+
+This is the final sprint! 😃
+At least for this version... 😉
+
+Productivity (3/5) Not as many hours as expected, good learning. Total: 4h 📉
+
+Motivation (4/5) 🚀
 
 [Back to top ↑](#)
