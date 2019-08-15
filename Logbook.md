@@ -140,7 +140,7 @@ Future considerations are ideas emanating during development. They are also reco
 | 17       |       | 12  | Deploy, take two! | [Link](#august-twelfth) |
 |          |       | 13  | Review away from computer | [Link](#august-thirteenth) |
 |          |       | 14  | Project review | [Link](#august-fourteenth) |
-|          |       | 15  |  |  |
+|          |       | 15  | Project review (cont'd) | [Link](#august-fifteenth)  |
 |          |       | 16  |  |  |
 | -        |       | 17  |  |  |
 | -        |       | 18  |  |  |
@@ -2789,3 +2789,48 @@ Productivity (3/5) Not as many hours as expected, good learning. Total: 4h 📉
 Motivation (4/5) 🚀
 
 [Back to top ↑](#)
+
+### August Fifteenth
+
+🗒 **Thursday, August 15th, 2019** Project Review (Cont'd)
+
+#### Plan
+
+ - [-] Plan day *45m*
+ - [ ] Finish setup for Jekyll and Github Pages (30-45m)
+ - [ ] Style and write ABOUT page (4-8h)
+   - [ ] Header component .. title, Github link
+   - [ ] Redirect component .. title, description, link
+   - [ ] Composite image component .. composite image (parallax?), link
+   - [ ] Footer component .. contact, copyright, Github link
+ - [ ] Brainstorm à la *Presentation Zen* (45-60m)
+ - [ ] Review day (20m)
+
+>
+> Kept for later:
+>
+> - [ ] Style and integrate STORY page
+>   - [ ] Article image component .. image, text-or-link
+>   - [ ] Article text section component .. text, bold, italic, link
+>
+
+Estimated time: 6-11h
+
+Actual time: ...
+
+Schedule:
+
+ - **AM**: Setup review site
+ - **PM**: Continue setup & continue writing process
+
+
+#### Review
+
+...
+
+Productivity (-/5) ... Total: -h 📉📈
+
+Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+
+[Back to top ↑](#)
+
