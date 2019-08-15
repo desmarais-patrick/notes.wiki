@@ -2797,14 +2797,15 @@ Motivation (4/5) 🚀
 #### Plan
 
  - [-] Plan day *45m*
- - [ ] Finish setup for Jekyll and Github Pages (30-45m)
- - [ ] Style and write ABOUT page (4-8h)
+ - [-] Finish setup for Jekyll and Github Pages (30-45m) *45m*
+ - [ ] Style and write ABOUT page (4-8h) *3h*
    - [ ] Header component .. title, Github link
    - [ ] Redirect component .. title, description, link
    - [ ] Composite image component .. composite image (parallax?), link
    - [ ] Footer component .. contact, copyright, Github link
+ - [ ] Configure sub-domain for ABOUT page *1h 15m*
  - [ ] Brainstorm à la *Presentation Zen* (45-60m)
- - [ ] Review day (20m)
+ - [-] Review day (20m) *5m*
 
 >
 > Kept for later:
@@ -2816,7 +2817,7 @@ Motivation (4/5) 🚀
 
 Estimated time: 6-11h
 
-Actual time: ...
+Actual time: 5h 45m
 
 Schedule:
 
@@ -2826,11 +2827,18 @@ Schedule:
 
 #### Review
 
-...
+Completed setting up Github Pages with Jekyll. 😃
 
-Productivity (-/5) ... Total: -h 📉📈
+Pending task: configure sub-domains.
+Waiting for DNS changes to take effect.
 
-Motivation (-/5) ... 😛😅😀😉😃😬😕😮😊😁😊💪🤓🤔🚀👓📐
+Pending task: style ABOUT page.
+Started, currently working on image link section.
+
+Haven't started writing text. 😕
+
+Productivity (3/5) Not enough hours spent on project; haven't started writing process. Total: 5h 45m 📈
+
+Motivation (3/5) A bit stressed about time taken to complete Web page. 😊
 
 [Back to top ↑](#)
-
