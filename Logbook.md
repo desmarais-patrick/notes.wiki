@@ -141,7 +141,7 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 13  | Review away from computer | [Link](#august-thirteenth) |
 |          |       | 14  | Project review | [Link](#august-fourteenth) |
 |          |       | 15  | Project review (cont'd) | [Link](#august-fifteenth)  |
-|          |       | 16  |  |  |
+|          |       | 16  | Project review (cont'd) | [Link](#august-sixteenth) |
 | -        |       | 17  |  |  |
 | -        |       | 18  |  |  |
 
@@ -2790,6 +2790,7 @@ Motivation (4/5) 🚀
 
 [Back to top ↑](#)
 
+
 ### August Fifteenth
 
 🗒 **Thursday, August 15th, 2019** Project Review (Cont'd)
@@ -2840,5 +2841,79 @@ Haven't started writing text. 😕
 Productivity (3/5) Not enough hours spent on project; haven't started writing process. Total: 5h 45m 📈
 
 Motivation (3/5) A bit stressed about time taken to complete Web page. 😊
+
+[Back to top ↑](#)
+
+
+### August Sixteenth
+
+🗒 **Friday, August 16th, 2019** Project Review (Cont'd)
+
+#### Plan
+
+ - [-] Plan day  (10m)  *20m*
+ - [-] Style and write ABOUT page  (1-2h)  *110m*
+ - [ ] Writing process following *Presentation Zen*
+   - [-] Brainstorm  (45-60m)  *55m*
+   - [-] Grouping and identify core  (30m)  *50m*
+   - [-] Storyboarding  (15-45m)  *15m*
+   - [-] Sketch visuals  (20-120m)  *20m*
+   - [-] Writing  (60-180m)  *150m*
+   - [ ] Style and integrate  (120-180m)
+ - [-] Review day  (20m)  *10m*
+
+Schedule:
+
+ - **AM**: ABOUT page & writing
+ - **PM**: Writing & integration
+
+Log:
+
+ - 08:20 -- Start --
+ - 08:20 Plan day
+ - 08:40 Style and write ABOUT page
+ - 10:30 Brainstorm (*Presentation Zen* process)
+ - 11:25 Grouping and identifying core
+ - 12:15 -- Lunch --
+ - 13:30 Storyboarding
+ - 13:45 Writing
+ - 15:45 -- Break --
+ - 16:15 Writing
+ - 17:05 Review day
+ - 17:15 -- End --
+
+Estimated time: 6.5-13h
+
+Actual time: 7h 10m
+
+#### Review
+
+I finished the ABOUT page.
+It's a simple page with links to different sections.
+Those links are either accompanied by a small paragraph or a picture.
+It's quite neat and simple.
+
+I started the writing process following the *Presentation Zen* approach.
+I wrote a first draft.
+It's quite long, and I wish to revisit it.
+I'm not sure about the voice and the tone of the text.
+I will print it tonight and annotate it.
+On Monday, I will integrate with the visuals I have.
+I wonder if I can sketch using my graphic tablet.
+It might give a nice feel to the article.
+
+Two weeks ago, I started an outline for the review.
+It was based on my previous knowledge of the presentation-zen method.
+Actually, comparing the first outline to today's outline,
+there wasn't much difference.
+The core ideas were present from the start.
+
+I'm curious to see how this project will continue to progress.
+I wish to reserve some time every week or so.
+Let's see if it's possible to merge with other life priorities.
+
+Productivity (4/5) I almost completed all the points within the estimate. Total: 7h 10m 📈
+
+Motivation (4/5) This project sprint is almost complete. 😃
 
 [Back to top ↑](#)
