@@ -144,6 +144,18 @@ Future considerations are ideas emanating during development. They are also reco
 |          |       | 16  | Project review (cont'd) | [Link](#august-sixteenth) |
 | -        |       | 17  |  |  |
 | -        |       | 18  |  |  |
+| 18       |       | 19  | Writing review | [Link](#august-nineteenth) |
+|          |       | 20  | Writing review | [Link](#august-twentieth) |
+|          |       | 21  | Writing review | [Link](#august-twenty-first) |
+|          |       | 22  | Writing review | [Link](#august-twenty-second) |
+|          |       | 23  | Finalizing review | [Link](#august-twenty-third) |
+| -        |       | 24  |  |  |
+| -        |       | 25  |  |  |
+| 19       |       | 26  | Review wrap-up | [Link](#august-twenty-sixth) |
+|          |       | 27  | Review wrap-up (prise 2) | [Link](#august-twenty-seventh) |
+|          |       | 28  |  |  |
+|          |       | 29  |  |  |
+|          |       | 30  |  |  |
 
 
 [Back to top ↑](#)
@@ -2915,5 +2927,118 @@ Let's see if it's possible to merge with other life priorities.
 Productivity (4/5) I almost completed all the points within the estimate. Total: 7h 10m 📈
 
 Motivation (4/5) This project sprint is almost complete. 😃
+
+[Back to top ↑](#)
+
+### August Nineteenth
+
+🗒 **Monday, August 19th, 2019** Writing review
+
+Productivity (1/5)  Total: 1h 📉
+
+Motivation (3/5)
+
+[Back to top ↑](#)
+
+
+### August Twentieth
+
+🗒 **Tuesday, August 20th, 2019** Writing review
+
+Completed a second draft.
+Writing requires a lot of concentration.
+I'm exhausted.
+I should have taken more breaks.
+
+Productivity (4/5)  Total: 5h 📈
+
+Motivation (4/5)
+
+[Back to top ↑](#)
+
+
+### August Twenty-First
+
+🗒 **Wednesday, August 21st, 2019** Writing review
+
+The idea to print the draft for annotation is really useful.
+I follow the blog of Shelley Tran, a professional copywriter.
+Her tips from her talk are also super useful.
+
+I completed my third and final draft.
+
+Productivity (4/5)  Total: 6h 📈
+
+Motivation (4/5)
+
+[Back to top ↑](#)
+
+
+### August Twenty-Second
+
+🗒 **Thursday, August 22nd, 2019** Writing review
+
+I started integrating the text into the website.
+I'm using Github Pages and Jekyll to generate a static site.
+It's going well, and I like the freedom of styling everything.
+
+I worked on the styling, and this required a lot of time.
+Still, I should have taken more breaks 
+as I have much less energy at the end of the day.
+
+Productivity (5/5)  Total: 7h 📈
+
+Motivation (4/5)
+
+[Back to top ↑](#)
+
+
+### August Twenty-Third
+
+🗒 **Friday, August 23rd, 2019** Finalizing review
+
+I divided a plan for the day, but I couldn't complete everything.
+I expected to finish this week, but I guess it will go to the next week.
+I wanted to put all technical diagrams, leave emotion pictures for later.
+I didn't achieve the right styling.
+
+Productivity (5/5)  Total: 7h 📈
+
+Motivation (4/5)
+
+[Back to top ↑](#)
+
+
+### August Twenty-Sixth
+
+🗒 **Monday, August 26th, 2019** Review wrap-up
+
+I could almost wrap-up the review.
+I didn't finish putting all images.
+My solution takes too much time.
+I wish to reduce the bandwidth for mobile users reading the story.
+I created many resolutions for all the devices, but there are too many.
+I will finish tomorrow.
+
+Productivity (5/5)  Total: 7h 📈
+
+Motivation (4/5)
+
+[Back to top ↑](#)
+
+
+### August Twenty-Seventh
+
+🗒 **Tuesday, August 27th, 2019** Review wrap-up (prise 2)
+
+I finally completed the review.
+The story look really nice!
+
+I am reviewing all the logs and polishing the Wiki.
+This should be it for the project, at least for now!
+
+Productivity (5/5)  Total: 7h 📈
+
+Motivation (5/5) 😃
 
 [Back to top ↑](#)
