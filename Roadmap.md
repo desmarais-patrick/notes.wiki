@@ -83,9 +83,9 @@ The following objectives describe the vision behind project management, design a
 
  * As a developer, I want to design the **system architecture** with clear responsibilities in order to plan each system component implementation.
 
- * As a developer, I want to build an *API server* using the Node.js framework, with a limited amount of libraries, and a good use of dependency injection and design patterns.
+ * As a developer, I want to build an **API server** using the Node.js framework, with a limited amount of libraries, and a good use of dependency injection and design patterns.
 
- * As a developer, I want to build a *Web client interface* using simply JavaScript, with a limited amount of libraries, and a good use of dependency injection and design patterns.
+ * As a developer, I want to build a **Web client interface** using simply JavaScript, with a limited amount of libraries, and a good use of dependency injection and design patterns.
 
 [Back to top ↑](#)
 
